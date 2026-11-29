@@ -102,15 +102,21 @@ def download_source(url, expected_sha256, dest):
     return dest
 
 
-# {"責務":{"normalize_lilypond":"古い \\lyricsto の書き方を LilyPond 2.20 以降の書き方へ直す"},
-#  "処理":["\\lyricsto 名 \\new Lyrics の並びを探す","\\new Lyrics \\lyricsto 名 の並びに書き換える","書き換えた件数を返す"],
-#  "引数":{"text":"LilyPond ソースの全文"},
-#  "戻り値":{"text":"書き換え後のソース","count":"書き換えた件数"},
-#  "補足":["原典の sha256 は書き換える前の文字列で検査する","2.20 以降で \\lyricsto の \\new の位置が変わったため、古い原典が構文エラーになる"]}
-def normalize_lilypond(text):
-    # 古い \lyricsto の並びを新しい形式へ書き換える
-    fixed, count = re.subn(r"\\lyricsto\s+(\w+)\s+\\new\s+Lyrics\s+", r"\\new Lyrics \\lyricsto \1 ", text)
-    return fixed, count
+# {"責務":{"upgrade_lilypond_syntax":"convert-ly で古い LilyPond 記法を現在のバージョンの記法へ変換する"},
+#  "処理":["convert-ly が使えるか確認する","convert-ly -e でファイルを直接変換する","変換の終了コードを確認する"],
+#  "引数":{"source":"変換する .ly ファイルのパス"},
+#  "戻り値":{"converted":"変換を実行できた場合は True"},
+#  "エラー":{"RuntimeError":"convert-ly が無い、または変換に失敗した"},
+#  "副作用":{"source":"ファイルを新しい記法に書き換える（派生ファイルに対してのみ呼ぶ）"},
+#  "補足":["原典の sha256 は変換前の内容で検査済みであること","convert-ly は LilyPond に同梱される公式の変換ツール"]}
+def upgrade_lilypond_syntax(source):
+    # convert-ly が無ければ変換できない
+    if shutil.which("convert-ly") is None:
+        raise RuntimeError("convert-ly コマンドが見つかりません")
+    result = subprocess.run(["convert-ly", "-e", str(source)], capture_output=True, text=True, check=False)
+    if result.returncode != 0:
+        raise RuntimeError(f"convert-ly に失敗しました:\n{result.stderr[-1000:]}")
+    return True
 
 
 # {"責務":{"render_midi":"LilyPond で原典から MIDI を生成する"},
@@ -153,13 +159,11 @@ def build_work(work, work_dir):
     source_path = work_dir / f"{work['id']}.ly"
     download_source(work["source"]["url"], work["source"]["sha256"], source_path)
     # 古い書き方を直した派生ファイルから MIDI を生成する（原典の sha256 は検査済み）
-    text = source_path.read_text(encoding="utf-8", errors="replace")
-    normalized, count = normalize_lilypond(text)
-    render_path = work_dir / f"{work['id']}_norm.ly"
-    render_path.write_text(normalized, encoding="utf-8")
-    # 書き換えを行った作品は manifest に記録する
-    if count:
-        work["source"]["normalized"] = [f"\\lyricsto の書き換え {count} 件（LilyPond 2.20 以降の書き方へ）"]
+    render_path = work_dir / f"{work['id']}_conv.ly"
+    shutil.copyfile(source_path, render_path)
+    # 古い記法を convert-ly で直した派生ファイルから MIDI を生成する
+    upgrade_lilypond_syntax(render_path)
+    work["source"]["normalized"] = ["convert-ly で古い記法を変換（LilyPond 2.24 系）"]
     midi_path = render_midi(render_path, work_dir / work["id"])
     # 成果物を作品フォルダへ置く
     output_dir = DATA_DIR / work["id"]
@@ -234,7 +238,7 @@ def make_work_id(composer_dir, work_dir):
 #  "エラー":{"urllib.error.URLError":"一覧または原典の取得に失敗した（その作品は飛ばす）"},
 #  "副作用":{"DATA_DIR":"なし（取得したファイルは一時ディレクトリに置く）"},
 #  "補足":["作品数の少ない作曲者から探すのは、珍しい作品を優先するための目安","作品の取得に失敗したものは飛ばして続ける"]}
-def discover_works(limit, existing_ids, work_dir):
+def discover_works(limit, existing_ids, work_dir, success_composers, failed_composers):
     # 作曲者フォルダを一覧し、作品数を数える
     composers = [name.rstrip("/") for name in list_directory(MUTOPIA_FTP) if name.endswith("/")]
     counted = []
@@ -244,8 +248,14 @@ def discover_works(limit, existing_ids, work_dir):
         except urllib.error.URLError:
             continue
         counted.append((len(works), composer, works))
-    # 作品数の少ない作曲者から順に調べる
-    counted.sort(key=lambda item: (item[0], item[1]))
+    # 実績のある作曲者を先に、次に未試行、最後に失敗のみの作曲者を調べる（同じ階層内は作品数の少ない順）
+    def tier(composer):
+        if composer in success_composers:
+            return 0
+        if composer in failed_composers:
+            return 2
+        return 1
+    counted.sort(key=lambda item: (tier(item[1]), item[0], item[1]))
 
     found = []
     for _, composer, works in counted:
@@ -283,6 +293,8 @@ def discover_works(limit, existing_ids, work_dir):
                 "composer_death_year": info["death_year"],
                 "source": {
                     "url": url,
+                    "composer_dir": composer,
+                    "work_dir": work,
                     "sha256": hashlib.sha256(data).hexdigest(),
                     "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
                     "site": "Mutopia Project",
@@ -314,7 +326,11 @@ def main():
         work_dir.mkdir(parents=True, exist_ok=True)
         # 既存の作品と、過去に失敗した作品は再発見しない
         existing = {w["id"] for w in works} | set(data.get("failed", {}))
-        found = discover_works(min(args.discover, DISCOVER_LIMIT), existing, work_dir)
+        # 実績のある作曲者と、失敗のみの作曲者を履歴から求める
+        success_composers = {w["source"].get("composer_dir") for w in works}
+        failed_composers = {f.get("composer_dir") for f in data.get("failed", {}).values() if isinstance(f, dict)}
+        found = discover_works(min(args.discover, DISCOVER_LIMIT), existing, work_dir,
+                               success_composers, failed_composers)
         works.extend(found)
         save_manifest_data(data)
         print(f"追加: {len(found)} 件（manifest の合計: {len(works)} 件）")
@@ -356,7 +372,12 @@ def main():
             failed += 1
             # 失敗理由の先頭行を manifest の failed に残す（次回の発見で除外する）
             reason = str(error).strip().splitlines()[0][:200] if str(error).strip() else "不明"
-            data.setdefault("failed", {})[work["id"]] = reason
+            # 再試行できるように原典の URL と作曲者フォルダも残す
+            data.setdefault("failed", {})[work["id"]] = {
+                "reason": reason,
+                "url": work.get("source", {}).get("url", ""),
+                "composer_dir": work.get("source", {}).get("composer_dir", ""),
+            }
             print(f"失敗: {work.get('id', '?')}: {error}", file=sys.stderr)
     # 生成日を含めて manifest を保存する
     save_manifest_data(data)
