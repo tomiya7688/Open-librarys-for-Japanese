@@ -102,6 +102,17 @@ def download_source(url, expected_sha256, dest):
     return dest
 
 
+# {"責務":{"normalize_lilypond":"古い \\lyricsto の書き方を LilyPond 2.20 以降の書き方へ直す"},
+#  "処理":["\\lyricsto 名 \\new Lyrics の並びを探す","\\new Lyrics \\lyricsto 名 の並びに書き換える","書き換えた件数を返す"],
+#  "引数":{"text":"LilyPond ソースの全文"},
+#  "戻り値":{"text":"書き換え後のソース","count":"書き換えた件数"},
+#  "補足":["原典の sha256 は書き換える前の文字列で検査する","2.20 以降で \\lyricsto の \\new の位置が変わったため、古い原典が構文エラーになる"]}
+def normalize_lilypond(text):
+    # 古い \lyricsto の並びを新しい形式へ書き換える
+    fixed, count = re.subn(r"\\lyricsto\s+(\w+)\s+\\new\s+Lyrics\s+", r"\\new Lyrics \\lyricsto \1 ", text)
+    return fixed, count
+
+
 # {"責務":{"render_midi":"LilyPond で原典から MIDI を生成する"},
 #  "処理":["lilypond を -dno-print-pages -dmidi-extension=mid で実行する","生成された .mid のパスを返す"],
 #  "引数":{"source":"原典の .ly のパス","out_prefix":"出力のファイル名（拡張子を除く）"},
@@ -141,8 +152,15 @@ def build_work(work, work_dir):
     # 原典を作業ディレクトリへ取得し、sha256 を確認する
     source_path = work_dir / f"{work['id']}.ly"
     download_source(work["source"]["url"], work["source"]["sha256"], source_path)
-    # LilyPond で MIDI を生成する
-    midi_path = render_midi(source_path, work_dir / work["id"])
+    # 古い書き方を直した派生ファイルから MIDI を生成する（原典の sha256 は検査済み）
+    text = source_path.read_text(encoding="utf-8", errors="replace")
+    normalized, count = normalize_lilypond(text)
+    render_path = work_dir / f"{work['id']}_norm.ly"
+    render_path.write_text(normalized, encoding="utf-8")
+    # 書き換えを行った作品は manifest に記録する
+    if count:
+        work["source"]["normalized"] = [f"\\lyricsto の書き換え {count} 件（LilyPond 2.20 以降の書き方へ）"]
+    midi_path = render_midi(render_path, work_dir / work["id"])
     # 成果物を作品フォルダへ置く
     output_dir = DATA_DIR / work["id"]
     output_dir.mkdir(parents=True, exist_ok=True)
