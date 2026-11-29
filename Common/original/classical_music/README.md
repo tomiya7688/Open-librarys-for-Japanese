@@ -57,6 +57,16 @@
 | glovercw_thinkhome | Do They Think of Me At Home?（circ. 1851） | Charles W. Glover（没 1868） | MIDI | Mutopia Project の LilyPond 原典 |
 | abtf_swallows | When the Swallows Homeward Fly（c. 1846） | Franz Abt（没 1885） | MIDI | Mutopia Project の LilyPond 原典 |
 | rootgf_musicinair | There's Music in the Air | Geo. F. Root（没 1895） | MIDI | Mutopia Project の LilyPond 原典 |
+| bishophr_homeshome | Home, Sweet Home | Sir Henry Rowley Bishop（没 1855） | MIDI | Mutopia Project の LilyPond 原典 |
+| claribel_oldsong | I Cannot Sing the Old Songs | Claribel（没 1869） | MIDI | Mutopia Project の LilyPond 原典 |
+| grignynd_grigny_fugue_a_5 | Fugue à 5 | Nicolas de Grigny（没 1703） | MIDI | Mutopia Project の LilyPond 原典 |
+| kiallmarkgf_oakbucket | The Old Oaken Bucket（1826） | George F. Kiallmark（没 1887） | MIDI | Mutopia Project の LilyPond 原典 |
+| mercadantes_nelseggioplacido | NEL SEGGIO PLACIDO（From Opera Andronico (1821)） | Saverio MERCADANTE（没 1870） | MIDI | Mutopia Project の LilyPond 原典 |
+| mooret_lrose | The Last Rose of Summer | Thomas Moore（没 1833） | MIDI | Mutopia Project の LilyPond 原典 |
+| ascherj_alice | Alice, Where Art Thou? | Joseph Ascher（没 1869） | MIDI | Mutopia Project の LilyPond 原典 |
+| rootgf_musairch | There's Music in the Air | Geo. F. Root（没 1895） | MIDI | Mutopia Project の LilyPond 原典 |
+| rootgf_chair | The Vacant Chair | Geo. F. Root（没 1895） | MIDI | Mutopia Project の LilyPond 原典 |
+| silcherf_loreley | The Loreley（circ. 1837） | F. Silcher（没 1860） | MIDI | Mutopia Project の LilyPond 原典 |
 
 ## 使い方
 

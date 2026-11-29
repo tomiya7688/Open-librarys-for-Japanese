@@ -809,7 +809,488 @@
         "tool": "LilyPond（MIDI 出力）"
       },
       "generated_on": "2026-11-29"
+    },
+    {
+      "id": "bishophr_homeshome",
+      "title": "Home, Sweet Home",
+      "opus": "",
+      "composer": "Sir Henry Rowley Bishop",
+      "composer_death_year": 1855,
+      "source": {
+        "url": "https://www.mutopiaproject.org/ftp/BishopHR/homeshome/homeshome.ly",
+        "composer_dir": "BishopHR",
+        "work_dir": "homeshome",
+        "sha256": "6a202db0514baba691576b96faa9bb484be3671dfbb3aa99e52d5d3cb4bc2be7",
+        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
+        "site": "Mutopia Project",
+        "normalized": [
+          "convert-ly で古い記法を変換（LilyPond 2.24 系）"
+        ]
+      },
+      "output": {
+        "midi": "bishophr_homeshome/bishophr_homeshome.mid",
+        "tool": "LilyPond（MIDI 出力）"
+      },
+      "generated_on": "2026-11-29"
+    },
+    {
+      "id": "claribel_oldsong",
+      "title": "I Cannot Sing the Old Songs",
+      "opus": "",
+      "composer": "Claribel",
+      "composer_death_year": 1869,
+      "source": {
+        "url": "https://www.mutopiaproject.org/ftp/Claribel/oldsong/oldsong.ly",
+        "composer_dir": "Claribel",
+        "work_dir": "oldsong",
+        "sha256": "ecd00ecf23dd9f5d047b3c95c23db635bda544d94fd0b70c0b6980f24ba66490",
+        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
+        "site": "Mutopia Project",
+        "normalized": [
+          "convert-ly で古い記法を変換（LilyPond 2.24 系）"
+        ]
+      },
+      "output": {
+        "midi": "claribel_oldsong/claribel_oldsong.mid",
+        "tool": "LilyPond（MIDI 出力）"
+      },
+      "generated_on": "2026-11-29"
+    },
+    {
+      "id": "grignynd_grigny_fugue_a_5",
+      "title": "Fugue à 5",
+      "opus": "",
+      "composer": "Nicolas de Grigny",
+      "composer_death_year": 1703,
+      "source": {
+        "url": "https://www.mutopiaproject.org/ftp/GrignyNd/Grigny-Fugue_a_5/Grigny-Fugue_a_5.ly",
+        "composer_dir": "GrignyNd",
+        "work_dir": "Grigny-Fugue_a_5",
+        "sha256": "b92bb303678a2e983f4669fd8e5601240ea62e33ee39ab0625dc7129c97056e6",
+        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
+        "site": "Mutopia Project",
+        "normalized": [
+          "convert-ly で古い記法を変換（LilyPond 2.24 系）"
+        ]
+      },
+      "output": {
+        "midi": "grignynd_grigny_fugue_a_5/grignynd_grigny_fugue_a_5.mid",
+        "tool": "LilyPond（MIDI 出力）"
+      },
+      "generated_on": "2026-11-29"
+    },
+    {
+      "id": "kiallmarkgf_oakbucket",
+      "title": "The Old Oaken Bucket",
+      "opus": "1826",
+      "composer": "George F. Kiallmark",
+      "composer_death_year": 1887,
+      "source": {
+        "url": "https://www.mutopiaproject.org/ftp/KiallmarkGF/oakbucket/oakbucket.ly",
+        "composer_dir": "KiallmarkGF",
+        "work_dir": "oakbucket",
+        "sha256": "ec094a76654b53e1d5901711816e6b15281a3faccc9ab86f42951c3e00012b29",
+        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
+        "site": "Mutopia Project",
+        "normalized": [
+          "convert-ly で古い記法を変換（LilyPond 2.24 系）"
+        ]
+      },
+      "output": {
+        "midi": "kiallmarkgf_oakbucket/kiallmarkgf_oakbucket.mid",
+        "tool": "LilyPond（MIDI 出力）"
+      },
+      "generated_on": "2026-11-29"
+    },
+    {
+      "id": "mercadantes_nelseggioplacido",
+      "title": "NEL SEGGIO PLACIDO",
+      "opus": "From Opera Andronico (1821)",
+      "composer": "Saverio MERCADANTE",
+      "composer_death_year": 1870,
+      "source": {
+        "url": "https://www.mutopiaproject.org/ftp/MercadanteS/NelSeggioPlacido/NelSeggioPlacido.ly",
+        "composer_dir": "MercadanteS",
+        "work_dir": "NelSeggioPlacido",
+        "sha256": "d140f6cd47e1bc7ab402c40490ea2b8a6a01ee02f6f37bcc8ac2e98be6dbd28c",
+        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
+        "site": "Mutopia Project",
+        "normalized": [
+          "convert-ly で古い記法を変換（LilyPond 2.24 系）"
+        ]
+      },
+      "output": {
+        "midi": "mercadantes_nelseggioplacido/mercadantes_nelseggioplacido.mid",
+        "tool": "LilyPond（MIDI 出力）"
+      },
+      "generated_on": "2026-11-29"
+    },
+    {
+      "id": "mooret_lrose",
+      "title": "The Last Rose of Summer",
+      "opus": "",
+      "composer": "Thomas Moore",
+      "composer_death_year": 1833,
+      "source": {
+        "url": "https://www.mutopiaproject.org/ftp/MooreT/lrose/lrose.ly",
+        "composer_dir": "MooreT",
+        "work_dir": "lrose",
+        "sha256": "b0fd103b4068d7a06adc7440df7dd4fec86859852ae915478840d2caed9bcb3a",
+        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
+        "site": "Mutopia Project",
+        "normalized": [
+          "convert-ly で古い記法を変換（LilyPond 2.24 系）"
+        ]
+      },
+      "output": {
+        "midi": "mooret_lrose/mooret_lrose.mid",
+        "tool": "LilyPond（MIDI 出力）"
+      },
+      "generated_on": "2026-11-29"
+    },
+    {
+      "id": "ascherj_alice",
+      "title": "Alice, Where Art Thou?",
+      "opus": "",
+      "composer": "Joseph Ascher",
+      "composer_death_year": 1869,
+      "source": {
+        "url": "https://www.mutopiaproject.org/ftp/AscherJ/alice/alice.ly",
+        "composer_dir": "AscherJ",
+        "work_dir": "alice",
+        "sha256": "6dafb20aaf16caa59062b1b8b6242f81dbaf7525076b620bae0a315e07550eef",
+        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
+        "site": "Mutopia Project",
+        "normalized": [
+          "convert-ly で古い記法を変換（LilyPond 2.24 系）"
+        ]
+      },
+      "output": {
+        "midi": "ascherj_alice/ascherj_alice.mid",
+        "tool": "LilyPond（MIDI 出力）"
+      },
+      "generated_on": "2026-11-29"
+    },
+    {
+      "id": "rootgf_musairch",
+      "title": "There's Music in the Air",
+      "opus": "",
+      "composer": "Geo. F. Root",
+      "composer_death_year": 1895,
+      "source": {
+        "url": "https://www.mutopiaproject.org/ftp/RootGF/MusAirCh/MusAirCh.ly",
+        "composer_dir": "RootGF",
+        "work_dir": "MusAirCh",
+        "sha256": "26d00b653294ebe832190e9a0beca8192e4544c57d9afcef5e87fdbb3b6ec8f5",
+        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
+        "site": "Mutopia Project",
+        "normalized": [
+          "convert-ly で古い記法を変換（LilyPond 2.24 系）"
+        ]
+      },
+      "output": {
+        "midi": "rootgf_musairch/rootgf_musairch.mid",
+        "tool": "LilyPond（MIDI 出力）"
+      },
+      "generated_on": "2026-11-29"
+    },
+    {
+      "id": "rootgf_chair",
+      "title": "The Vacant Chair",
+      "opus": "",
+      "composer": "Geo. F. Root",
+      "composer_death_year": 1895,
+      "source": {
+        "url": "https://www.mutopiaproject.org/ftp/RootGF/chair/chair.ly",
+        "composer_dir": "RootGF",
+        "work_dir": "chair",
+        "sha256": "9325ff8be115a65f9fb3865cca365976e21048be854a3d9b8f1ea22f6af2f502",
+        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
+        "site": "Mutopia Project",
+        "normalized": [
+          "convert-ly で古い記法を変換（LilyPond 2.24 系）"
+        ]
+      },
+      "output": {
+        "midi": "rootgf_chair/rootgf_chair.mid",
+        "tool": "LilyPond（MIDI 出力）"
+      },
+      "generated_on": "2026-11-29"
+    },
+    {
+      "id": "silcherf_loreley",
+      "title": "The Loreley",
+      "opus": "circ. 1837",
+      "composer": "F. Silcher",
+      "composer_death_year": 1860,
+      "source": {
+        "url": "https://www.mutopiaproject.org/ftp/SilcherF/loreley/loreley.ly",
+        "composer_dir": "SilcherF",
+        "work_dir": "loreley",
+        "sha256": "e3f11a39b913a128341bf903a8569b6e1562bebdce470e1a485117844e7cd14f",
+        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
+        "site": "Mutopia Project",
+        "normalized": [
+          "convert-ly で古い記法を変換（LilyPond 2.24 系）"
+        ]
+      },
+      "output": {
+        "midi": "silcherf_loreley/silcherf_loreley.mid",
+        "tool": "LilyPond（MIDI 出力）"
+      },
+      "generated_on": "2026-11-29"
     }
   ],
-  "failed": {}
+  "failed": {
+    "blisspp_villeduh": {
+      "reason": "MIDI 生成に失敗（convert-ly 後も原典の構文・変数エラー）",
+      "url": "https://www.mutopiaproject.org/ftp/BlissPP/villeduh/villeduh.ly",
+      "composer_dir": "BlissPP"
+    },
+    "croftw_st_anne": {
+      "reason": "MIDI 生成に失敗（convert-ly 後も原典の構文・変数エラー）",
+      "url": "https://www.mutopiaproject.org/ftp/CroftW/st_anne/st_anne.ly",
+      "composer_dir": "CroftW"
+    },
+    "dickinsoncj_agape": {
+      "reason": "MIDI 生成に失敗（convert-ly 後も原典の構文・変数エラー）",
+      "url": "https://www.mutopiaproject.org/ftp/DickinsonCJ/agape/agape.ly",
+      "composer_dir": "DickinsonCJ"
+    },
+    "emmettdd_bmh": {
+      "reason": "MIDI 生成に失敗（convert-ly 後も原典の構文・変数エラー）",
+      "url": "https://www.mutopiaproject.org/ftp/EmmettDD/bmh/bmh.ly",
+      "composer_dir": "EmmettDD"
+    },
+    "gauntletthj_irby": {
+      "reason": "MIDI 生成に失敗（convert-ly 後も原典の構文・変数エラー）",
+      "url": "https://www.mutopiaproject.org/ftp/GauntlettHJ/irby/irby.ly",
+      "composer_dir": "GauntlettHJ"
+    },
+    "glasercg_azmon": {
+      "reason": "MIDI 生成に失敗（convert-ly 後も原典の構文・変数エラー）",
+      "url": "https://www.mutopiaproject.org/ftp/GlaserCG/azmon/azmon.ly",
+      "composer_dir": "GlaserCG"
+    },
+    "gossj_lauda_anima": {
+      "reason": "MIDI 生成に失敗（convert-ly 後も原典の構文・変数エラー）",
+      "url": "https://www.mutopiaproject.org/ftp/GossJ/lauda_anima/lauda_anima.ly",
+      "composer_dir": "GossJ"
+    },
+    "greatorexhw_gloria_patri_greatorex": {
+      "reason": "MIDI 生成に失敗（convert-ly 後も原典の構文・変数エラー）",
+      "url": "https://www.mutopiaproject.org/ftp/GreatorexHW/gloria_patri_greatorex/gloria_patri_greatorex.ly",
+      "composer_dir": "GreatorexHW"
+    },
+    "greiterm_old_113th": {
+      "reason": "MIDI 生成に失敗（convert-ly 後も原典の構文・変数エラー）",
+      "url": "https://www.mutopiaproject.org/ftp/GreiterM/old_113th/old_113th.ly",
+      "composer_dir": "GreiterM"
+    },
+    "haydnjm_lyons": {
+      "reason": "MIDI 生成に失敗（convert-ly 後も原典の構文・変数エラー）",
+      "url": "https://www.mutopiaproject.org/ftp/HaydnJM/lyons/lyons.ly",
+      "composer_dir": "HaydnJM"
+    },
+    "inallsj_fillmore": {
+      "reason": "MIDI 生成に失敗（convert-ly 後も原典の構文・変数エラー）",
+      "url": "https://www.mutopiaproject.org/ftp/InallsJ/fillmore/fillmore.ly",
+      "composer_dir": "InallsJ"
+    },
+    "judewh_galilee_jude": {
+      "reason": "MIDI 生成に失敗（convert-ly 後も原典の構文・変数エラー）",
+      "url": "https://www.mutopiaproject.org/ftp/JudeWH/galilee_jude/galilee_jude.ly",
+      "composer_dir": "JudeWH"
+    },
+    "knapppp_blessed_assurance": {
+      "reason": "MIDI 生成に失敗（convert-ly 後も原典の構文・変数エラー）",
+      "url": "https://www.mutopiaproject.org/ftp/KnappPP/blessed_assurance/blessed_assurance.ly",
+      "composer_dir": "KnappPP"
+    },
+    "kocherc_dix": {
+      "reason": "MIDI 生成に失敗（convert-ly 後も原典の構文・変数エラー）",
+      "url": "https://www.mutopiaproject.org/ftp/KocherC/dix/dix.ly",
+      "composer_dir": "KocherC"
+    },
+    "koenigjb_franconia": {
+      "reason": "MIDI 生成に失敗（convert-ly 後も原典の構文・変数エラー）",
+      "url": "https://www.mutopiaproject.org/ftp/KoenigJB/franconia/franconia.ly",
+      "composer_dir": "KoenigJB"
+    },
+    "lowryr_hanson_place": {
+      "reason": "MIDI 生成に失敗（convert-ly 後も原典の構文・変数エラー）",
+      "url": "https://www.mutopiaproject.org/ftp/LowryR/hanson_place/hanson_place.ly",
+      "composer_dir": "LowryR"
+    },
+    "mannah_angels_story": {
+      "reason": "MIDI 生成に失敗（convert-ly 後も原典の構文・変数エラー）",
+      "url": "https://www.mutopiaproject.org/ftp/MannAH/angels_story/angels_story.ly",
+      "composer_dir": "MannAH"
+    },
+    "marshsb_martyn": {
+      "reason": "MIDI 生成に失敗（convert-ly 後も原典の構文・変数エラー）",
+      "url": "https://www.mutopiaproject.org/ftp/MarshSB/martyn/martyn.ly",
+      "composer_dir": "MarshSB"
+    },
+    "messiterah_marion": {
+      "reason": "MIDI 生成に失敗（convert-ly 後も原典の構文・変数エラー）",
+      "url": "https://www.mutopiaproject.org/ftp/MessiterAH/marion/marion.ly",
+      "composer_dir": "MessiterAH"
+    },
+    "monkwh_eventide": {
+      "reason": "MIDI 生成に失敗（convert-ly 後も原典の構文・変数エラー）",
+      "url": "https://www.mutopiaproject.org/ftp/MonkWH/eventide/eventide.ly",
+      "composer_dir": "MonkWH"
+    },
+    "murrayjr_mueller": {
+      "reason": "MIDI 生成に失敗（convert-ly 後も原典の構文・変数エラー）",
+      "url": "https://www.mutopiaproject.org/ftp/MurrayJR/mueller/mueller.ly",
+      "composer_dir": "MurrayJR"
+    },
+    "peaceal_st_margaret_peace": {
+      "reason": "MIDI 生成に失敗（convert-ly 後も原典の構文・変数エラー）",
+      "url": "https://www.mutopiaproject.org/ftp/PeaceAL/st_margaret_peace/st_margaret_peace.ly",
+      "composer_dir": "PeaceAL"
+    },
+    "rednerlh_st_louis": {
+      "reason": "MIDI 生成に失敗（convert-ly 後も原典の構文・変数エラー）",
+      "url": "https://www.mutopiaproject.org/ftp/RednerLH/st_louis/st_louis.ly",
+      "composer_dir": "RednerLH"
+    },
+    "scottchf_openeyes": {
+      "reason": "MIDI 生成に失敗（convert-ly 後も原典の構文・変数エラー）",
+      "url": "https://www.mutopiaproject.org/ftp/ScottCHF/openeyes/openeyes.ly",
+      "composer_dir": "ScottCHF"
+    },
+    "sherwinwf_bread_of_life": {
+      "reason": "MIDI 生成に失敗（convert-ly 後も原典の構文・変数エラー）",
+      "url": "https://www.mutopiaproject.org/ftp/SherwinWF/bread_of_life/bread_of_life.ly",
+      "composer_dir": "SherwinWF"
+    },
+    "smartht_regent_square": {
+      "reason": "MIDI 生成に失敗（convert-ly 後も原典の構文・変数エラー）",
+      "url": "https://www.mutopiaproject.org/ftp/SmartHT/regent_square/regent_square.ly",
+      "composer_dir": "SmartHT"
+    },
+    "teschnerm_st_theodulph": {
+      "reason": "MIDI 生成に失敗（convert-ly 後も原典の構文・変数エラー）",
+      "url": "https://www.mutopiaproject.org/ftp/TeschnerM/st_theodulph/st_theodulph.ly",
+      "composer_dir": "TeschnerM"
+    },
+    "tiddemanm_ibstone": {
+      "reason": "MIDI 生成に失敗（convert-ly 後も原典の構文・変数エラー）",
+      "url": "https://www.mutopiaproject.org/ftp/TiddemanM/ibstone/ibstone.ly",
+      "composer_dir": "TiddemanM"
+    },
+    "tourjeele_wellesly": {
+      "reason": "MIDI 生成に失敗（convert-ly 後も原典の構文・変数エラー）",
+      "url": "https://www.mutopiaproject.org/ftp/TourjeeLE/wellesly/wellesly.ly",
+      "composer_dir": "TourjeeLE"
+    },
+    "williamsr_llanfair": {
+      "reason": "MIDI 生成に失敗（convert-ly 後も原典の構文・変数エラー）",
+      "url": "https://www.mutopiaproject.org/ftp/WilliamsR/llanfair/llanfair.ly",
+      "composer_dir": "WilliamsR"
+    },
+    "willisrs_carol": {
+      "reason": "MIDI 生成に失敗（convert-ly 後も原典の構文・変数エラー）",
+      "url": "https://www.mutopiaproject.org/ftp/WillisRS/carol/carol.ly",
+      "composer_dir": "WillisRS"
+    },
+    "wittcf_stuttgart": {
+      "reason": "MIDI 生成に失敗（convert-ly 後も原典の構文・変数エラー）",
+      "url": "https://www.mutopiaproject.org/ftp/WittCF/stuttgart/stuttgart.ly",
+      "composer_dir": "WittCF"
+    },
+    "wyethj_nettleton": {
+      "reason": "MIDI 生成に失敗（convert-ly 後も原典の構文・変数エラー）",
+      "url": "https://www.mutopiaproject.org/ftp/WyethJ/nettleton/nettleton.ly",
+      "composer_dir": "WyethJ"
+    },
+    "adama_minuit_chretiens": {
+      "reason": "MIDI 生成に失敗（convert-ly 後も原典の構文・変数エラー）",
+      "url": "https://www.mutopiaproject.org/ftp/AdamA/minuit_chretiens/minuit_chretiens.ly",
+      "composer_dir": "AdamA"
+    },
+    "lutherm_ein_feste_burg": {
+      "reason": "MIDI 生成に失敗（convert-ly 後も原典の構文・変数エラー）",
+      "url": "https://www.mutopiaproject.org/ftp/LutherM/ein_feste_burg/ein_feste_burg.ly",
+      "composer_dir": "LutherM"
+    },
+    "wadejf_adeste_fideles": {
+      "reason": "MIDI 生成に失敗（convert-ly 後も原典の構文・変数エラー）",
+      "url": "https://www.mutopiaproject.org/ftp/WadeJF/adeste_fideles/adeste_fideles.ly",
+      "composer_dir": "WadeJF"
+    },
+    "bradburywb_bradbury": {
+      "reason": "MIDI 生成に失敗（convert-ly 後も原典の構文・変数エラー）",
+      "url": "https://www.mutopiaproject.org/ftp/BradburyWB/bradbury/bradbury.ly",
+      "composer_dir": "BradburyWB"
+    },
+    "bradburywb_he_leadeth_me": {
+      "reason": "MIDI 生成に失敗（convert-ly 後も原典の構文・変数エラー）",
+      "url": "https://www.mutopiaproject.org/ftp/BradburyWB/he_leadeth_me/he_leadeth_me.ly",
+      "composer_dir": "BradburyWB"
+    },
+    "dykesjb_melita": {
+      "reason": "MIDI 生成に失敗（convert-ly 後も原典の構文・変数エラー）",
+      "url": "https://www.mutopiaproject.org/ftp/DykesJB/melita/melita.ly",
+      "composer_dir": "DykesJB"
+    },
+    "dykesjb_nicaea": {
+      "reason": "MIDI 生成に失敗（convert-ly 後も原典の構文・変数エラー）",
+      "url": "https://www.mutopiaproject.org/ftp/DykesJB/nicaea/nicaea.ly",
+      "composer_dir": "DykesJB"
+    },
+    "dykesjb_st_agnes": {
+      "reason": "MIDI 生成に失敗（convert-ly 後も原典の構文・変数エラー）",
+      "url": "https://www.mutopiaproject.org/ftp/DykesJB/st_agnes/st_agnes.ly",
+      "composer_dir": "DykesJB"
+    },
+    "gruberfx_stille_nacht": {
+      "reason": "MIDI 生成に失敗（convert-ly 後も原典の構文・変数エラー）",
+      "url": "https://www.mutopiaproject.org/ftp/GruberFX/stille_nacht/stille_nacht.ly",
+      "composer_dir": "GruberFX"
+    },
+    "holstgt_cranham": {
+      "reason": "MIDI 生成に失敗（convert-ly 後も原典の構文・変数エラー）",
+      "url": "https://www.mutopiaproject.org/ftp/HolstGT/cranham/cranham.ly",
+      "composer_dir": "HolstGT"
+    },
+    "masonl_boylston": {
+      "reason": "MIDI 生成に失敗（convert-ly 後も原典の構文・変数エラー）",
+      "url": "https://www.mutopiaproject.org/ftp/MasonL/boylston/boylston.ly",
+      "composer_dir": "MasonL"
+    },
+    "masonl_olivet_mason": {
+      "reason": "MIDI 生成に失敗（convert-ly 後も原典の構文・変数エラー）",
+      "url": "https://www.mutopiaproject.org/ftp/MasonL/olivet_mason/olivet_mason.ly",
+      "composer_dir": "MasonL"
+    },
+    "weckmannm_mwfan": {
+      "reason": "MIDI 生成に失敗（convert-ly 後も原典の構文・変数エラー）",
+      "url": "https://www.mutopiaproject.org/ftp/WeckmannM/MWfan/MWfan.ly",
+      "composer_dir": "WeckmannM"
+    },
+    "doanewh_i_am_thine_o_lord": {
+      "reason": "MIDI 生成に失敗（convert-ly 後も原典の構文・変数エラー）",
+      "url": "https://www.mutopiaproject.org/ftp/DoaneWH/i_am_Thine_o_Lord/i_am_Thine_o_Lord.ly",
+      "composer_dir": "DoaneWH"
+    },
+    "doanewh_more_love_to_thee_o_christ": {
+      "reason": "MIDI 生成に失敗（convert-ly 後も原典の構文・変数エラー）",
+      "url": "https://www.mutopiaproject.org/ftp/DoaneWH/more_love_to_Thee_o_Christ/more_love_to_Thee_o_Christ.ly",
+      "composer_dir": "DoaneWH"
+    },
+    "doanewh_to_god_be_the_glory": {
+      "reason": "MIDI 生成に失敗（convert-ly 後も原典の構文・変数エラー）",
+      "url": "https://www.mutopiaproject.org/ftp/DoaneWH/to_God_be_the_glory/to_God_be_the_glory.ly",
+      "composer_dir": "DoaneWH"
+    },
+    "telemanngp_telemanngp_canons_sonate1": {
+      "reason": "MIDI 生成に失敗（convert-ly 後も原典の構文・変数エラー）",
+      "url": "https://www.mutopiaproject.org/ftp/TelemannGP/TelemannGP-canons-sonate1/TelemannGP-canons-sonate1.ly",
+      "composer_dir": "TelemannGP"
+    }
+  }
 }
