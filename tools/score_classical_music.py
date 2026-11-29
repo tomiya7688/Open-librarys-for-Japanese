@@ -129,7 +129,7 @@ def main():
         work["aesthetics"] = {k: round(sum(r[k] for r in results) / len(results), 3) for k in keys}
         work["aesthetics"]["segments"] = len(results)
     MANIFEST_PATH.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    print(f"採点: {len(scores)} 件")
+    print(f"採点: {len(segment_scores)} 件（区間 {len(items)} 件）")
     return 0
 
 
