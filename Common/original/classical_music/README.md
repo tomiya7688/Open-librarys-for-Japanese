@@ -67,6 +67,8 @@
 | rootgf_musairch | There's Music in the Air | Geo. F. Root（没 1895） | MIDI | Mutopia Project の LilyPond 原典 |
 | rootgf_chair | The Vacant Chair | Geo. F. Root（没 1895） | MIDI | Mutopia Project の LilyPond 原典 |
 | silcherf_loreley | The Loreley（circ. 1837） | F. Silcher（没 1860） | MIDI | Mutopia Project の LilyPond 原典 |
+| haydnfj_tantum_ergo | Tantum Ergo Sacramentum | F.J.Haydn（没 1809） | MIDI | Mutopia Project の LilyPond 原典 |
+| titelouzej_ave_maris_stella_1er_verset | Ave Maris Stella | Jean Titelouze（没 1633） | MIDI | Mutopia Project の LilyPond 原典 |
 
 ## 使い方
 
