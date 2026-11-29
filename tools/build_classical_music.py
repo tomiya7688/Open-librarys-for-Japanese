@@ -40,6 +40,11 @@ MUTOPIA_FTP = "https://www.mutopiaproject.org/ftp/"
 DEATH_YEAR_CUTOFF = 1955
 # 1回の発見で追加する作品数の上限
 DISCOVER_LIMIT = 60
+# 権利区分ごとの表示文言（manifest の license に入れる）
+LICENSE_TEXT = {
+    "PD": "Mutopia Project の表示では Public Domain（組版者による公開）",
+    "CC-BY": "Mutopia Project の表示では Creative Commons Attribution（帰属表示が必要。派生にも同じ表示を残す）",
+}
 
 
 # {"責務":{"load_manifest":"manifest.json を読み込み、作品の配列を返す"},
@@ -191,6 +196,22 @@ def list_directory(url):
     return names
 
 
+# {"責務":{"license_code":"ヘッダーの権利表記から、再配布に使える区分を決める（PD・CC-BY・空）"},
+#  "処理":["Public Domain の表記があれば PD とする","CC-BY の表記で、SA・NC・ND の制限が無ければ CC-BY とする","どちらでもなければ空を返す"],
+#  "引数":{"header":"LilyPond ソースのヘッダー部分"},
+#  "戻り値":{"code":"PD・CC-BY・空文字のいずれか"},
+#  "補足":["SA（継承）・NC（非営利）・ND（改変禁止）の付いたものは、配布と派生の条件が合わないため除外する"]}
+def license_code(header):
+    text = header.lower()
+    if "public domain" in text:
+        return "PD"
+    # CC-BY の表記があり、制限（SA・NC・ND）が無いものだけを採る
+    restricted = any(word in text for word in ("sharealike", "share-alike", "noncommercial", "noderivative", "by-sa", "by-nc", "by-nd"))
+    if ("creative commons attribution" in text or "licenses/by/" in text) and not restricted:
+        return "CC-BY"
+    return ""
+
+
 # {"責務":{"parse_header":"LilyPond ソースのヘッダーから作品情報と権利表記を取り出す"},
 #  "処理":["\\paper または \\score より前をヘッダーとみなす","title・opus・composer を取り出す","composer から没年を取り出す","Public Domain の表記があるかを確認する"],
 #  "引数":{"text":"LilyPond ソースの全文"},
@@ -217,6 +238,7 @@ def parse_header(text):
         "composer": re.sub(r"\s*\(.*?\)\s*$", "", field("composer")),
         "death_year": int(death.group(2)) if death else None,
         "public_domain": "public domain" in header.lower(),
+        "license_code": license_code(header),
     }
 
 
@@ -283,7 +305,7 @@ def discover_works(limit, existing_ids, work_dir, success_composers, failed_comp
                 continue
             info = parse_header(data.decode("utf-8", errors="replace"))
             # 没年が基準以下で Public Domain の作品だけを採用する
-            if info["death_year"] is None or info["death_year"] > DEATH_YEAR_CUTOFF or not info["public_domain"]:
+            if info["death_year"] is None or info["death_year"] > DEATH_YEAR_CUTOFF or not info["license_code"]:
                 continue
             found.append({
                 "id": work_id,
@@ -296,7 +318,8 @@ def discover_works(limit, existing_ids, work_dir, success_composers, failed_comp
                     "composer_dir": composer,
                     "work_dir": work,
                     "sha256": hashlib.sha256(data).hexdigest(),
-                    "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
+                    "license": LICENSE_TEXT[info["license_code"]],
+                    "license_code": info["license_code"],
                     "site": "Mutopia Project",
                 },
                 "output": {"midi": f"{work_id}/{work_id}.mid", "tool": "LilyPond（MIDI 出力）"},
