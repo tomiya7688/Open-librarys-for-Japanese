@@ -23,6 +23,24 @@
         "tool": "LilyPond（MIDI 出力）"
       },
       "generated_on": "2026-11-29"
+    },
+    {
+      "id": "woo59_fur_elise",
+      "title": "エリーゼのために（Für Elise）",
+      "opus": "WoO 59",
+      "composer": "Ludwig van Beethoven",
+      "composer_death_year": 1827,
+      "source": {
+        "url": "https://www.mutopiaproject.org/ftp/BeethovenLv/WoO59/fur_Elise_WoO59/fur_Elise_WoO59.ly",
+        "sha256": "828a7bd1b42e441fe1b0eb0389ba46f1502dab28bbe488389e635fb446ba7a67",
+        "license": "Mutopia Project の表示では Public Domain（組版者による公開）。原典の版は Breitkopf & Härtel 1888",
+        "site": "Mutopia Project"
+      },
+      "output": {
+        "midi": "woo59_fur_elise/woo59_fur_elise.mid",
+        "tool": "LilyPond（MIDI 出力）"
+      },
+      "generated_on": "2026-11-29"
     }
   ]
 }
