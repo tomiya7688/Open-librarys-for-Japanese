@@ -1,0 +1,28 @@
+{
+  "format": "作品ごとに、原典の取得元・sha256・権利の根拠を記録する。成果物は MIDI（演奏データ）",
+  "policy": {
+    "composition": "作曲者の没後70年を過ぎた作品のみを対象にする（日本の保護期間の目安。境界付近の作曲者は除外する）",
+    "source": "原典は sha256 で固定し、一致しない場合はビルドを止める",
+    "recordings": "既存の録音は使わない。成果物は原典から作り直した演奏データだけにする"
+  },
+  "works": [
+    {
+      "id": "bwv846_prelude1",
+      "title": "平均律クラヴィーア曲集 第1巻 第1番 ハ長調 前奏曲",
+      "opus": "BWV 846",
+      "composer": "Johann Sebastian Bach",
+      "composer_death_year": 1750,
+      "source": {
+        "url": "https://www.mutopiaproject.org/ftp/BachJS/BWV846/wtk1-prelude1/wtk1-prelude1.ly",
+        "sha256": "afa237b10637ca7839b4c9e98b64ba89c781e2cfc1b980679b2632a31951aacd",
+        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
+        "site": "Mutopia Project"
+      },
+      "output": {
+        "midi": "bwv846_prelude1/bwv846_prelude1.mid",
+        "tool": "LilyPond（MIDI 出力）"
+      },
+      "generated_on": "2026-11-29"
+    }
+  ]
+}
