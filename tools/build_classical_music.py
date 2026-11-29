@@ -294,7 +294,8 @@ def main():
     if args.discover:
         work_dir = Path(args.work_dir) if args.work_dir else Path(tempfile.mkdtemp(prefix="classical_discover_"))
         work_dir.mkdir(parents=True, exist_ok=True)
-        existing = {w["id"] for w in works}
+        # 既存の作品と、過去に失敗した作品は再発見しない
+        existing = {w["id"] for w in works} | set(data.get("failed", {}))
         found = discover_works(min(args.discover, DISCOVER_LIMIT), existing, work_dir)
         works.extend(found)
         save_manifest_data(data)
@@ -324,13 +325,20 @@ def main():
 
     failed = 0
     for work in selected:
+        # 既に成果物がある作品は再ビルドしない（--work で指定された場合は除く）
+        if not args.work and (DATA_DIR / work["output"]["midi"]).exists():
+            continue
         try:
             output = build_work(work, work_dir)
-            # 生成日を manifest に記録する
+            # 生成日を manifest に記録し、以前の失敗記録を消す
             work["generated_on"] = datetime.date.today().isoformat()
+            data.get("failed", {}).pop(work["id"], None)
             print(f"生成: {output.relative_to(REPO_ROOT)}")
         except (RuntimeError, ValueError, OSError) as error:
             failed += 1
+            # 失敗理由の先頭行を manifest の failed に残す（次回の発見で除外する）
+            reason = str(error).strip().splitlines()[0][:200] if str(error).strip() else "不明"
+            data.setdefault("failed", {})[work["id"]] = reason
             print(f"失敗: {work.get('id', '?')}: {error}", file=sys.stderr)
     # 生成日を含めて manifest を保存する
     save_manifest_data(data)
