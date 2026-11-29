@@ -736,157 +736,16 @@
         "url": "https://www.mutopiaproject.org/ftp/AdamsS/bluemtns/bluemtns.ly",
         "sha256": "231036c7c0df3abd2219fbd5feb8b8c217597fc881880a6614355c7ebb8c24cd",
         "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
-        "site": "Mutopia Project"
+        "site": "Mutopia Project",
+        "normalized": [
+          "\\lyricsto の書き換え 3 件（LilyPond 2.20 以降の書き方へ）"
+        ]
       },
       "output": {
         "midi": "adamss_bluemtns/adamss_bluemtns.mid",
         "tool": "LilyPond（MIDI 出力）"
       },
-      "generated_on": ""
-    },
-    {
-      "id": "bishophr_homeshome",
-      "title": "Home, Sweet Home",
-      "opus": "",
-      "composer": "Sir Henry Rowley Bishop",
-      "composer_death_year": 1855,
-      "source": {
-        "url": "https://www.mutopiaproject.org/ftp/BishopHR/homeshome/homeshome.ly",
-        "sha256": "6a202db0514baba691576b96faa9bb484be3671dfbb3aa99e52d5d3cb4bc2be7",
-        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
-        "site": "Mutopia Project"
-      },
-      "output": {
-        "midi": "bishophr_homeshome/bishophr_homeshome.mid",
-        "tool": "LilyPond（MIDI 出力）"
-      },
-      "generated_on": ""
-    },
-    {
-      "id": "blisspp_villeduh",
-      "title": "Ville de Havre",
-      "opus": "",
-      "composer": "Philip Paul Bliss (1838-1876), 1876",
-      "composer_death_year": 1876,
-      "source": {
-        "url": "https://www.mutopiaproject.org/ftp/BlissPP/villeduh/villeduh.ly",
-        "sha256": "5804c3713f792404e2a85efc7207b5467bcee5e511739320eabed65d2f1bb0cc",
-        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
-        "site": "Mutopia Project"
-      },
-      "output": {
-        "midi": "blisspp_villeduh/blisspp_villeduh.mid",
-        "tool": "LilyPond（MIDI 出力）"
-      },
-      "generated_on": ""
-    },
-    {
-      "id": "claribel_oldsong",
-      "title": "I Cannot Sing the Old Songs",
-      "opus": "",
-      "composer": "Claribel",
-      "composer_death_year": 1869,
-      "source": {
-        "url": "https://www.mutopiaproject.org/ftp/Claribel/oldsong/oldsong.ly",
-        "sha256": "ecd00ecf23dd9f5d047b3c95c23db635bda544d94fd0b70c0b6980f24ba66490",
-        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
-        "site": "Mutopia Project"
-      },
-      "output": {
-        "midi": "claribel_oldsong/claribel_oldsong.mid",
-        "tool": "LilyPond（MIDI 出力）"
-      },
-      "generated_on": ""
-    },
-    {
-      "id": "croftw_st_anne",
-      "title": "St. Anne",
-      "opus": "",
-      "composer": "William Croft (1678-1727), 1708",
-      "composer_death_year": 1727,
-      "source": {
-        "url": "https://www.mutopiaproject.org/ftp/CroftW/st_anne/st_anne.ly",
-        "sha256": "27a83b88c50f7c9a3420d03be331c691e8e982f29cb666fd04fbbe10fd8032d8",
-        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
-        "site": "Mutopia Project"
-      },
-      "output": {
-        "midi": "croftw_st_anne/croftw_st_anne.mid",
-        "tool": "LilyPond（MIDI 出力）"
-      },
-      "generated_on": ""
-    },
-    {
-      "id": "dickinsoncj_agape",
-      "title": "Agape",
-      "opus": "",
-      "composer": "Charles J. Dickinson",
-      "composer_death_year": 1883,
-      "source": {
-        "url": "https://www.mutopiaproject.org/ftp/DickinsonCJ/agape/agape.ly",
-        "sha256": "5a14adefc21b3f487b5f33e186e25d7935704c4059a2fc2ad3a0b1d69326ecbb",
-        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
-        "site": "Mutopia Project"
-      },
-      "output": {
-        "midi": "dickinsoncj_agape/dickinsoncj_agape.mid",
-        "tool": "LilyPond（MIDI 出力）"
-      },
-      "generated_on": ""
-    },
-    {
-      "id": "emmettdd_bmh",
-      "title": "Oh! Boatman, Haste!",
-      "opus": "",
-      "composer": "Daniel Decatur Emmett Esq.",
-      "composer_death_year": 1904,
-      "source": {
-        "url": "https://www.mutopiaproject.org/ftp/EmmettDD/bmh/bmh.ly",
-        "sha256": "db11580abddf0fa56defe78b1486983d655c3c7d514292ab735e8b8592309182",
-        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
-        "site": "Mutopia Project"
-      },
-      "output": {
-        "midi": "emmettdd_bmh/emmettdd_bmh.mid",
-        "tool": "LilyPond（MIDI 出力）"
-      },
-      "generated_on": ""
-    },
-    {
-      "id": "gauntletthj_irby",
-      "title": "Irby",
-      "opus": "",
-      "composer": "Henry J. Gauntlett (1805-1876), 1858",
-      "composer_death_year": 1876,
-      "source": {
-        "url": "https://www.mutopiaproject.org/ftp/GauntlettHJ/irby/irby.ly",
-        "sha256": "ffe4ee7a33e365a9c74642645877802bbb0ec8aaaa790b5966671ca466630e3e",
-        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
-        "site": "Mutopia Project"
-      },
-      "output": {
-        "midi": "gauntletthj_irby/gauntletthj_irby.mid",
-        "tool": "LilyPond（MIDI 出力）"
-      },
-      "generated_on": ""
-    },
-    {
-      "id": "glasercg_azmon",
-      "title": "Azmon",
-      "opus": "",
-      "composer": "Carl Gotthelf Glaser",
-      "composer_death_year": 1829,
-      "source": {
-        "url": "https://www.mutopiaproject.org/ftp/GlaserCG/azmon/azmon.ly",
-        "sha256": "2e3b17a37a21db0ac8701e097ea0e340f28fb576f2a66eb28ce4b7c7ada0b785",
-        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
-        "site": "Mutopia Project"
-      },
-      "output": {
-        "midi": "glasercg_azmon/glasercg_azmon.mid",
-        "tool": "LilyPond（MIDI 出力）"
-      },
-      "generated_on": ""
+      "generated_on": "2026-11-29"
     },
     {
       "id": "glovercw_thinkhome",
@@ -898,571 +757,16 @@
         "url": "https://www.mutopiaproject.org/ftp/GloverCW/thinkhome/thinkhome.ly",
         "sha256": "5559ee8e725d4a7937756398c3141b58f9c9e69a2fa6648fc08956d4a7dbc2fe",
         "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
-        "site": "Mutopia Project"
+        "site": "Mutopia Project",
+        "normalized": [
+          "\\lyricsto の書き換え 3 件（LilyPond 2.20 以降の書き方へ）"
+        ]
       },
       "output": {
         "midi": "glovercw_thinkhome/glovercw_thinkhome.mid",
         "tool": "LilyPond（MIDI 出力）"
       },
-      "generated_on": ""
-    },
-    {
-      "id": "gossj_lauda_anima",
-      "title": "Lauda Anima",
-      "opus": "",
-      "composer": "John Goss (1800-1880), 1869",
-      "composer_death_year": 1880,
-      "source": {
-        "url": "https://www.mutopiaproject.org/ftp/GossJ/lauda_anima/lauda_anima.ly",
-        "sha256": "b603787bec701267d5d228fb3eea3994b4e5ce0ec049d135c8f1d0597418240a",
-        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
-        "site": "Mutopia Project"
-      },
-      "output": {
-        "midi": "gossj_lauda_anima/gossj_lauda_anima.mid",
-        "tool": "LilyPond（MIDI 出力）"
-      },
-      "generated_on": ""
-    },
-    {
-      "id": "greatorexhw_gloria_patri_greatorex",
-      "title": "Gloria Patri (Greatorex)",
-      "opus": "",
-      "composer": "Henry Wellington Greatorex (1816-1853), 1851",
-      "composer_death_year": 1853,
-      "source": {
-        "url": "https://www.mutopiaproject.org/ftp/GreatorexHW/gloria_patri_greatorex/gloria_patri_greatorex.ly",
-        "sha256": "5c3d78cf0d661f79109b699326fde156f869309de6638f97ea51db3b9c978cce",
-        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
-        "site": "Mutopia Project"
-      },
-      "output": {
-        "midi": "greatorexhw_gloria_patri_greatorex/greatorexhw_gloria_patri_greatorex.mid",
-        "tool": "LilyPond（MIDI 出力）"
-      },
-      "generated_on": ""
-    },
-    {
-      "id": "greiterm_old_113th",
-      "title": "Old 113th",
-      "opus": "",
-      "composer": "Matthaus Greiter (1500-1552), 1525",
-      "composer_death_year": 1552,
-      "source": {
-        "url": "https://www.mutopiaproject.org/ftp/GreiterM/old_113th/old_113th.ly",
-        "sha256": "10e3c5108caaa499b09c1730a08ce810fefc80a1ab967a7f71b6c71b85a7c9da",
-        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
-        "site": "Mutopia Project"
-      },
-      "output": {
-        "midi": "greiterm_old_113th/greiterm_old_113th.mid",
-        "tool": "LilyPond（MIDI 出力）"
-      },
-      "generated_on": ""
-    },
-    {
-      "id": "grignynd_grigny_fugue_a_5",
-      "title": "Fugue à 5",
-      "opus": "",
-      "composer": "Nicolas de Grigny",
-      "composer_death_year": 1703,
-      "source": {
-        "url": "https://www.mutopiaproject.org/ftp/GrignyNd/Grigny-Fugue_a_5/Grigny-Fugue_a_5.ly",
-        "sha256": "b92bb303678a2e983f4669fd8e5601240ea62e33ee39ab0625dc7129c97056e6",
-        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
-        "site": "Mutopia Project"
-      },
-      "output": {
-        "midi": "grignynd_grigny_fugue_a_5/grignynd_grigny_fugue_a_5.mid",
-        "tool": "LilyPond（MIDI 出力）"
-      },
-      "generated_on": ""
-    },
-    {
-      "id": "haydnjm_lyons",
-      "title": "Lyons",
-      "opus": "",
-      "composer": "Johann Michael Haydn (1737-1806) (possibly spurious); arr. William Gardiner (1770-1853), 1815",
-      "composer_death_year": 1806,
-      "source": {
-        "url": "https://www.mutopiaproject.org/ftp/HaydnJM/lyons/lyons.ly",
-        "sha256": "39c7ad9c9afaf108e39db242104d335e388282db0222366d7727e1765842d4cb",
-        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
-        "site": "Mutopia Project"
-      },
-      "output": {
-        "midi": "haydnjm_lyons/haydnjm_lyons.mid",
-        "tool": "LilyPond（MIDI 出力）"
-      },
-      "generated_on": ""
-    },
-    {
-      "id": "inallsj_fillmore",
-      "title": "Fillmore",
-      "opus": "",
-      "composer": "Jeremiah Inalls",
-      "composer_death_year": 1828,
-      "source": {
-        "url": "https://www.mutopiaproject.org/ftp/InallsJ/fillmore/fillmore.ly",
-        "sha256": "0a23004dc99ff6b555b83d4ff032011ce8de0226162fc23c5ee8c7da4022475c",
-        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
-        "site": "Mutopia Project"
-      },
-      "output": {
-        "midi": "inallsj_fillmore/inallsj_fillmore.mid",
-        "tool": "LilyPond（MIDI 出力）"
-      },
-      "generated_on": ""
-    },
-    {
-      "id": "judewh_galilee_jude",
-      "title": "Galilee",
-      "opus": "",
-      "composer": "William H. Jude (1851-1922), 1874",
-      "composer_death_year": 1922,
-      "source": {
-        "url": "https://www.mutopiaproject.org/ftp/JudeWH/galilee_jude/galilee_jude.ly",
-        "sha256": "23fe4e30df621317cc25c6449b3ccd1caa4f2ac146e4a3214676a59773e3f3de",
-        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
-        "site": "Mutopia Project"
-      },
-      "output": {
-        "midi": "judewh_galilee_jude/judewh_galilee_jude.mid",
-        "tool": "LilyPond（MIDI 出力）"
-      },
-      "generated_on": ""
-    },
-    {
-      "id": "kiallmarkgf_oakbucket",
-      "title": "The Old Oaken Bucket",
-      "opus": "1826",
-      "composer": "George F. Kiallmark",
-      "composer_death_year": 1887,
-      "source": {
-        "url": "https://www.mutopiaproject.org/ftp/KiallmarkGF/oakbucket/oakbucket.ly",
-        "sha256": "ec094a76654b53e1d5901711816e6b15281a3faccc9ab86f42951c3e00012b29",
-        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
-        "site": "Mutopia Project"
-      },
-      "output": {
-        "midi": "kiallmarkgf_oakbucket/kiallmarkgf_oakbucket.mid",
-        "tool": "LilyPond（MIDI 出力）"
-      },
-      "generated_on": ""
-    },
-    {
-      "id": "knapppp_blessed_assurance",
-      "title": "Blessed Assurance",
-      "opus": "",
-      "composer": "Phoebe P. Knapp",
-      "composer_death_year": 1908,
-      "source": {
-        "url": "https://www.mutopiaproject.org/ftp/KnappPP/blessed_assurance/blessed_assurance.ly",
-        "sha256": "828a8b28112acd4f2dc2a0f8e1b98355d0d578e47c6316e5a43725a756d17038",
-        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
-        "site": "Mutopia Project"
-      },
-      "output": {
-        "midi": "knapppp_blessed_assurance/knapppp_blessed_assurance.mid",
-        "tool": "LilyPond（MIDI 出力）"
-      },
-      "generated_on": ""
-    },
-    {
-      "id": "kocherc_dix",
-      "title": "Dix",
-      "opus": "",
-      "composer": "Conrad Kocher (1786-1872), 1838",
-      "composer_death_year": 1872,
-      "source": {
-        "url": "https://www.mutopiaproject.org/ftp/KocherC/dix/dix.ly",
-        "sha256": "b9999d835434535cd634d4fbab114742314a737a705a2404a4cd6af70c0e348c",
-        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
-        "site": "Mutopia Project"
-      },
-      "output": {
-        "midi": "kocherc_dix/kocherc_dix.mid",
-        "tool": "LilyPond（MIDI 出力）"
-      },
-      "generated_on": ""
-    },
-    {
-      "id": "koenigjb_franconia",
-      "title": "Franconia",
-      "opus": "",
-      "composer": "Johann B. Koenig (1691-1758), 1738, arr. William Henry Havergal (1793-1870), 1840",
-      "composer_death_year": 1758,
-      "source": {
-        "url": "https://www.mutopiaproject.org/ftp/KoenigJB/franconia/franconia.ly",
-        "sha256": "fb99a5f3517a47bf29b085a95808296bde230505c40609430a9c9a62f80ab0e9",
-        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
-        "site": "Mutopia Project"
-      },
-      "output": {
-        "midi": "koenigjb_franconia/koenigjb_franconia.mid",
-        "tool": "LilyPond（MIDI 出力）"
-      },
-      "generated_on": ""
-    },
-    {
-      "id": "lowryr_hanson_place",
-      "title": "Hanson Place",
-      "opus": "",
-      "composer": "Robert Lowry (1826-1899), 1864",
-      "composer_death_year": 1899,
-      "source": {
-        "url": "https://www.mutopiaproject.org/ftp/LowryR/hanson_place/hanson_place.ly",
-        "sha256": "d0a6da69dedeec104ad2e727e59287dd1ab0f75b07f44d738ca9d230ee4025fa",
-        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
-        "site": "Mutopia Project"
-      },
-      "output": {
-        "midi": "lowryr_hanson_place/lowryr_hanson_place.mid",
-        "tool": "LilyPond（MIDI 出力）"
-      },
-      "generated_on": ""
-    },
-    {
-      "id": "mannah_angels_story",
-      "title": "Angel's Story",
-      "opus": "",
-      "composer": "Arthur Henry Mann (1850-1929), 1881",
-      "composer_death_year": 1929,
-      "source": {
-        "url": "https://www.mutopiaproject.org/ftp/MannAH/angels_story/angels_story.ly",
-        "sha256": "d998c600097e19f71f9a24bfb5c7f2d4f3d6ac5af7b9ecdddd12fb9a327184c9",
-        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
-        "site": "Mutopia Project"
-      },
-      "output": {
-        "midi": "mannah_angels_story/mannah_angels_story.mid",
-        "tool": "LilyPond（MIDI 出力）"
-      },
-      "generated_on": ""
-    },
-    {
-      "id": "marshsb_martyn",
-      "title": "Martyn",
-      "opus": "",
-      "composer": "Simeon B. Marsh (1798-1875), 1834",
-      "composer_death_year": 1875,
-      "source": {
-        "url": "https://www.mutopiaproject.org/ftp/MarshSB/martyn/martyn.ly",
-        "sha256": "2fb9768d2b1277145c5d9b3baf1ec2ce14f62468387c563ab4d9d3a4ad661466",
-        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
-        "site": "Mutopia Project"
-      },
-      "output": {
-        "midi": "marshsb_martyn/marshsb_martyn.mid",
-        "tool": "LilyPond（MIDI 出力）"
-      },
-      "generated_on": ""
-    },
-    {
-      "id": "mercadantes_nelseggioplacido",
-      "title": "NEL SEGGIO PLACIDO",
-      "opus": "From Opera Andronico (1821)",
-      "composer": "Saverio MERCADANTE",
-      "composer_death_year": 1870,
-      "source": {
-        "url": "https://www.mutopiaproject.org/ftp/MercadanteS/NelSeggioPlacido/NelSeggioPlacido.ly",
-        "sha256": "d140f6cd47e1bc7ab402c40490ea2b8a6a01ee02f6f37bcc8ac2e98be6dbd28c",
-        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
-        "site": "Mutopia Project"
-      },
-      "output": {
-        "midi": "mercadantes_nelseggioplacido/mercadantes_nelseggioplacido.mid",
-        "tool": "LilyPond（MIDI 出力）"
-      },
-      "generated_on": ""
-    },
-    {
-      "id": "messiterah_marion",
-      "title": "Marion",
-      "opus": "",
-      "composer": "Arthur Henry Messiter (1834-1916), 1883",
-      "composer_death_year": 1916,
-      "source": {
-        "url": "https://www.mutopiaproject.org/ftp/MessiterAH/marion/marion.ly",
-        "sha256": "d1fc538b33cdee8c5cde01ce1f5f5803f2c9f9d16aed79f0dac5a57ba04019b0",
-        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
-        "site": "Mutopia Project"
-      },
-      "output": {
-        "midi": "messiterah_marion/messiterah_marion.mid",
-        "tool": "LilyPond（MIDI 出力）"
-      },
-      "generated_on": ""
-    },
-    {
-      "id": "monkwh_eventide",
-      "title": "Eventide",
-      "opus": "",
-      "composer": "William H. Monk (1823-1889), 1861",
-      "composer_death_year": 1889,
-      "source": {
-        "url": "https://www.mutopiaproject.org/ftp/MonkWH/eventide/eventide.ly",
-        "sha256": "afaf42fad2e4ffdfd28ad1c2d26b59434b2a1b0bbfd7a1189cccabb602fd12da",
-        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
-        "site": "Mutopia Project"
-      },
-      "output": {
-        "midi": "monkwh_eventide/monkwh_eventide.mid",
-        "tool": "LilyPond（MIDI 出力）"
-      },
-      "generated_on": ""
-    },
-    {
-      "id": "mooret_lrose",
-      "title": "The Last Rose of Summer",
-      "opus": "",
-      "composer": "Thomas Moore",
-      "composer_death_year": 1833,
-      "source": {
-        "url": "https://www.mutopiaproject.org/ftp/MooreT/lrose/lrose.ly",
-        "sha256": "b0fd103b4068d7a06adc7440df7dd4fec86859852ae915478840d2caed9bcb3a",
-        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
-        "site": "Mutopia Project"
-      },
-      "output": {
-        "midi": "mooret_lrose/mooret_lrose.mid",
-        "tool": "LilyPond（MIDI 出力）"
-      },
-      "generated_on": ""
-    },
-    {
-      "id": "murrayjr_mueller",
-      "title": "Mueller",
-      "opus": "",
-      "composer": "James Ramsey Murray",
-      "composer_death_year": 1905,
-      "source": {
-        "url": "https://www.mutopiaproject.org/ftp/MurrayJR/mueller/mueller.ly",
-        "sha256": "452892017f5b9487375d28787e1caafba190928191563c7a9d42ab1d4ba83f65",
-        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
-        "site": "Mutopia Project"
-      },
-      "output": {
-        "midi": "murrayjr_mueller/murrayjr_mueller.mid",
-        "tool": "LilyPond（MIDI 出力）"
-      },
-      "generated_on": ""
-    },
-    {
-      "id": "peaceal_st_margaret_peace",
-      "title": "St. Margaret",
-      "opus": "",
-      "composer": "Albert Lister Peace (1844-1912), 1884",
-      "composer_death_year": 1912,
-      "source": {
-        "url": "https://www.mutopiaproject.org/ftp/PeaceAL/st_margaret_peace/st_margaret_peace.ly",
-        "sha256": "fc62fbba07daba22aff77eca3ce24d31b544cd19b58047ebefdd3543d27848ae",
-        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
-        "site": "Mutopia Project"
-      },
-      "output": {
-        "midi": "peaceal_st_margaret_peace/peaceal_st_margaret_peace.mid",
-        "tool": "LilyPond（MIDI 出力）"
-      },
-      "generated_on": ""
-    },
-    {
-      "id": "rednerlh_st_louis",
-      "title": "St. Louis",
-      "opus": "",
-      "composer": "Lewis H. Redner (1830-1908), 1868",
-      "composer_death_year": 1908,
-      "source": {
-        "url": "https://www.mutopiaproject.org/ftp/RednerLH/st_louis/st_louis.ly",
-        "sha256": "302611825c0733e76a878e8b1b4960b850ba3c21542c1fe4ba2a002160ee0d68",
-        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
-        "site": "Mutopia Project"
-      },
-      "output": {
-        "midi": "rednerlh_st_louis/rednerlh_st_louis.mid",
-        "tool": "LilyPond（MIDI 出力）"
-      },
-      "generated_on": ""
-    },
-    {
-      "id": "scottchf_openeyes",
-      "title": "Open My Eyes",
-      "opus": "",
-      "composer": "Clara H. Fiske Scott (1841-1897), 1895",
-      "composer_death_year": 1897,
-      "source": {
-        "url": "https://www.mutopiaproject.org/ftp/ScottCHF/openeyes/openeyes.ly",
-        "sha256": "03919adcd95454c083ad0244cac69597b71cd87407c8f6087dc99cf055833017",
-        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
-        "site": "Mutopia Project"
-      },
-      "output": {
-        "midi": "scottchf_openeyes/scottchf_openeyes.mid",
-        "tool": "LilyPond（MIDI 出力）"
-      },
-      "generated_on": ""
-    },
-    {
-      "id": "sherwinwf_bread_of_life",
-      "title": "Bread of Life",
-      "opus": "",
-      "composer": "William F. Sherwin (1826-1888),1877",
-      "composer_death_year": 1888,
-      "source": {
-        "url": "https://www.mutopiaproject.org/ftp/SherwinWF/bread_of_life/bread_of_life.ly",
-        "sha256": "96960b523d2fd17e48de96bfc127d66ba8bf7e44ccfc6835c2dd1a6b451da868",
-        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
-        "site": "Mutopia Project"
-      },
-      "output": {
-        "midi": "sherwinwf_bread_of_life/sherwinwf_bread_of_life.mid",
-        "tool": "LilyPond（MIDI 出力）"
-      },
-      "generated_on": ""
-    },
-    {
-      "id": "smartht_regent_square",
-      "title": "Regent Square",
-      "opus": "",
-      "composer": "Henry Thomas Smart (1813-1879), 1867",
-      "composer_death_year": 1879,
-      "source": {
-        "url": "https://www.mutopiaproject.org/ftp/SmartHT/regent_square/regent_square.ly",
-        "sha256": "87554f56f869878415a550582d47d8e5686dadcc4b52c4e2eb20708b094c6bbe",
-        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
-        "site": "Mutopia Project"
-      },
-      "output": {
-        "midi": "smartht_regent_square/smartht_regent_square.mid",
-        "tool": "LilyPond（MIDI 出力）"
-      },
-      "generated_on": ""
-    },
-    {
-      "id": "teschnerm_st_theodulph",
-      "title": "St. Theodulph",
-      "opus": "",
-      "composer": "Melchior Teschner (1584-1635), 1615",
-      "composer_death_year": 1635,
-      "source": {
-        "url": "https://www.mutopiaproject.org/ftp/TeschnerM/st_theodulph/st_theodulph.ly",
-        "sha256": "e5920eae03fdcba81205dea77ad3a613634d561c961dc33f971e82c7338da6c7",
-        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
-        "site": "Mutopia Project"
-      },
-      "output": {
-        "midi": "teschnerm_st_theodulph/teschnerm_st_theodulph.mid",
-        "tool": "LilyPond（MIDI 出力）"
-      },
-      "generated_on": ""
-    },
-    {
-      "id": "tiddemanm_ibstone",
-      "title": "Ibstone",
-      "opus": "",
-      "composer": "Maria Tiddeman (1837-1909), 1875",
-      "composer_death_year": 1909,
-      "source": {
-        "url": "https://www.mutopiaproject.org/ftp/TiddemanM/ibstone/ibstone.ly",
-        "sha256": "14d53e6b703583110c46bd63c31410b576026aa65c9ec54019410b2850280407",
-        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
-        "site": "Mutopia Project"
-      },
-      "output": {
-        "midi": "tiddemanm_ibstone/tiddemanm_ibstone.mid",
-        "tool": "LilyPond（MIDI 出力）"
-      },
-      "generated_on": ""
-    },
-    {
-      "id": "tourjeele_wellesly",
-      "title": "Wellesley",
-      "opus": "",
-      "composer": "Lizzie E. Tourjee, (1858-1913), 1878",
-      "composer_death_year": 1913,
-      "source": {
-        "url": "https://www.mutopiaproject.org/ftp/TourjeeLE/wellesly/wellesly.ly",
-        "sha256": "51e24faa1472ccdc39d3640dcbe802aed0db301fb6e0e78588db345f2996b5fd",
-        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
-        "site": "Mutopia Project"
-      },
-      "output": {
-        "midi": "tourjeele_wellesly/tourjeele_wellesly.mid",
-        "tool": "LilyPond（MIDI 出力）"
-      },
-      "generated_on": ""
-    },
-    {
-      "id": "williamsr_llanfair",
-      "title": "Llanfair",
-      "opus": "",
-      "composer": "Robert Williams (1782-1818), 1817",
-      "composer_death_year": 1818,
-      "source": {
-        "url": "https://www.mutopiaproject.org/ftp/WilliamsR/llanfair/llanfair.ly",
-        "sha256": "254303464fd4fbf817448c670834b70f2c3e674667f23402b4ed450026c86e18",
-        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
-        "site": "Mutopia Project"
-      },
-      "output": {
-        "midi": "williamsr_llanfair/williamsr_llanfair.mid",
-        "tool": "LilyPond（MIDI 出力）"
-      },
-      "generated_on": ""
-    },
-    {
-      "id": "willisrs_carol",
-      "title": "Carol",
-      "opus": "",
-      "composer": "Richard Storrs Willis (1819-1900), 1850",
-      "composer_death_year": 1900,
-      "source": {
-        "url": "https://www.mutopiaproject.org/ftp/WillisRS/carol/carol.ly",
-        "sha256": "721e2c5bf7efe5cd0038c5ad6e62bcf591be2af910c74d5aa2b2e672c7f256ed",
-        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
-        "site": "Mutopia Project"
-      },
-      "output": {
-        "midi": "willisrs_carol/willisrs_carol.mid",
-        "tool": "LilyPond（MIDI 出力）"
-      },
-      "generated_on": ""
-    },
-    {
-      "id": "wittcf_stuttgart",
-      "title": "Stuttgart",
-      "opus": "",
-      "composer": "Christian Friedrich Witt",
-      "composer_death_year": 1716,
-      "source": {
-        "url": "https://www.mutopiaproject.org/ftp/WittCF/stuttgart/stuttgart.ly",
-        "sha256": "edf23c1b71a4edb8033864fdba6f3646cb457650471d96f33159c276adb89583",
-        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
-        "site": "Mutopia Project"
-      },
-      "output": {
-        "midi": "wittcf_stuttgart/wittcf_stuttgart.mid",
-        "tool": "LilyPond（MIDI 出力）"
-      },
-      "generated_on": ""
-    },
-    {
-      "id": "wyethj_nettleton",
-      "title": "Netteton",
-      "opus": "",
-      "composer": "John Wyeth (1770-1858), 1813",
-      "composer_death_year": 1858,
-      "source": {
-        "url": "https://www.mutopiaproject.org/ftp/WyethJ/nettleton/nettleton.ly",
-        "sha256": "50037b9400499b3ce16a4a0dd5dddbf8daf0005af4c4bd23323299ed6b544814",
-        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
-        "site": "Mutopia Project"
-      },
-      "output": {
-        "midi": "wyethj_nettleton/wyethj_nettleton.mid",
-        "tool": "LilyPond（MIDI 出力）"
-      },
-      "generated_on": ""
+      "generated_on": "2026-11-29"
     },
     {
       "id": "abtf_swallows",
@@ -1474,301 +778,16 @@
         "url": "https://www.mutopiaproject.org/ftp/AbtF/swallows/swallows.ly",
         "sha256": "a6c2da4393c74c005bcbe15dff0bda944d75e9632c2f22c46248b629a9d37d67",
         "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
-        "site": "Mutopia Project"
+        "site": "Mutopia Project",
+        "normalized": [
+          "\\lyricsto の書き換え 3 件（LilyPond 2.20 以降の書き方へ）"
+        ]
       },
       "output": {
         "midi": "abtf_swallows/abtf_swallows.mid",
         "tool": "LilyPond（MIDI 出力）"
       },
-      "generated_on": ""
-    },
-    {
-      "id": "adama_minuit_chretiens",
-      "title": "Minuit Chrétiens",
-      "opus": "",
-      "composer": "Adolphe Adam",
-      "composer_death_year": 1856,
-      "source": {
-        "url": "https://www.mutopiaproject.org/ftp/AdamA/minuit_chretiens/minuit_chretiens.ly",
-        "sha256": "87d8e75787261504ba111364d625d04bbda429d2c3e95badeab1f0ce42ab0d3d",
-        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
-        "site": "Mutopia Project"
-      },
-      "output": {
-        "midi": "adama_minuit_chretiens/adama_minuit_chretiens.mid",
-        "tool": "LilyPond（MIDI 出力）"
-      },
-      "generated_on": ""
-    },
-    {
-      "id": "ascherj_alice",
-      "title": "Alice, Where Art Thou?",
-      "opus": "",
-      "composer": "Joseph Ascher",
-      "composer_death_year": 1869,
-      "source": {
-        "url": "https://www.mutopiaproject.org/ftp/AscherJ/alice/alice.ly",
-        "sha256": "6dafb20aaf16caa59062b1b8b6242f81dbaf7525076b620bae0a315e07550eef",
-        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
-        "site": "Mutopia Project"
-      },
-      "output": {
-        "midi": "ascherj_alice/ascherj_alice.mid",
-        "tool": "LilyPond（MIDI 出力）"
-      },
-      "generated_on": ""
-    },
-    {
-      "id": "lutherm_ein_feste_burg",
-      "title": "Ein' Feste Burg",
-      "opus": "",
-      "composer": "Martin Luther (1483-1546), ca. 1529",
-      "composer_death_year": 1546,
-      "source": {
-        "url": "https://www.mutopiaproject.org/ftp/LutherM/ein_feste_burg/ein_feste_burg.ly",
-        "sha256": "db6a3526fb4b3114adb5f97884bf486d81d4be656391260b17bb54a8ec2b2263",
-        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
-        "site": "Mutopia Project"
-      },
-      "output": {
-        "midi": "lutherm_ein_feste_burg/lutherm_ein_feste_burg.mid",
-        "tool": "LilyPond（MIDI 出力）"
-      },
-      "generated_on": ""
-    },
-    {
-      "id": "wadejf_adeste_fideles",
-      "title": "Adeste Fideles",
-      "opus": "",
-      "composer": "John Francis Wade (1711-1786), circa 1743",
-      "composer_death_year": 1786,
-      "source": {
-        "url": "https://www.mutopiaproject.org/ftp/WadeJF/adeste_fideles/adeste_fideles.ly",
-        "sha256": "75e2152e43828a22e02632d57c5bf9a8325734a5b6132264c4021a51cc20a644",
-        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
-        "site": "Mutopia Project"
-      },
-      "output": {
-        "midi": "wadejf_adeste_fideles/wadejf_adeste_fideles.mid",
-        "tool": "LilyPond（MIDI 出力）"
-      },
-      "generated_on": ""
-    },
-    {
-      "id": "bradburywb_bradbury",
-      "title": "Bradbury",
-      "opus": "",
-      "composer": "William B. Bradbury (1816-1868), 1859",
-      "composer_death_year": 1868,
-      "source": {
-        "url": "https://www.mutopiaproject.org/ftp/BradburyWB/bradbury/bradbury.ly",
-        "sha256": "c38e6f51402ef6ce526982fd41dd69339c293662e39656d3e9033c567e8e41b0",
-        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
-        "site": "Mutopia Project"
-      },
-      "output": {
-        "midi": "bradburywb_bradbury/bradburywb_bradbury.mid",
-        "tool": "LilyPond（MIDI 出力）"
-      },
-      "generated_on": ""
-    },
-    {
-      "id": "bradburywb_he_leadeth_me",
-      "title": "He Leadeth Me",
-      "opus": "",
-      "composer": "William B. Bradbury (1816-1868), 1864",
-      "composer_death_year": 1868,
-      "source": {
-        "url": "https://www.mutopiaproject.org/ftp/BradburyWB/he_leadeth_me/he_leadeth_me.ly",
-        "sha256": "adfffa2ff1f0ae2445a6e503f3fc6789e7b99cab47892682d3a6ce2942e96bb6",
-        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
-        "site": "Mutopia Project"
-      },
-      "output": {
-        "midi": "bradburywb_he_leadeth_me/bradburywb_he_leadeth_me.mid",
-        "tool": "LilyPond（MIDI 出力）"
-      },
-      "generated_on": ""
-    },
-    {
-      "id": "dykesjb_melita",
-      "title": "Melita",
-      "opus": "",
-      "composer": "John Bacchus Dykes (1823-1876), 1861",
-      "composer_death_year": 1876,
-      "source": {
-        "url": "https://www.mutopiaproject.org/ftp/DykesJB/melita/melita.ly",
-        "sha256": "f6f034686938e61d2ba789403196118116d99ce6ba2a6820a9423d9dfb62553f",
-        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
-        "site": "Mutopia Project"
-      },
-      "output": {
-        "midi": "dykesjb_melita/dykesjb_melita.mid",
-        "tool": "LilyPond（MIDI 出力）"
-      },
-      "generated_on": ""
-    },
-    {
-      "id": "dykesjb_nicaea",
-      "title": "Nicaea",
-      "opus": "",
-      "composer": "John Bacchus Dykes (1823-1876), 1861",
-      "composer_death_year": 1876,
-      "source": {
-        "url": "https://www.mutopiaproject.org/ftp/DykesJB/nicaea/nicaea.ly",
-        "sha256": "dfb2f95db15dee1423ec51d5d5d48df7d0e892984fd4d011508c1a35a70b6890",
-        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
-        "site": "Mutopia Project"
-      },
-      "output": {
-        "midi": "dykesjb_nicaea/dykesjb_nicaea.mid",
-        "tool": "LilyPond（MIDI 出力）"
-      },
-      "generated_on": ""
-    },
-    {
-      "id": "dykesjb_st_agnes",
-      "title": "St. Agnes",
-      "opus": "",
-      "composer": "John Bacchus Dykes (1823-1876), 1866",
-      "composer_death_year": 1876,
-      "source": {
-        "url": "https://www.mutopiaproject.org/ftp/DykesJB/st_agnes/st_agnes.ly",
-        "sha256": "1e64fb2d4b381b0c74e0f60d0065451fd2a8ac8bb194527957049c769af73f9f",
-        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
-        "site": "Mutopia Project"
-      },
-      "output": {
-        "midi": "dykesjb_st_agnes/dykesjb_st_agnes.mid",
-        "tool": "LilyPond（MIDI 出力）"
-      },
-      "generated_on": ""
-    },
-    {
-      "id": "gruberfx_stille_nacht",
-      "title": "Stille  Nacht",
-      "opus": "",
-      "composer": "Franz Gruber",
-      "composer_death_year": 1863,
-      "source": {
-        "url": "https://www.mutopiaproject.org/ftp/GruberFX/stille_nacht/stille_nacht.ly",
-        "sha256": "41ac15027dc4626bd7d18beae68ef8a23fe2359e5f6ac618d5a2366e81aa4151",
-        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
-        "site": "Mutopia Project"
-      },
-      "output": {
-        "midi": "gruberfx_stille_nacht/gruberfx_stille_nacht.mid",
-        "tool": "LilyPond（MIDI 出力）"
-      },
-      "generated_on": ""
-    },
-    {
-      "id": "holstgt_cranham",
-      "title": "Cranham",
-      "opus": "",
-      "composer": "Gustav Theodore Holst (1874-1934), 1906",
-      "composer_death_year": 1934,
-      "source": {
-        "url": "https://www.mutopiaproject.org/ftp/HolstGT/cranham/cranham.ly",
-        "sha256": "e5ffd19b9aab0b5789b120e633151a8d5d8b97786646ead8cfb85b321fb073a0",
-        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
-        "site": "Mutopia Project"
-      },
-      "output": {
-        "midi": "holstgt_cranham/holstgt_cranham.mid",
-        "tool": "LilyPond（MIDI 出力）"
-      },
-      "generated_on": ""
-    },
-    {
-      "id": "masonl_boylston",
-      "title": "Boylston",
-      "opus": "",
-      "composer": "Lowell Mason (1792-1872), 1832",
-      "composer_death_year": 1872,
-      "source": {
-        "url": "https://www.mutopiaproject.org/ftp/MasonL/boylston/boylston.ly",
-        "sha256": "71d658f737cca58b0de9e85e027c51471fe46a7a9e16be40b6a0ed923bb00e3d",
-        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
-        "site": "Mutopia Project"
-      },
-      "output": {
-        "midi": "masonl_boylston/masonl_boylston.mid",
-        "tool": "LilyPond（MIDI 出力）"
-      },
-      "generated_on": ""
-    },
-    {
-      "id": "masonl_olivet_mason",
-      "title": "Olivet (Mason)",
-      "opus": "",
-      "composer": "Lowell Mason (1792-1872), 1830",
-      "composer_death_year": 1872,
-      "source": {
-        "url": "https://www.mutopiaproject.org/ftp/MasonL/olivet_mason/olivet_mason.ly",
-        "sha256": "9336c830e2dafcbab59f940e80c29706e4d91a7c1c32310bb8e33a3bc25c7e55",
-        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
-        "site": "Mutopia Project"
-      },
-      "output": {
-        "midi": "masonl_olivet_mason/masonl_olivet_mason.mid",
-        "tool": "LilyPond（MIDI 出力）"
-      },
-      "generated_on": ""
-    },
-    {
-      "id": "weckmannm_mwfan",
-      "title": "Fantasia d moll",
-      "opus": "",
-      "composer": "Matthias Weckmann",
-      "composer_death_year": 1674,
-      "source": {
-        "url": "https://www.mutopiaproject.org/ftp/WeckmannM/MWfan/MWfan.ly",
-        "sha256": "74e725d3f9d9924b3d0a1dcce715f8b8fb2b2c600b624d57e014f3432841c9bb",
-        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
-        "site": "Mutopia Project"
-      },
-      "output": {
-        "midi": "weckmannm_mwfan/weckmannm_mwfan.mid",
-        "tool": "LilyPond（MIDI 出力）"
-      },
-      "generated_on": ""
-    },
-    {
-      "id": "rootgf_musairch",
-      "title": "There's Music in the Air",
-      "opus": "",
-      "composer": "Geo. F. Root",
-      "composer_death_year": 1895,
-      "source": {
-        "url": "https://www.mutopiaproject.org/ftp/RootGF/MusAirCh/MusAirCh.ly",
-        "sha256": "26d00b653294ebe832190e9a0beca8192e4544c57d9afcef5e87fdbb3b6ec8f5",
-        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
-        "site": "Mutopia Project"
-      },
-      "output": {
-        "midi": "rootgf_musairch/rootgf_musairch.mid",
-        "tool": "LilyPond（MIDI 出力）"
-      },
-      "generated_on": ""
-    },
-    {
-      "id": "rootgf_chair",
-      "title": "The Vacant Chair",
-      "opus": "",
-      "composer": "Geo. F. Root",
-      "composer_death_year": 1895,
-      "source": {
-        "url": "https://www.mutopiaproject.org/ftp/RootGF/chair/chair.ly",
-        "sha256": "9325ff8be115a65f9fb3865cca365976e21048be854a3d9b8f1ea22f6af2f502",
-        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
-        "site": "Mutopia Project"
-      },
-      "output": {
-        "midi": "rootgf_chair/rootgf_chair.mid",
-        "tool": "LilyPond（MIDI 出力）"
-      },
-      "generated_on": ""
+      "generated_on": "2026-11-29"
     },
     {
       "id": "rootgf_musicinair",
@@ -1780,32 +799,74 @@
         "url": "https://www.mutopiaproject.org/ftp/RootGF/musicinair/musicinair.ly",
         "sha256": "444acae94d17f977c5aa390360426347e348f294eed89a6abe4757ba395ffb75",
         "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
-        "site": "Mutopia Project"
+        "site": "Mutopia Project",
+        "normalized": [
+          "\\lyricsto の書き換え 3 件（LilyPond 2.20 以降の書き方へ）"
+        ]
       },
       "output": {
         "midi": "rootgf_musicinair/rootgf_musicinair.mid",
         "tool": "LilyPond（MIDI 出力）"
       },
-      "generated_on": ""
-    },
-    {
-      "id": "doanewh_i_am_thine_o_lord",
-      "title": "I Am Thine",
-      "opus": "",
-      "composer": "William Howard Doane (1832-1915), 1875",
-      "composer_death_year": 1915,
-      "source": {
-        "url": "https://www.mutopiaproject.org/ftp/DoaneWH/i_am_Thine_o_Lord/i_am_Thine_o_Lord.ly",
-        "sha256": "c9c566491d4e07b5b92877a1a2fb374cd366cd36d43be73efdcb02c7c3c5db4c",
-        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
-        "site": "Mutopia Project"
-      },
-      "output": {
-        "midi": "doanewh_i_am_thine_o_lord/doanewh_i_am_thine_o_lord.mid",
-        "tool": "LilyPond（MIDI 出力）"
-      },
-      "generated_on": ""
+      "generated_on": "2026-11-29"
     }
   ],
-  "failed": {}
+  "failed": {
+    "bishophr_homeshome": "MIDI の生成に失敗しました:",
+    "blisspp_villeduh": "MIDI の生成に失敗しました:",
+    "claribel_oldsong": "MIDI の生成に失敗しました:",
+    "croftw_st_anne": "MIDI の生成に失敗しました:",
+    "dickinsoncj_agape": "MIDI の生成に失敗しました:",
+    "emmettdd_bmh": "MIDI の生成に失敗しました:",
+    "gauntletthj_irby": "MIDI の生成に失敗しました:",
+    "glasercg_azmon": "MIDI の生成に失敗しました:",
+    "gossj_lauda_anima": "MIDI の生成に失敗しました:",
+    "greatorexhw_gloria_patri_greatorex": "MIDI の生成に失敗しました:",
+    "greiterm_old_113th": "MIDI の生成に失敗しました:",
+    "grignynd_grigny_fugue_a_5": "MIDI の生成に失敗しました:",
+    "haydnjm_lyons": "MIDI の生成に失敗しました:",
+    "inallsj_fillmore": "MIDI の生成に失敗しました:",
+    "judewh_galilee_jude": "MIDI の生成に失敗しました:",
+    "kiallmarkgf_oakbucket": "MIDI の生成に失敗しました:",
+    "knapppp_blessed_assurance": "MIDI の生成に失敗しました:",
+    "kocherc_dix": "MIDI の生成に失敗しました:",
+    "koenigjb_franconia": "MIDI の生成に失敗しました:",
+    "lowryr_hanson_place": "MIDI の生成に失敗しました:",
+    "mannah_angels_story": "MIDI の生成に失敗しました:",
+    "marshsb_martyn": "MIDI の生成に失敗しました:",
+    "mercadantes_nelseggioplacido": "MIDI の生成に失敗しました:",
+    "messiterah_marion": "MIDI の生成に失敗しました:",
+    "monkwh_eventide": "MIDI の生成に失敗しました:",
+    "mooret_lrose": "MIDI の生成に失敗しました:",
+    "murrayjr_mueller": "MIDI の生成に失敗しました:",
+    "peaceal_st_margaret_peace": "MIDI の生成に失敗しました:",
+    "rednerlh_st_louis": "MIDI の生成に失敗しました:",
+    "scottchf_openeyes": "MIDI の生成に失敗しました:",
+    "sherwinwf_bread_of_life": "MIDI の生成に失敗しました:",
+    "smartht_regent_square": "MIDI の生成に失敗しました:",
+    "teschnerm_st_theodulph": "MIDI の生成に失敗しました:",
+    "tiddemanm_ibstone": "MIDI の生成に失敗しました:",
+    "tourjeele_wellesly": "MIDI の生成に失敗しました:",
+    "williamsr_llanfair": "MIDI の生成に失敗しました:",
+    "willisrs_carol": "MIDI の生成に失敗しました:",
+    "wittcf_stuttgart": "MIDI の生成に失敗しました:",
+    "wyethj_nettleton": "MIDI の生成に失敗しました:",
+    "adama_minuit_chretiens": "MIDI の生成に失敗しました:",
+    "ascherj_alice": "MIDI の生成に失敗しました:",
+    "lutherm_ein_feste_burg": "MIDI の生成に失敗しました:",
+    "wadejf_adeste_fideles": "MIDI の生成に失敗しました:",
+    "bradburywb_bradbury": "MIDI の生成に失敗しました:",
+    "bradburywb_he_leadeth_me": "MIDI の生成に失敗しました:",
+    "dykesjb_melita": "MIDI の生成に失敗しました:",
+    "dykesjb_nicaea": "MIDI の生成に失敗しました:",
+    "dykesjb_st_agnes": "MIDI の生成に失敗しました:",
+    "gruberfx_stille_nacht": "MIDI の生成に失敗しました:",
+    "holstgt_cranham": "MIDI の生成に失敗しました:",
+    "masonl_boylston": "MIDI の生成に失敗しました:",
+    "masonl_olivet_mason": "MIDI の生成に失敗しました:",
+    "weckmannm_mwfan": "MIDI の生成に失敗しました:",
+    "rootgf_musairch": "MIDI の生成に失敗しました:",
+    "rootgf_chair": "MIDI の生成に失敗しました:",
+    "doanewh_i_am_thine_o_lord": "MIDI の生成に失敗しました:"
+  }
 }

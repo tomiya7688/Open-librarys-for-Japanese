@@ -53,6 +53,10 @@
 | mozartwa_mozart_abendruhe | Abendruhe | Wolfgang Amadeus Mozart（没 1791） | MIDI | Mutopia Project の LilyPond 原典 |
 | bachjs_nun_komm_28 | 28. Nun komm, der Heiden Heiland. | arr. and harm. J.S. Bach（没 1750） | MIDI | Mutopia Project の LilyPond 原典 |
 | bachjs_o_haupt_voll_blut | Choral \ | J.S. Bach（没 1750） | MIDI | Mutopia Project の LilyPond 原典 |
+| adamss_bluemtns | The Blue Alsatian Mountains | Stephen Adams（没 1913） | MIDI | Mutopia Project の LilyPond 原典 |
+| glovercw_thinkhome | Do They Think of Me At Home?（circ. 1851） | Charles W. Glover（没 1868） | MIDI | Mutopia Project の LilyPond 原典 |
+| abtf_swallows | When the Swallows Homeward Fly（c. 1846） | Franz Abt（没 1885） | MIDI | Mutopia Project の LilyPond 原典 |
+| rootgf_musicinair | There's Music in the Air | Geo. F. Root（没 1895） | MIDI | Mutopia Project の LilyPond 原典 |
 
 ## 使い方
 
