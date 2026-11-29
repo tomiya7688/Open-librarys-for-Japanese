@@ -1016,6 +1016,38 @@
       "aesthetics_mean": 7.344
     },
     {
+      "id": "mozartwa_aveverumm",
+      "title": "Ave, verum corpus",
+      "opus": "",
+      "composer": "Wolfgang Amadeus Mozart (1756–1791), 1791",
+      "composer_death_year": 1791,
+      "source": {
+        "url": "https://www.mutopiaproject.org/ftp/MozartWA/AveverumM/AveverumM.ly",
+        "composer_dir": "MozartWA",
+        "work_dir": "AveverumM",
+        "sha256": "5afdeedfda8d5120b7c1adf422ecf534dc169bfac78bca204620ce90c0fb93c2",
+        "license": "Mutopia Project の表示では Creative Commons Attribution（帰属表示が必要。派生にも同じ表示を残す）",
+        "license_code": "CC-BY",
+        "site": "Mutopia Project",
+        "normalized": [
+          "convert-ly で古い記法を変換（LilyPond 2.24 系）"
+        ]
+      },
+      "output": {
+        "midi": "mozartwa_aveverumm/mozartwa_aveverumm.mid",
+        "tool": "LilyPond（MIDI 出力）"
+      },
+      "generated_on": "2026-11-29",
+      "aesthetics": {
+        "CE": 6.371,
+        "CU": 7.488,
+        "PC": 2.453,
+        "PQ": 8.048,
+        "segments": 2
+      },
+      "aesthetics_mean": 7.302
+    },
+    {
       "id": "rootgf_chair",
       "title": "The Vacant Chair",
       "opus": "",
@@ -1123,6 +1155,38 @@
         "segments": 1
       },
       "aesthetics_mean": 7.233
+    },
+    {
+      "id": "spohrl_daslied",
+      "title": "Das Lied",
+      "opus": "",
+      "composer": "Ludwig Spohr",
+      "composer_death_year": 1859,
+      "source": {
+        "url": "https://www.mutopiaproject.org/ftp/SpohrL/daslied/daslied.ly",
+        "composer_dir": "SpohrL",
+        "work_dir": "daslied",
+        "sha256": "6235a2fa1a3d269fa19842d05e3a6eefbc74ca74e3b362f0d0d54d82f6874cff",
+        "license": "Mutopia Project の表示では Creative Commons Attribution（帰属表示が必要。派生にも同じ表示を残す）",
+        "license_code": "CC-BY",
+        "site": "Mutopia Project",
+        "normalized": [
+          "convert-ly で古い記法を変換（LilyPond 2.24 系）"
+        ]
+      },
+      "output": {
+        "midi": "spohrl_daslied/spohrl_daslied.mid",
+        "tool": "LilyPond（MIDI 出力）"
+      },
+      "generated_on": "2026-11-29",
+      "aesthetics": {
+        "CE": 6.104,
+        "CU": 7.356,
+        "PC": 2.284,
+        "PQ": 7.988,
+        "segments": 1
+      },
+      "aesthetics_mean": 7.149
     },
     {
       "id": "behrf_in_may_piano",
@@ -1427,6 +1491,38 @@
       "aesthetics_mean": 7.055
     },
     {
+      "id": "wernerh_heidenroeslein",
+      "title": "Heidenröslein",
+      "opus": "",
+      "composer": "Heinrich Werner (1800–1833), 1829",
+      "composer_death_year": 1833,
+      "source": {
+        "url": "https://www.mutopiaproject.org/ftp/WernerH/Heidenroeslein/Heidenroeslein.ly",
+        "composer_dir": "WernerH",
+        "work_dir": "Heidenroeslein",
+        "sha256": "d1c4c55e6e034baa40433980ffc0e0c6c938020f930f4d09d2374e5049defa2f",
+        "license": "Mutopia Project の表示では Creative Commons Attribution（帰属表示が必要。派生にも同じ表示を残す）",
+        "license_code": "CC-BY",
+        "site": "Mutopia Project",
+        "normalized": [
+          "convert-ly で古い記法を変換（LilyPond 2.24 系）"
+        ]
+      },
+      "output": {
+        "midi": "wernerh_heidenroeslein/wernerh_heidenroeslein.mid",
+        "tool": "LilyPond（MIDI 出力）"
+      },
+      "generated_on": "2026-11-29",
+      "aesthetics": {
+        "CE": 6.321,
+        "CU": 7.398,
+        "PC": 3.907,
+        "PQ": 7.423,
+        "segments": 1
+      },
+      "aesthetics_mean": 7.047
+    },
+    {
       "id": "titelouzej_ave_maris_stella_2e_verset",
       "title": "Ave Maris Stella",
       "opus": "",
@@ -1630,6 +1726,38 @@
       "aesthetics_mean": 6.995
     },
     {
+      "id": "schreckg_vomhimmelhoch",
+      "title": "Vom Himmel hoch, da komm ich her",
+      "opus": "",
+      "composer": "Martin Luther (1483–1546), 1539",
+      "composer_death_year": 1546,
+      "source": {
+        "url": "https://www.mutopiaproject.org/ftp/SchreckG/VomHimmelhoch/VomHimmelhoch.ly",
+        "composer_dir": "SchreckG",
+        "work_dir": "VomHimmelhoch",
+        "sha256": "e371c67cf7eda987557347df58b7bb90df446808aa9de57ebddb1c1fa0ccb5ef",
+        "license": "Mutopia Project の表示では Creative Commons Attribution（帰属表示が必要。派生にも同じ表示を残す）",
+        "license_code": "CC-BY",
+        "site": "Mutopia Project",
+        "normalized": [
+          "convert-ly で古い記法を変換（LilyPond 2.24 系）"
+        ]
+      },
+      "output": {
+        "midi": "schreckg_vomhimmelhoch/schreckg_vomhimmelhoch.mid",
+        "tool": "LilyPond（MIDI 出力）"
+      },
+      "generated_on": "2026-11-29",
+      "aesthetics": {
+        "CE": 6.198,
+        "CU": 7.49,
+        "PC": 3.489,
+        "PQ": 7.286,
+        "segments": 1
+      },
+      "aesthetics_mean": 6.991
+    },
+    {
       "id": "titelouzej_cae3",
       "title": "Ad Cœnam",
       "opus": "",
@@ -1694,6 +1822,38 @@
         "segments": 3
       },
       "aesthetics_mean": 6.914
+    },
+    {
+      "id": "benoitp_benoit_ave_maria",
+      "title": "Ave Maria",
+      "opus": "Opus 1",
+      "composer": "Peter Benoit",
+      "composer_death_year": 1901,
+      "source": {
+        "url": "https://www.mutopiaproject.org/ftp/BenoitP/benoit_ave_maria/benoit_ave_maria.ly",
+        "composer_dir": "BenoitP",
+        "work_dir": "benoit_ave_maria",
+        "sha256": "ba0a26df2da4dc82d1f1f9cad6e0d8ee922518bc81a5f407b45d2c54f3469c2c",
+        "license": "Mutopia Project の表示では Creative Commons Attribution（帰属表示が必要。派生にも同じ表示を残す）",
+        "license_code": "CC-BY",
+        "site": "Mutopia Project",
+        "normalized": [
+          "convert-ly で古い記法を変換（LilyPond 2.24 系）"
+        ]
+      },
+      "output": {
+        "midi": "benoitp_benoit_ave_maria/benoitp_benoit_ave_maria.mid",
+        "tool": "LilyPond（MIDI 出力）"
+      },
+      "generated_on": "2026-11-29",
+      "aesthetics": {
+        "CE": 5.763,
+        "CU": 7.376,
+        "PC": 3.516,
+        "PQ": 7.536,
+        "segments": 6
+      },
+      "aesthetics_mean": 6.892
     },
     {
       "id": "lottia_crucifixus_a_10_voce",
@@ -1762,6 +1922,70 @@
       "aesthetics_mean": 6.857
     },
     {
+      "id": "methfessela_weihelied",
+      "title": "Deutsches Weihelied",
+      "opus": "",
+      "composer": "Albert Methfessel (1785–1869), 1811",
+      "composer_death_year": 1869,
+      "source": {
+        "url": "https://www.mutopiaproject.org/ftp/MethfesselA/Weihelied/Weihelied.ly",
+        "composer_dir": "MethfesselA",
+        "work_dir": "Weihelied",
+        "sha256": "36e22dd604e014ed7644c28e5e93e581f06a9ea9b8f6e35544db843360aefc6c",
+        "license": "Mutopia Project の表示では Creative Commons Attribution（帰属表示が必要。派生にも同じ表示を残す）",
+        "license_code": "CC-BY",
+        "site": "Mutopia Project",
+        "normalized": [
+          "convert-ly で古い記法を変換（LilyPond 2.24 系）"
+        ]
+      },
+      "output": {
+        "midi": "methfessela_weihelied/methfessela_weihelied.mid",
+        "tool": "LilyPond（MIDI 出力）"
+      },
+      "generated_on": "2026-11-29",
+      "aesthetics": {
+        "CE": 5.655,
+        "CU": 7.232,
+        "PC": 3.322,
+        "PQ": 7.526,
+        "segments": 1
+      },
+      "aesthetics_mean": 6.804
+    },
+    {
+      "id": "haydnfj_deutschlandlied",
+      "title": "Das Lied der Deutschen",
+      "opus": "",
+      "composer": "Joseph Haydn (1732–1809), 1797",
+      "composer_death_year": 1809,
+      "source": {
+        "url": "https://www.mutopiaproject.org/ftp/HaydnFJ/Deutschlandlied/Deutschlandlied.ly",
+        "composer_dir": "HaydnFJ",
+        "work_dir": "Deutschlandlied",
+        "sha256": "029ce7ab96946450c724b068e94be116017b4369189410ee381d9df5af03b127",
+        "license": "Mutopia Project の表示では Creative Commons Attribution（帰属表示が必要。派生にも同じ表示を残す）",
+        "license_code": "CC-BY",
+        "site": "Mutopia Project",
+        "normalized": [
+          "convert-ly で古い記法を変換（LilyPond 2.24 系）"
+        ]
+      },
+      "output": {
+        "midi": "haydnfj_deutschlandlied/haydnfj_deutschlandlied.mid",
+        "tool": "LilyPond（MIDI 出力）"
+      },
+      "generated_on": "2026-11-29",
+      "aesthetics": {
+        "CE": 5.86,
+        "CU": 7.315,
+        "PC": 3.685,
+        "PQ": 7.189,
+        "segments": 1
+      },
+      "aesthetics_mean": 6.788
+    },
+    {
       "id": "milanl_milan_pavan2",
       "title": "Pavan 2",
       "opus": "",
@@ -1795,6 +2019,230 @@
       "aesthetics_mean": 6.75
     },
     {
+      "id": "muellerw_abschied",
+      "title": "Abschied von der Heimat",
+      "opus": "",
+      "composer": "Wenzel Müller (1767–1835), 1828",
+      "composer_death_year": 1835,
+      "source": {
+        "url": "https://www.mutopiaproject.org/ftp/MuellerW/Abschied/Abschied.ly",
+        "composer_dir": "MuellerW",
+        "work_dir": "Abschied",
+        "sha256": "15ce9f601b2288daf7b6df3b725e83b7b6aaf6fb4a765ac180680be5f03e5c19",
+        "license": "Mutopia Project の表示では Creative Commons Attribution（帰属表示が必要。派生にも同じ表示を残す）",
+        "license_code": "CC-BY",
+        "site": "Mutopia Project",
+        "normalized": [
+          "convert-ly で古い記法を変換（LilyPond 2.24 系）"
+        ]
+      },
+      "output": {
+        "midi": "muellerw_abschied/muellerw_abschied.mid",
+        "tool": "LilyPond（MIDI 出力）"
+      },
+      "generated_on": "2026-11-29",
+      "aesthetics": {
+        "CE": 5.782,
+        "CU": 7.261,
+        "PC": 3.283,
+        "PQ": 7.199,
+        "segments": 1
+      },
+      "aesthetics_mean": 6.747
+    },
+    {
+      "id": "silcherf_inderferne",
+      "title": "In der Ferne",
+      "opus": "",
+      "composer": "Friedrich Silcher (1789–1860), 1855",
+      "composer_death_year": 1860,
+      "source": {
+        "url": "https://www.mutopiaproject.org/ftp/SilcherF/InderFerne/InderFerne.ly",
+        "composer_dir": "SilcherF",
+        "work_dir": "InderFerne",
+        "sha256": "9d96bcc8e86f5c6c51266d3e529f8996988a710ccfcc3a7ec7e364fbf71f70d5",
+        "license": "Mutopia Project の表示では Creative Commons Attribution（帰属表示が必要。派生にも同じ表示を残す）",
+        "license_code": "CC-BY",
+        "site": "Mutopia Project",
+        "normalized": [
+          "convert-ly で古い記法を変換（LilyPond 2.24 系）"
+        ]
+      },
+      "output": {
+        "midi": "silcherf_inderferne/silcherf_inderferne.mid",
+        "tool": "LilyPond（MIDI 出力）"
+      },
+      "generated_on": "2026-11-29",
+      "aesthetics": {
+        "CE": 5.881,
+        "CU": 7.056,
+        "PC": 3.47,
+        "PQ": 7.159,
+        "segments": 1
+      },
+      "aesthetics_mean": 6.699
+    },
+    {
+      "id": "schreckg_wernurdenliebengott2",
+      "title": "Wer nur den lieben Gott läßt walten",
+      "opus": "",
+      "composer": "Georg Neumark (1621–1681), 1657",
+      "composer_death_year": 1681,
+      "source": {
+        "url": "https://www.mutopiaproject.org/ftp/SchreckG/WernurdenliebenGott2/WernurdenliebenGott2.ly",
+        "composer_dir": "SchreckG",
+        "work_dir": "WernurdenliebenGott2",
+        "sha256": "088ceba812502426c1c766344fc6d9628fff4ab1e7ca6e72fa0a683365c4e8a5",
+        "license": "Mutopia Project の表示では Creative Commons Attribution（帰属表示が必要。派生にも同じ表示を残す）",
+        "license_code": "CC-BY",
+        "site": "Mutopia Project",
+        "normalized": [
+          "convert-ly で古い記法を変換（LilyPond 2.24 系）"
+        ]
+      },
+      "output": {
+        "midi": "schreckg_wernurdenliebengott2/schreckg_wernurdenliebengott2.mid",
+        "tool": "LilyPond（MIDI 出力）"
+      },
+      "generated_on": "2026-11-29",
+      "aesthetics": {
+        "CE": 5.885,
+        "CU": 7.189,
+        "PC": 3.44,
+        "PQ": 7.018,
+        "segments": 1
+      },
+      "aesthetics_mean": 6.697
+    },
+    {
+      "id": "silcherf_tharau",
+      "title": "Ännchen von Tharau",
+      "opus": "",
+      "composer": "Friedrich Silcher (1789–1860), 1825",
+      "composer_death_year": 1860,
+      "source": {
+        "url": "https://www.mutopiaproject.org/ftp/SilcherF/Tharau/Tharau.ly",
+        "composer_dir": "SilcherF",
+        "work_dir": "Tharau",
+        "sha256": "369c18124f015c32d9a1778f8c3acd01cfa69ff377fa5333221e22c2c1676f0d",
+        "license": "Mutopia Project の表示では Creative Commons Attribution（帰属表示が必要。派生にも同じ表示を残す）",
+        "license_code": "CC-BY",
+        "site": "Mutopia Project",
+        "normalized": [
+          "convert-ly で古い記法を変換（LilyPond 2.24 系）"
+        ]
+      },
+      "output": {
+        "midi": "silcherf_tharau/silcherf_tharau.mid",
+        "tool": "LilyPond（MIDI 出力）"
+      },
+      "generated_on": "2026-11-29",
+      "aesthetics": {
+        "CE": 5.889,
+        "CU": 7.002,
+        "PC": 3.762,
+        "PQ": 7.133,
+        "segments": 1
+      },
+      "aesthetics_mean": 6.675
+    },
+    {
+      "id": "volkmannr_abendlied",
+      "title": "Abendlied",
+      "opus": "",
+      "composer": "Robert Volkmann",
+      "composer_death_year": 1883,
+      "source": {
+        "url": "https://www.mutopiaproject.org/ftp/VolkmannR/Abendlied/Abendlied.ly",
+        "composer_dir": "VolkmannR",
+        "work_dir": "Abendlied",
+        "sha256": "20f3cc583ee3076a1b9d4b775be1d54c6b915fe055b3806ea717eabb634643fe",
+        "license": "Mutopia Project の表示では Creative Commons Attribution（帰属表示が必要。派生にも同じ表示を残す）",
+        "license_code": "CC-BY",
+        "site": "Mutopia Project",
+        "normalized": [
+          "convert-ly で古い記法を変換（LilyPond 2.24 系）"
+        ]
+      },
+      "output": {
+        "midi": "volkmannr_abendlied/volkmannr_abendlied.mid",
+        "tool": "LilyPond（MIDI 出力）"
+      },
+      "generated_on": "2026-11-29",
+      "aesthetics": {
+        "CE": 5.792,
+        "CU": 7.154,
+        "PC": 3.553,
+        "PQ": 7.044,
+        "segments": 1
+      },
+      "aesthetics_mean": 6.663
+    },
+    {
+      "id": "neumarkg_wernurdenliebengott",
+      "title": "Wer nur den lieben Gott läßt walten",
+      "opus": "",
+      "composer": "Georg Neumark (1621–1681), 1657",
+      "composer_death_year": 1681,
+      "source": {
+        "url": "https://www.mutopiaproject.org/ftp/NeumarkG/WernurdenliebenGott/WernurdenliebenGott.ly",
+        "composer_dir": "NeumarkG",
+        "work_dir": "WernurdenliebenGott",
+        "sha256": "ef2cf42d7c1170d073445a176b986cb6607392b3a097f19e744da75091cd133c",
+        "license": "Mutopia Project の表示では Creative Commons Attribution（帰属表示が必要。派生にも同じ表示を残す）",
+        "license_code": "CC-BY",
+        "site": "Mutopia Project",
+        "normalized": [
+          "convert-ly で古い記法を変換（LilyPond 2.24 系）"
+        ]
+      },
+      "output": {
+        "midi": "neumarkg_wernurdenliebengott/neumarkg_wernurdenliebengott.mid",
+        "tool": "LilyPond（MIDI 出力）"
+      },
+      "generated_on": "2026-11-29",
+      "aesthetics": {
+        "CE": 5.829,
+        "CU": 7.028,
+        "PC": 3.627,
+        "PQ": 7.093,
+        "segments": 1
+      },
+      "aesthetics_mean": 6.65
+    },
+    {
+      "id": "haydnfj_greis",
+      "title": "Der Greis",
+      "opus": "",
+      "composer": "Joseph Haydn (1732–1809), 1803",
+      "composer_death_year": 1809,
+      "source": {
+        "url": "https://www.mutopiaproject.org/ftp/HaydnFJ/Greis/Greis.ly",
+        "composer_dir": "HaydnFJ",
+        "work_dir": "Greis",
+        "sha256": "ac2dfa0fb5e929aa84e0993abe8e0493defdd2d83db28bb67914797cad7048cb",
+        "license": "Mutopia Project の表示では Creative Commons Attribution（帰属表示が必要。派生にも同じ表示を残す）",
+        "license_code": "CC-BY",
+        "site": "Mutopia Project",
+        "normalized": [
+          "convert-ly で古い記法を変換（LilyPond 2.24 系）"
+        ]
+      },
+      "output": {
+        "midi": "haydnfj_greis/haydnfj_greis.mid",
+        "tool": "LilyPond（MIDI 出力）"
+      },
+      "generated_on": "2026-11-29",
+      "aesthetics": {
+        "CE": 5.748,
+        "CU": 7.016,
+        "PC": 3.336,
+        "PQ": 7.144,
+        "segments": 3
+      },
+      "aesthetics_mean": 6.636
+    },
+    {
       "id": "sullivana_constance_28_2",
       "title": "I've found a Friend",
       "opus": "",
@@ -1826,6 +2274,38 @@
         "segments": 1
       },
       "aesthetics_mean": 6.584
+    },
+    {
+      "id": "regerm_untreue",
+      "title": "Untreue",
+      "opus": "",
+      "composer": "Friedrich Glück (1793–1840), 1814",
+      "composer_death_year": 1840,
+      "source": {
+        "url": "https://www.mutopiaproject.org/ftp/RegerM/Untreue/Untreue.ly",
+        "composer_dir": "RegerM",
+        "work_dir": "Untreue",
+        "sha256": "811002f40a70183f787e418395c3500f3630a7aaf62eeb689eb5482b7732a32b",
+        "license": "Mutopia Project の表示では Creative Commons Attribution（帰属表示が必要。派生にも同じ表示を残す）",
+        "license_code": "CC-BY",
+        "site": "Mutopia Project",
+        "normalized": [
+          "convert-ly で古い記法を変換（LilyPond 2.24 系）"
+        ]
+      },
+      "output": {
+        "midi": "regerm_untreue/regerm_untreue.mid",
+        "tool": "LilyPond（MIDI 出力）"
+      },
+      "generated_on": "2026-11-29",
+      "aesthetics": {
+        "CE": 5.734,
+        "CU": 7.071,
+        "PC": 3.64,
+        "PQ": 6.942,
+        "segments": 1
+      },
+      "aesthetics_mean": 6.582
     },
     {
       "id": "purcellh_fairestisle",
@@ -1927,16 +2407,16 @@
       "aesthetics_mean": 6.513
     },
     {
-      "id": "silcherf_inderferne",
-      "title": "In der Ferne",
+      "id": "silcherf_soldatenbraut",
+      "title": "Die Soldatenbraut",
       "opus": "",
-      "composer": "Friedrich Silcher (1789–1860), 1855",
+      "composer": "Friedrich Silcher (1789–1860), 1842",
       "composer_death_year": 1860,
       "source": {
-        "url": "https://www.mutopiaproject.org/ftp/SilcherF/InderFerne/InderFerne.ly",
+        "url": "https://www.mutopiaproject.org/ftp/SilcherF/Soldatenbraut/Soldatenbraut.ly",
         "composer_dir": "SilcherF",
-        "work_dir": "InderFerne",
-        "sha256": "9d96bcc8e86f5c6c51266d3e529f8996988a710ccfcc3a7ec7e364fbf71f70d5",
+        "work_dir": "Soldatenbraut",
+        "sha256": "b7d8b0020fe4661cb7155245e2a274e939728090abcff2c7dcfcb7b8c173f5a0",
         "license": "Mutopia Project の表示では Creative Commons Attribution（帰属表示が必要。派生にも同じ表示を残す）",
         "license_code": "CC-BY",
         "site": "Mutopia Project",
@@ -1945,10 +2425,18 @@
         ]
       },
       "output": {
-        "midi": "silcherf_inderferne/silcherf_inderferne.mid",
+        "midi": "silcherf_soldatenbraut/silcherf_soldatenbraut.mid",
         "tool": "LilyPond（MIDI 出力）"
       },
-      "generated_on": "2026-11-29"
+      "generated_on": "2026-11-29",
+      "aesthetics": {
+        "CE": 5.486,
+        "CU": 6.9,
+        "PC": 3.688,
+        "PQ": 7.137,
+        "segments": 1
+      },
+      "aesthetics_mean": 6.508
     },
     {
       "id": "silcherf_inderfernem",
@@ -1972,55 +2460,15 @@
         "midi": "silcherf_inderfernem/silcherf_inderfernem.mid",
         "tool": "LilyPond（MIDI 出力）"
       },
-      "generated_on": "2026-11-29"
-    },
-    {
-      "id": "silcherf_soldatenbraut",
-      "title": "Die Soldatenbraut",
-      "opus": "",
-      "composer": "Friedrich Silcher (1789–1860), 1842",
-      "composer_death_year": 1860,
-      "source": {
-        "url": "https://www.mutopiaproject.org/ftp/SilcherF/Soldatenbraut/Soldatenbraut.ly",
-        "composer_dir": "SilcherF",
-        "work_dir": "Soldatenbraut",
-        "sha256": "b7d8b0020fe4661cb7155245e2a274e939728090abcff2c7dcfcb7b8c173f5a0",
-        "license": "Mutopia Project の表示では Creative Commons Attribution（帰属表示が必要。派生にも同じ表示を残す）",
-        "license_code": "CC-BY",
-        "site": "Mutopia Project",
-        "normalized": [
-          "convert-ly で古い記法を変換（LilyPond 2.24 系）"
-        ]
+      "generated_on": "2026-11-29",
+      "aesthetics": {
+        "CE": 5.156,
+        "CU": 7.025,
+        "PC": 2.895,
+        "PQ": 6.914,
+        "segments": 1
       },
-      "output": {
-        "midi": "silcherf_soldatenbraut/silcherf_soldatenbraut.mid",
-        "tool": "LilyPond（MIDI 出力）"
-      },
-      "generated_on": "2026-11-29"
-    },
-    {
-      "id": "silcherf_tharau",
-      "title": "Ännchen von Tharau",
-      "opus": "",
-      "composer": "Friedrich Silcher (1789–1860), 1825",
-      "composer_death_year": 1860,
-      "source": {
-        "url": "https://www.mutopiaproject.org/ftp/SilcherF/Tharau/Tharau.ly",
-        "composer_dir": "SilcherF",
-        "work_dir": "Tharau",
-        "sha256": "369c18124f015c32d9a1778f8c3acd01cfa69ff377fa5333221e22c2c1676f0d",
-        "license": "Mutopia Project の表示では Creative Commons Attribution（帰属表示が必要。派生にも同じ表示を残す）",
-        "license_code": "CC-BY",
-        "site": "Mutopia Project",
-        "normalized": [
-          "convert-ly で古い記法を変換（LilyPond 2.24 系）"
-        ]
-      },
-      "output": {
-        "midi": "silcherf_tharau/silcherf_tharau.mid",
-        "tool": "LilyPond（MIDI 出力）"
-      },
-      "generated_on": "2026-11-29"
+      "aesthetics_mean": 6.365
     },
     {
       "id": "silcherf_untreuem",
@@ -2044,343 +2492,15 @@
         "midi": "silcherf_untreuem/silcherf_untreuem.mid",
         "tool": "LilyPond（MIDI 出力）"
       },
-      "generated_on": "2026-11-29"
-    },
-    {
-      "id": "haydnfj_deutschlandlied",
-      "title": "Das Lied der Deutschen",
-      "opus": "",
-      "composer": "Joseph Haydn (1732–1809), 1797",
-      "composer_death_year": 1809,
-      "source": {
-        "url": "https://www.mutopiaproject.org/ftp/HaydnFJ/Deutschlandlied/Deutschlandlied.ly",
-        "composer_dir": "HaydnFJ",
-        "work_dir": "Deutschlandlied",
-        "sha256": "029ce7ab96946450c724b068e94be116017b4369189410ee381d9df5af03b127",
-        "license": "Mutopia Project の表示では Creative Commons Attribution（帰属表示が必要。派生にも同じ表示を残す）",
-        "license_code": "CC-BY",
-        "site": "Mutopia Project",
-        "normalized": [
-          "convert-ly で古い記法を変換（LilyPond 2.24 系）"
-        ]
+      "generated_on": "2026-11-29",
+      "aesthetics": {
+        "CE": 4.646,
+        "CU": 6.836,
+        "PC": 2.803,
+        "PQ": 6.848,
+        "segments": 1
       },
-      "output": {
-        "midi": "haydnfj_deutschlandlied/haydnfj_deutschlandlied.mid",
-        "tool": "LilyPond（MIDI 出力）"
-      },
-      "generated_on": "2026-11-29"
-    },
-    {
-      "id": "haydnfj_greis",
-      "title": "Der Greis",
-      "opus": "",
-      "composer": "Joseph Haydn (1732–1809), 1803",
-      "composer_death_year": 1809,
-      "source": {
-        "url": "https://www.mutopiaproject.org/ftp/HaydnFJ/Greis/Greis.ly",
-        "composer_dir": "HaydnFJ",
-        "work_dir": "Greis",
-        "sha256": "ac2dfa0fb5e929aa84e0993abe8e0493defdd2d83db28bb67914797cad7048cb",
-        "license": "Mutopia Project の表示では Creative Commons Attribution（帰属表示が必要。派生にも同じ表示を残す）",
-        "license_code": "CC-BY",
-        "site": "Mutopia Project",
-        "normalized": [
-          "convert-ly で古い記法を変換（LilyPond 2.24 系）"
-        ]
-      },
-      "output": {
-        "midi": "haydnfj_greis/haydnfj_greis.mid",
-        "tool": "LilyPond（MIDI 出力）"
-      },
-      "generated_on": "2026-11-29"
-    },
-    {
-      "id": "methfessela_weihelied",
-      "title": "Deutsches Weihelied",
-      "opus": "",
-      "composer": "Albert Methfessel (1785–1869), 1811",
-      "composer_death_year": 1869,
-      "source": {
-        "url": "https://www.mutopiaproject.org/ftp/MethfesselA/Weihelied/Weihelied.ly",
-        "composer_dir": "MethfesselA",
-        "work_dir": "Weihelied",
-        "sha256": "36e22dd604e014ed7644c28e5e93e581f06a9ea9b8f6e35544db843360aefc6c",
-        "license": "Mutopia Project の表示では Creative Commons Attribution（帰属表示が必要。派生にも同じ表示を残す）",
-        "license_code": "CC-BY",
-        "site": "Mutopia Project",
-        "normalized": [
-          "convert-ly で古い記法を変換（LilyPond 2.24 系）"
-        ]
-      },
-      "output": {
-        "midi": "methfessela_weihelied/methfessela_weihelied.mid",
-        "tool": "LilyPond（MIDI 出力）"
-      },
-      "generated_on": "2026-11-29"
-    },
-    {
-      "id": "spohrl_daslied",
-      "title": "Das Lied",
-      "opus": "",
-      "composer": "Ludwig Spohr",
-      "composer_death_year": 1859,
-      "source": {
-        "url": "https://www.mutopiaproject.org/ftp/SpohrL/daslied/daslied.ly",
-        "composer_dir": "SpohrL",
-        "work_dir": "daslied",
-        "sha256": "6235a2fa1a3d269fa19842d05e3a6eefbc74ca74e3b362f0d0d54d82f6874cff",
-        "license": "Mutopia Project の表示では Creative Commons Attribution（帰属表示が必要。派生にも同じ表示を残す）",
-        "license_code": "CC-BY",
-        "site": "Mutopia Project",
-        "normalized": [
-          "convert-ly で古い記法を変換（LilyPond 2.24 系）"
-        ]
-      },
-      "output": {
-        "midi": "spohrl_daslied/spohrl_daslied.mid",
-        "tool": "LilyPond（MIDI 出力）"
-      },
-      "generated_on": "2026-11-29"
-    },
-    {
-      "id": "benoitp_benoit_ave_maria",
-      "title": "Ave Maria",
-      "opus": "Opus 1",
-      "composer": "Peter Benoit",
-      "composer_death_year": 1901,
-      "source": {
-        "url": "https://www.mutopiaproject.org/ftp/BenoitP/benoit_ave_maria/benoit_ave_maria.ly",
-        "composer_dir": "BenoitP",
-        "work_dir": "benoit_ave_maria",
-        "sha256": "ba0a26df2da4dc82d1f1f9cad6e0d8ee922518bc81a5f407b45d2c54f3469c2c",
-        "license": "Mutopia Project の表示では Creative Commons Attribution（帰属表示が必要。派生にも同じ表示を残す）",
-        "license_code": "CC-BY",
-        "site": "Mutopia Project",
-        "normalized": [
-          "convert-ly で古い記法を変換（LilyPond 2.24 系）"
-        ]
-      },
-      "output": {
-        "midi": "benoitp_benoit_ave_maria/benoitp_benoit_ave_maria.mid",
-        "tool": "LilyPond（MIDI 出力）"
-      },
-      "generated_on": "2026-11-29"
-    },
-    {
-      "id": "muellerw_abschied",
-      "title": "Abschied von der Heimat",
-      "opus": "",
-      "composer": "Wenzel Müller (1767–1835), 1828",
-      "composer_death_year": 1835,
-      "source": {
-        "url": "https://www.mutopiaproject.org/ftp/MuellerW/Abschied/Abschied.ly",
-        "composer_dir": "MuellerW",
-        "work_dir": "Abschied",
-        "sha256": "15ce9f601b2288daf7b6df3b725e83b7b6aaf6fb4a765ac180680be5f03e5c19",
-        "license": "Mutopia Project の表示では Creative Commons Attribution（帰属表示が必要。派生にも同じ表示を残す）",
-        "license_code": "CC-BY",
-        "site": "Mutopia Project",
-        "normalized": [
-          "convert-ly で古い記法を変換（LilyPond 2.24 系）"
-        ]
-      },
-      "output": {
-        "midi": "muellerw_abschied/muellerw_abschied.mid",
-        "tool": "LilyPond（MIDI 出力）"
-      },
-      "generated_on": "2026-11-29"
-    },
-    {
-      "id": "muellerw_abschiedm",
-      "title": "Abschied",
-      "opus": "",
-      "composer": "Wenzel Müller (1767–1835), 1828",
-      "composer_death_year": 1835,
-      "source": {
-        "url": "https://www.mutopiaproject.org/ftp/MuellerW/AbschiedM/AbschiedM.ly",
-        "composer_dir": "MuellerW",
-        "work_dir": "AbschiedM",
-        "sha256": "ea830be537aff817b64c583a9ba2b5603d926bd9bf91b46175f3fed4dbcc9d8e",
-        "license": "Mutopia Project の表示では Creative Commons Attribution（帰属表示が必要。派生にも同じ表示を残す）",
-        "license_code": "CC-BY",
-        "site": "Mutopia Project",
-        "normalized": [
-          "convert-ly で古い記法を変換（LilyPond 2.24 系）"
-        ]
-      },
-      "output": {
-        "midi": "muellerw_abschiedm/muellerw_abschiedm.mid",
-        "tool": "LilyPond（MIDI 出力）"
-      },
-      "generated_on": "2026-11-29"
-    },
-    {
-      "id": "neumarkg_wernurdenliebengott",
-      "title": "Wer nur den lieben Gott läßt walten",
-      "opus": "",
-      "composer": "Georg Neumark (1621–1681), 1657",
-      "composer_death_year": 1681,
-      "source": {
-        "url": "https://www.mutopiaproject.org/ftp/NeumarkG/WernurdenliebenGott/WernurdenliebenGott.ly",
-        "composer_dir": "NeumarkG",
-        "work_dir": "WernurdenliebenGott",
-        "sha256": "ef2cf42d7c1170d073445a176b986cb6607392b3a097f19e744da75091cd133c",
-        "license": "Mutopia Project の表示では Creative Commons Attribution（帰属表示が必要。派生にも同じ表示を残す）",
-        "license_code": "CC-BY",
-        "site": "Mutopia Project",
-        "normalized": [
-          "convert-ly で古い記法を変換（LilyPond 2.24 系）"
-        ]
-      },
-      "output": {
-        "midi": "neumarkg_wernurdenliebengott/neumarkg_wernurdenliebengott.mid",
-        "tool": "LilyPond（MIDI 出力）"
-      },
-      "generated_on": "2026-11-29"
-    },
-    {
-      "id": "volkmannr_abendlied",
-      "title": "Abendlied",
-      "opus": "",
-      "composer": "Robert Volkmann",
-      "composer_death_year": 1883,
-      "source": {
-        "url": "https://www.mutopiaproject.org/ftp/VolkmannR/Abendlied/Abendlied.ly",
-        "composer_dir": "VolkmannR",
-        "work_dir": "Abendlied",
-        "sha256": "20f3cc583ee3076a1b9d4b775be1d54c6b915fe055b3806ea717eabb634643fe",
-        "license": "Mutopia Project の表示では Creative Commons Attribution（帰属表示が必要。派生にも同じ表示を残す）",
-        "license_code": "CC-BY",
-        "site": "Mutopia Project",
-        "normalized": [
-          "convert-ly で古い記法を変換（LilyPond 2.24 系）"
-        ]
-      },
-      "output": {
-        "midi": "volkmannr_abendlied/volkmannr_abendlied.mid",
-        "tool": "LilyPond（MIDI 出力）"
-      },
-      "generated_on": "2026-11-29"
-    },
-    {
-      "id": "wernerh_heidenroeslein",
-      "title": "Heidenröslein",
-      "opus": "",
-      "composer": "Heinrich Werner (1800–1833), 1829",
-      "composer_death_year": 1833,
-      "source": {
-        "url": "https://www.mutopiaproject.org/ftp/WernerH/Heidenroeslein/Heidenroeslein.ly",
-        "composer_dir": "WernerH",
-        "work_dir": "Heidenroeslein",
-        "sha256": "d1c4c55e6e034baa40433980ffc0e0c6c938020f930f4d09d2374e5049defa2f",
-        "license": "Mutopia Project の表示では Creative Commons Attribution（帰属表示が必要。派生にも同じ表示を残す）",
-        "license_code": "CC-BY",
-        "site": "Mutopia Project",
-        "normalized": [
-          "convert-ly で古い記法を変換（LilyPond 2.24 系）"
-        ]
-      },
-      "output": {
-        "midi": "wernerh_heidenroeslein/wernerh_heidenroeslein.mid",
-        "tool": "LilyPond（MIDI 出力）"
-      },
-      "generated_on": "2026-11-29"
-    },
-    {
-      "id": "wernerh_heidenroesleinm",
-      "title": "Heidenröslein",
-      "opus": "",
-      "composer": "Heinrich Werner (1800–1833), 1829",
-      "composer_death_year": 1833,
-      "source": {
-        "url": "https://www.mutopiaproject.org/ftp/WernerH/HeidenroesleinM/HeidenroesleinM.ly",
-        "composer_dir": "WernerH",
-        "work_dir": "HeidenroesleinM",
-        "sha256": "119ad71efa86d8091fa58fef5fbd7e32bf91054a96dd17590523e0607ad685f0",
-        "license": "Mutopia Project の表示では Creative Commons Attribution（帰属表示が必要。派生にも同じ表示を残す）",
-        "license_code": "CC-BY",
-        "site": "Mutopia Project",
-        "normalized": [
-          "convert-ly で古い記法を変換（LilyPond 2.24 系）"
-        ]
-      },
-      "output": {
-        "midi": "wernerh_heidenroesleinm/wernerh_heidenroesleinm.mid",
-        "tool": "LilyPond（MIDI 出力）"
-      },
-      "generated_on": "2026-11-29"
-    },
-    {
-      "id": "schreckg_vomhimmelhoch",
-      "title": "Vom Himmel hoch, da komm ich her",
-      "opus": "",
-      "composer": "Martin Luther (1483–1546), 1539",
-      "composer_death_year": 1546,
-      "source": {
-        "url": "https://www.mutopiaproject.org/ftp/SchreckG/VomHimmelhoch/VomHimmelhoch.ly",
-        "composer_dir": "SchreckG",
-        "work_dir": "VomHimmelhoch",
-        "sha256": "e371c67cf7eda987557347df58b7bb90df446808aa9de57ebddb1c1fa0ccb5ef",
-        "license": "Mutopia Project の表示では Creative Commons Attribution（帰属表示が必要。派生にも同じ表示を残す）",
-        "license_code": "CC-BY",
-        "site": "Mutopia Project",
-        "normalized": [
-          "convert-ly で古い記法を変換（LilyPond 2.24 系）"
-        ]
-      },
-      "output": {
-        "midi": "schreckg_vomhimmelhoch/schreckg_vomhimmelhoch.mid",
-        "tool": "LilyPond（MIDI 出力）"
-      },
-      "generated_on": "2026-11-29"
-    },
-    {
-      "id": "schreckg_wernurdenliebengott2",
-      "title": "Wer nur den lieben Gott läßt walten",
-      "opus": "",
-      "composer": "Georg Neumark (1621–1681), 1657",
-      "composer_death_year": 1681,
-      "source": {
-        "url": "https://www.mutopiaproject.org/ftp/SchreckG/WernurdenliebenGott2/WernurdenliebenGott2.ly",
-        "composer_dir": "SchreckG",
-        "work_dir": "WernurdenliebenGott2",
-        "sha256": "088ceba812502426c1c766344fc6d9628fff4ab1e7ca6e72fa0a683365c4e8a5",
-        "license": "Mutopia Project の表示では Creative Commons Attribution（帰属表示が必要。派生にも同じ表示を残す）",
-        "license_code": "CC-BY",
-        "site": "Mutopia Project",
-        "normalized": [
-          "convert-ly で古い記法を変換（LilyPond 2.24 系）"
-        ]
-      },
-      "output": {
-        "midi": "schreckg_wernurdenliebengott2/schreckg_wernurdenliebengott2.mid",
-        "tool": "LilyPond（MIDI 出力）"
-      },
-      "generated_on": "2026-11-29"
-    },
-    {
-      "id": "regerm_untreue",
-      "title": "Untreue",
-      "opus": "",
-      "composer": "Friedrich Glück (1793–1840), 1814",
-      "composer_death_year": 1840,
-      "source": {
-        "url": "https://www.mutopiaproject.org/ftp/RegerM/Untreue/Untreue.ly",
-        "composer_dir": "RegerM",
-        "work_dir": "Untreue",
-        "sha256": "811002f40a70183f787e418395c3500f3630a7aaf62eeb689eb5482b7732a32b",
-        "license": "Mutopia Project の表示では Creative Commons Attribution（帰属表示が必要。派生にも同じ表示を残す）",
-        "license_code": "CC-BY",
-        "site": "Mutopia Project",
-        "normalized": [
-          "convert-ly で古い記法を変換（LilyPond 2.24 系）"
-        ]
-      },
-      "output": {
-        "midi": "regerm_untreue/regerm_untreue.mid",
-        "tool": "LilyPond（MIDI 出力）"
-      },
-      "generated_on": "2026-11-29"
+      "aesthetics_mean": 6.11
     },
     {
       "id": "brahmsj_instillernacht",
@@ -2404,19 +2524,27 @@
         "midi": "brahmsj_instillernacht/brahmsj_instillernacht.mid",
         "tool": "LilyPond（MIDI 出力）"
       },
-      "generated_on": "2026-11-29"
+      "generated_on": "2026-11-29",
+      "aesthetics": {
+        "CE": 4.719,
+        "CU": 6.543,
+        "PC": 2.84,
+        "PQ": 6.563,
+        "segments": 1
+      },
+      "aesthetics_mean": 5.942
     },
     {
-      "id": "mozartwa_aveverumm",
-      "title": "Ave, verum corpus",
+      "id": "wernerh_heidenroesleinm",
+      "title": "Heidenröslein",
       "opus": "",
-      "composer": "Wolfgang Amadeus Mozart (1756–1791), 1791",
-      "composer_death_year": 1791,
+      "composer": "Heinrich Werner (1800–1833), 1829",
+      "composer_death_year": 1833,
       "source": {
-        "url": "https://www.mutopiaproject.org/ftp/MozartWA/AveverumM/AveverumM.ly",
-        "composer_dir": "MozartWA",
-        "work_dir": "AveverumM",
-        "sha256": "5afdeedfda8d5120b7c1adf422ecf534dc169bfac78bca204620ce90c0fb93c2",
+        "url": "https://www.mutopiaproject.org/ftp/WernerH/HeidenroesleinM/HeidenroesleinM.ly",
+        "composer_dir": "WernerH",
+        "work_dir": "HeidenroesleinM",
+        "sha256": "119ad71efa86d8091fa58fef5fbd7e32bf91054a96dd17590523e0607ad685f0",
         "license": "Mutopia Project の表示では Creative Commons Attribution（帰属表示が必要。派生にも同じ表示を残す）",
         "license_code": "CC-BY",
         "site": "Mutopia Project",
@@ -2425,10 +2553,50 @@
         ]
       },
       "output": {
-        "midi": "mozartwa_aveverumm/mozartwa_aveverumm.mid",
+        "midi": "wernerh_heidenroesleinm/wernerh_heidenroesleinm.mid",
         "tool": "LilyPond（MIDI 出力）"
       },
-      "generated_on": "2026-11-29"
+      "generated_on": "2026-11-29",
+      "aesthetics": {
+        "CE": 4.636,
+        "CU": 6.439,
+        "PC": 3.358,
+        "PQ": 6.569,
+        "segments": 1
+      },
+      "aesthetics_mean": 5.881
+    },
+    {
+      "id": "muellerw_abschiedm",
+      "title": "Abschied",
+      "opus": "",
+      "composer": "Wenzel Müller (1767–1835), 1828",
+      "composer_death_year": 1835,
+      "source": {
+        "url": "https://www.mutopiaproject.org/ftp/MuellerW/AbschiedM/AbschiedM.ly",
+        "composer_dir": "MuellerW",
+        "work_dir": "AbschiedM",
+        "sha256": "ea830be537aff817b64c583a9ba2b5603d926bd9bf91b46175f3fed4dbcc9d8e",
+        "license": "Mutopia Project の表示では Creative Commons Attribution（帰属表示が必要。派生にも同じ表示を残す）",
+        "license_code": "CC-BY",
+        "site": "Mutopia Project",
+        "normalized": [
+          "convert-ly で古い記法を変換（LilyPond 2.24 系）"
+        ]
+      },
+      "output": {
+        "midi": "muellerw_abschiedm/muellerw_abschiedm.mid",
+        "tool": "LilyPond（MIDI 出力）"
+      },
+      "generated_on": "2026-11-29",
+      "aesthetics": {
+        "CE": 4.207,
+        "CU": 6.088,
+        "PC": 2.575,
+        "PQ": 6.547,
+        "segments": 1
+      },
+      "aesthetics_mean": 5.614
     }
   ],
   "failed": {
