@@ -7,186 +7,6 @@
   },
   "works": [
     {
-      "id": "bwv846_prelude1",
-      "title": "平均律クラヴィーア曲集 第1巻 第1番 ハ長調 前奏曲",
-      "opus": "BWV 846",
-      "composer": "Johann Sebastian Bach",
-      "composer_death_year": 1750,
-      "source": {
-        "url": "https://www.mutopiaproject.org/ftp/BachJS/BWV846/wtk1-prelude1/wtk1-prelude1.ly",
-        "sha256": "afa237b10637ca7839b4c9e98b64ba89c781e2cfc1b980679b2632a31951aacd",
-        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
-        "site": "Mutopia Project"
-      },
-      "output": {
-        "midi": "bwv846_prelude1/bwv846_prelude1.mid",
-        "tool": "LilyPond（MIDI 出力）"
-      },
-      "generated_on": "2026-11-29"
-    },
-    {
-      "id": "woo59_fur_elise",
-      "title": "エリーゼのために（Für Elise）",
-      "opus": "WoO 59",
-      "composer": "Ludwig van Beethoven",
-      "composer_death_year": 1827,
-      "source": {
-        "url": "https://www.mutopiaproject.org/ftp/BeethovenLv/WoO59/fur_Elise_WoO59/fur_Elise_WoO59.ly",
-        "sha256": "828a7bd1b42e441fe1b0eb0389ba46f1502dab28bbe488389e635fb446ba7a67",
-        "license": "Mutopia Project の表示では Public Domain（組版者による公開）。原典の版は Breitkopf & Härtel 1888",
-        "site": "Mutopia Project"
-      },
-      "output": {
-        "midi": "woo59_fur_elise/woo59_fur_elise.mid",
-        "tool": "LilyPond（MIDI 出力）"
-      },
-      "generated_on": "2026-11-29"
-    },
-    {
-      "id": "bartokb_rom_folk_dance_1_bartok",
-      "title": "Romanian Folk Dance No.2",
-      "opus": "",
-      "composer": "Bela Bartok",
-      "composer_death_year": 1945,
-      "source": {
-        "url": "https://www.mutopiaproject.org/ftp/BartokB/rom_folk_dance_1_bartok/rom_folk_dance_1_bartok.ly",
-        "sha256": "453e8cef2d870c1137048a0ffb2ff8e6b9389224bfeba46e8cbcbfbcc4f0ae67",
-        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
-        "site": "Mutopia Project"
-      },
-      "output": {
-        "midi": "bartokb_rom_folk_dance_1_bartok/bartokb_rom_folk_dance_1_bartok.mid",
-        "tool": "LilyPond（MIDI 出力）"
-      },
-      "generated_on": "2026-11-29"
-    },
-    {
-      "id": "behrf_in_may_piano",
-      "title": "In May",
-      "opus": "",
-      "composer": "Franz Behr",
-      "composer_death_year": 1898,
-      "source": {
-        "url": "https://www.mutopiaproject.org/ftp/BehrF/in_may_piano/in_may_piano.ly",
-        "sha256": "8cfcfa42d020834ecedfea6b8b8e2ffc27da2efa957b42109d44de179d442b48",
-        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
-        "site": "Mutopia Project"
-      },
-      "output": {
-        "midi": "behrf_in_may_piano/behrf_in_may_piano.mid",
-        "tool": "LilyPond（MIDI 出力）"
-      },
-      "generated_on": "2026-11-29"
-    },
-    {
-      "id": "ecclesh_sonata",
-      "title": "Sonata",
-      "opus": "",
-      "composer": "Henri Eccles",
-      "composer_death_year": 1742,
-      "source": {
-        "url": "https://www.mutopiaproject.org/ftp/EcclesH/sonata/sonata.ly",
-        "sha256": "ed91e151146af0fa0403f120b19e91ee9da0c7af5e2b41d6b9c365eda5a8fbaa",
-        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
-        "site": "Mutopia Project"
-      },
-      "output": {
-        "midi": "ecclesh_sonata/ecclesh_sonata.mid",
-        "tool": "LilyPond（MIDI 出力）"
-      },
-      "generated_on": "2026-11-29"
-    },
-    {
-      "id": "ellorj_diadem",
-      "title": "Diadem",
-      "opus": "",
-      "composer": "J. Ellor",
-      "composer_death_year": 1899,
-      "source": {
-        "url": "https://www.mutopiaproject.org/ftp/EllorJ/diadem/diadem.ly",
-        "sha256": "6e720393e39fbdc25548e35405133c8644838440468d622be65c8468918d7f40",
-        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
-        "site": "Mutopia Project"
-      },
-      "output": {
-        "midi": "ellorj_diadem/ellorj_diadem.mid",
-        "tool": "LilyPond（MIDI 出力）"
-      },
-      "generated_on": "2026-11-29"
-    },
-    {
-      "id": "galileiv_saltarello",
-      "title": "Saltarello",
-      "opus": "",
-      "composer": "Vincenzo Galilei",
-      "composer_death_year": 1591,
-      "source": {
-        "url": "https://www.mutopiaproject.org/ftp/GalileiV/saltarello/saltarello.ly",
-        "sha256": "e76111735a2a26e86a7e563ad15ff14c78ed77b7f3bc0f3282777ea0afb7d043",
-        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
-        "site": "Mutopia Project"
-      },
-      "output": {
-        "midi": "galileiv_saltarello/galileiv_saltarello.mid",
-        "tool": "LilyPond（MIDI 出力）"
-      },
-      "generated_on": "2026-11-29"
-    },
-    {
-      "id": "lottia_crucifixus_a_10_voce",
-      "title": "Crucifixus a 10 voce",
-      "opus": "",
-      "composer": "Antonio Lotti",
-      "composer_death_year": 1740,
-      "source": {
-        "url": "https://www.mutopiaproject.org/ftp/LottiA/crucifixus_a_10_voce/crucifixus_a_10_voce.ly",
-        "sha256": "658d6785f3b0eb3df17169643e7b9b661ff01dd7fb1231f9a99dfc19b2619e63",
-        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
-        "site": "Mutopia Project"
-      },
-      "output": {
-        "midi": "lottia_crucifixus_a_10_voce/lottia_crucifixus_a_10_voce.mid",
-        "tool": "LilyPond（MIDI 出力）"
-      },
-      "generated_on": "2026-11-29"
-    },
-    {
-      "id": "milanl_milan_pavan2",
-      "title": "Pavan 2",
-      "opus": "",
-      "composer": "Luis Milan",
-      "composer_death_year": 1561,
-      "source": {
-        "url": "https://www.mutopiaproject.org/ftp/MilanL/milan-pavan2/milan-pavan2.ly",
-        "sha256": "511d11dbab3d0428772d55bb975210af0903080d09d9fc79ff77592888e14a94",
-        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
-        "site": "Mutopia Project"
-      },
-      "output": {
-        "midi": "milanl_milan_pavan2/milanl_milan_pavan2.mid",
-        "tool": "LilyPond（MIDI 出力）"
-      },
-      "generated_on": "2026-11-29"
-    },
-    {
-      "id": "muellerae_muller_siciliano",
-      "title": "Siciliano",
-      "opus": "",
-      "composer": "August Eberhardt Müller",
-      "composer_death_year": 1817,
-      "source": {
-        "url": "https://www.mutopiaproject.org/ftp/MuellerAE/muller-siciliano/muller-siciliano.ly",
-        "sha256": "0aa4286c9639cfeacf918d11064f9f21bc8a4fc5a4351a2f5891d4c433f7172c",
-        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
-        "site": "Mutopia Project"
-      },
-      "output": {
-        "midi": "muellerae_muller_siciliano/muellerae_muller_siciliano.mid",
-        "tool": "LilyPond（MIDI 出力）"
-      },
-      "generated_on": "2026-11-29"
-    },
-    {
       "id": "muffatg_gmt1",
       "title": "Toccata prima",
       "opus": "",
@@ -202,133 +22,15 @@
         "midi": "muffatg_gmt1/muffatg_gmt1.mid",
         "tool": "LilyPond（MIDI 出力）"
       },
-      "generated_on": "2026-11-29"
-    },
-    {
-      "id": "pleyelij_pleyel_menuett",
-      "title": "Menuett",
-      "opus": "",
-      "composer": "Ignaz Joseph Pleyel",
-      "composer_death_year": 1831,
-      "source": {
-        "url": "https://www.mutopiaproject.org/ftp/PleyelIJ/pleyel-menuett/pleyel-menuett.ly",
-        "sha256": "4bfda915b610eb2094a7136b395878d3ba6383fb031529008f7e60f83664aa89",
-        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
-        "site": "Mutopia Project"
+      "generated_on": "2026-11-29",
+      "features": {
+        "notes": 1248,
+        "pitch_span": 46,
+        "notes_per_sec": 6.78,
+        "length_sec": 184.0,
+        "mean_pitch": 62.4
       },
-      "output": {
-        "midi": "pleyelij_pleyel_menuett/pleyelij_pleyel_menuett.mid",
-        "tool": "LilyPond（MIDI 出力）"
-      },
-      "generated_on": "2026-11-29"
-    },
-    {
-      "id": "rougetdelislecj_marseillaise1792",
-      "title": "Chant de guerre pour l'Armée du Rhin",
-      "opus": "",
-      "composer": "Claude Joseph Rouget de Lisle",
-      "composer_death_year": 1836,
-      "source": {
-        "url": "https://www.mutopiaproject.org/ftp/RougetdeLisleCJ/Marseillaise1792/Marseillaise1792.ly",
-        "sha256": "b18204bc64ff424ccac85bbd457dc6ba303b5ed523e05abb555b8c370d75e923",
-        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
-        "site": "Mutopia Project"
-      },
-      "output": {
-        "midi": "rougetdelislecj_marseillaise1792/rougetdelislecj_marseillaise1792.mid",
-        "tool": "LilyPond（MIDI 出力）"
-      },
-      "generated_on": "2026-11-29"
-    },
-    {
-      "id": "smallwoodw_the_harebell",
-      "title": "The Harebell",
-      "opus": "",
-      "composer": "William Smallwood",
-      "composer_death_year": 1897,
-      "source": {
-        "url": "https://www.mutopiaproject.org/ftp/SmallwoodW/the_harebell/the_harebell.ly",
-        "sha256": "288c8eca5af4c48e054789d122d5f7beb7e76372a2d3e07472a0b864ebe7de37",
-        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
-        "site": "Mutopia Project"
-      },
-      "output": {
-        "midi": "smallwoodw_the_harebell/smallwoodw_the_harebell.mid",
-        "tool": "LilyPond（MIDI 出力）"
-      },
-      "generated_on": "2026-11-29"
-    },
-    {
-      "id": "speerd_sonata_speer",
-      "title": "Sonata in a for 2 cornets and 3 sackbuts and basso continuo",
-      "opus": "",
-      "composer": "Daniel Speer",
-      "composer_death_year": 1707,
-      "source": {
-        "url": "https://www.mutopiaproject.org/ftp/SpeerD/sonata-speer/sonata-speer.ly",
-        "sha256": "205e78b57c9687f7294d76a4b5a5c2cb00fd83c88328bd423a34e9c705a4ba37",
-        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
-        "site": "Mutopia Project"
-      },
-      "output": {
-        "midi": "speerd_sonata_speer/speerd_sonata_speer.mid",
-        "tool": "LilyPond（MIDI 出力）"
-      },
-      "generated_on": "2026-11-29"
-    },
-    {
-      "id": "sullivana_constance_28_2",
-      "title": "I've found a Friend",
-      "opus": "",
-      "composer": "Sir Arthur Sullivan",
-      "composer_death_year": 1900,
-      "source": {
-        "url": "https://www.mutopiaproject.org/ftp/SullivanA/Constance_28_2/Constance_28_2.ly",
-        "sha256": "8c4b4af6abecb4eb6bf31c31477cd40a6fdb213b29c4fb19e160dda7c004a9f0",
-        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
-        "site": "Mutopia Project"
-      },
-      "output": {
-        "midi": "sullivana_constance_28_2/sullivana_constance_28_2.mid",
-        "tool": "LilyPond（MIDI 出力）"
-      },
-      "generated_on": "2026-11-29"
-    },
-    {
-      "id": "vaccain_lessoni",
-      "title": "Lesson I",
-      "opus": "",
-      "composer": "Nicola Vaccai",
-      "composer_death_year": 1848,
-      "source": {
-        "url": "https://www.mutopiaproject.org/ftp/VaccaiN/LessonI/LessonI.ly",
-        "sha256": "8ba0c5acde9f79b8ff59ebb4827718961e7e8c582c4f6c4e47aaea5a845d2ebf",
-        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
-        "site": "Mutopia Project"
-      },
-      "output": {
-        "midi": "vaccain_lessoni/vaccain_lessoni.mid",
-        "tool": "LilyPond（MIDI 出力）"
-      },
-      "generated_on": "2026-11-29"
-    },
-    {
-      "id": "abtf_vocalise1",
-      "title": "Vocalise № 1",
-      "opus": "",
-      "composer": "Franz Abt",
-      "composer_death_year": 1885,
-      "source": {
-        "url": "https://www.mutopiaproject.org/ftp/AbtF/Vocalise1/Vocalise1.ly",
-        "sha256": "aa50b699783d99604572a4137094d447b999fa6cd56c12fc2b827de3153276c6",
-        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
-        "site": "Mutopia Project"
-      },
-      "output": {
-        "midi": "abtf_vocalise1/abtf_vocalise1.mid",
-        "tool": "LilyPond（MIDI 出力）"
-      },
-      "generated_on": "2026-11-29"
+      "quality_score": 1.0
     },
     {
       "id": "bachcpe_cpe_bach_rondo",
@@ -346,43 +48,15 @@
         "midi": "bachcpe_cpe_bach_rondo/bachcpe_cpe_bach_rondo.mid",
         "tool": "LilyPond（MIDI 出力）"
       },
-      "generated_on": "2026-11-29"
-    },
-    {
-      "id": "dandrieuj_fugue_sur_l_ave_maris_stella",
-      "title": "Fugue sur l'hymne de la Vierge, Ave Maris Stella",
-      "opus": "",
-      "composer": "Jean-François Dandrieu",
-      "composer_death_year": 1738,
-      "source": {
-        "url": "https://www.mutopiaproject.org/ftp/DandrieuJ/Fugue_sur_l_Ave_maris_stella/Fugue_sur_l_Ave_maris_stella.ly",
-        "sha256": "3d3d18f9c6624c0236fb148f135eaaaf7af4217b449a313ab62a4dfcbf696a84",
-        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
-        "site": "Mutopia Project"
+      "generated_on": "2026-11-29",
+      "features": {
+        "notes": 1722,
+        "pitch_span": 59,
+        "notes_per_sec": 3.82,
+        "length_sec": 451.4,
+        "mean_pitch": 62.9
       },
-      "output": {
-        "midi": "dandrieuj_fugue_sur_l_ave_maris_stella/dandrieuj_fugue_sur_l_ave_maris_stella.mid",
-        "tool": "LilyPond（MIDI 出力）"
-      },
-      "generated_on": "2026-11-29"
-    },
-    {
-      "id": "turpint_turpin",
-      "title": "THE ST. LOUIS RAG.",
-      "opus": "1903",
-      "composer": "Tom Turpin",
-      "composer_death_year": 1922,
-      "source": {
-        "url": "https://www.mutopiaproject.org/ftp/TurpinT/turpin/turpin.ly",
-        "sha256": "8ade5af8da486ef5e2d1ef6fc33033cedf52c7bc404a5be690c7edd0ae7c14f6",
-        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
-        "site": "Mutopia Project"
-      },
-      "output": {
-        "midi": "turpint_turpin/turpint_turpin.mid",
-        "tool": "LilyPond（MIDI 出力）"
-      },
-      "generated_on": "2026-11-29"
+      "quality_score": 1.0
     },
     {
       "id": "turpint_turpinhar",
@@ -400,61 +74,15 @@
         "midi": "turpint_turpinhar/turpint_turpinhar.mid",
         "tool": "LilyPond（MIDI 出力）"
       },
-      "generated_on": "2026-11-29"
-    },
-    {
-      "id": "masonl_nmgtt",
-      "title": "Nearer My God to Thee",
-      "opus": "",
-      "composer": "Lowell Mason",
-      "composer_death_year": 1872,
-      "source": {
-        "url": "https://www.mutopiaproject.org/ftp/MasonL/nmgtt/nmgtt.ly",
-        "sha256": "f141a679ba6ea40368235a73db914846ab1bc3eb8926ff344ca86e6182dc20d7",
-        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
-        "site": "Mutopia Project"
+      "generated_on": "2026-11-29",
+      "features": {
+        "notes": 1545,
+        "pitch_span": 58,
+        "notes_per_sec": 8.06,
+        "length_sec": 191.7,
+        "mean_pitch": 62.3
       },
-      "output": {
-        "midi": "masonl_nmgtt/masonl_nmgtt.mid",
-        "tool": "LilyPond（MIDI 出力）"
-      },
-      "generated_on": "2026-11-29"
-    },
-    {
-      "id": "purcellh_fairestisle",
-      "title": "Fairest Isle (King Arthur)",
-      "opus": "",
-      "composer": "Henry Purcell",
-      "composer_death_year": 1695,
-      "source": {
-        "url": "https://www.mutopiaproject.org/ftp/PurcellH/FairestIsle/FairestIsle.ly",
-        "sha256": "3d0530f724ef1b34cdf83018218bb604ef4299e510b0f638b9cd2ae3d75d5b5c",
-        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
-        "site": "Mutopia Project"
-      },
-      "output": {
-        "midi": "purcellh_fairestisle/purcellh_fairestisle.mid",
-        "tool": "LilyPond（MIDI 出力）"
-      },
-      "generated_on": "2026-11-29"
-    },
-    {
-      "id": "tallist_tallis_love",
-      "title": "If Ye Love Me",
-      "opus": "",
-      "composer": "Thomas Tallis",
-      "composer_death_year": 1585,
-      "source": {
-        "url": "https://www.mutopiaproject.org/ftp/TallisT/tallis-love/tallis-love.ly",
-        "sha256": "97b09684c79737fee5c84e4b59b872f9f5871873aa73dba0449bd5a7bf422eee",
-        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
-        "site": "Mutopia Project"
-      },
-      "output": {
-        "midi": "tallist_tallis_love/tallist_tallis_love.mid",
-        "tool": "LilyPond（MIDI 出力）"
-      },
-      "generated_on": "2026-11-29"
+      "quality_score": 1.0
     },
     {
       "id": "weckmannm_mwp5v",
@@ -472,7 +100,15 @@
         "midi": "weckmannm_mwp5v/weckmannm_mwp5v.mid",
         "tool": "LilyPond（MIDI 出力）"
       },
-      "generated_on": "2026-11-29"
+      "generated_on": "2026-11-29",
+      "features": {
+        "notes": 1828,
+        "pitch_span": 43,
+        "notes_per_sec": 5.77,
+        "length_sec": 316.8,
+        "mean_pitch": 63.4
+      },
+      "quality_score": 1.0
     },
     {
       "id": "weckmannm_mwppt",
@@ -490,417 +126,15 @@
         "midi": "weckmannm_mwppt/weckmannm_mwppt.mid",
         "tool": "LilyPond（MIDI 出力）"
       },
-      "generated_on": "2026-11-29"
-    },
-    {
-      "id": "doanewh_togodbetheglory",
-      "title": "To God be the Glory",
-      "opus": "",
-      "composer": "W. H. Doane",
-      "composer_death_year": 1915,
-      "source": {
-        "url": "https://www.mutopiaproject.org/ftp/DoaneWH/ToGodBeTheGlory/ToGodBeTheGlory.ly",
-        "sha256": "f7b9d38ca0ec535513f0350d3bc415f48ef440d9ef310c620a53536cd11fac9c",
-        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
-        "site": "Mutopia Project"
+      "generated_on": "2026-11-29",
+      "features": {
+        "notes": 1107,
+        "pitch_span": 45,
+        "notes_per_sec": 4.83,
+        "length_sec": 229.3,
+        "mean_pitch": 61.4
       },
-      "output": {
-        "midi": "doanewh_togodbetheglory/doanewh_togodbetheglory.mid",
-        "tool": "LilyPond（MIDI 出力）"
-      },
-      "generated_on": "2026-11-29"
-    },
-    {
-      "id": "brahmsj_lullabybrahms_c",
-      "title": "Cancion de Cuna",
-      "opus": "",
-      "composer": "Johannes Brahms",
-      "composer_death_year": 1897,
-      "source": {
-        "url": "https://www.mutopiaproject.org/ftp/BrahmsJ/LullabyBrahms-C/LullabyBrahms-C.ly",
-        "sha256": "aff1e891da1c4af266d39834cb9d530d3bcaf1bb9e41c3965d6b5d2f274d1ed8",
-        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
-        "site": "Mutopia Project"
-      },
-      "output": {
-        "midi": "brahmsj_lullabybrahms_c/brahmsj_lullabybrahms_c.mid",
-        "tool": "LilyPond（MIDI 出力）"
-      },
-      "generated_on": "2026-11-29"
-    },
-    {
-      "id": "mertzjk_mertz_etude",
-      "title": "Etude in A minor",
-      "opus": "",
-      "composer": "Johann Kaspar Mertz",
-      "composer_death_year": 1856,
-      "source": {
-        "url": "https://www.mutopiaproject.org/ftp/MertzJK/mertz_etude/mertz_etude.ly",
-        "sha256": "9a913b7b91c8c4e6a03cbf256042edd8f501a5b37b9c86c68e35aee53a5cd6f0",
-        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
-        "site": "Mutopia Project"
-      },
-      "output": {
-        "midi": "mertzjk_mertz_etude/mertzjk_mertz_etude.mid",
-        "tool": "LilyPond（MIDI 出力）"
-      },
-      "generated_on": "2026-11-29"
-    },
-    {
-      "id": "titelouzej_ave_maris_stella_2e_verset",
-      "title": "Ave Maris Stella",
-      "opus": "",
-      "composer": "Jean Titelouze",
-      "composer_death_year": 1633,
-      "source": {
-        "url": "https://www.mutopiaproject.org/ftp/TitelouzeJ/Ave_Maris_Stella-2e_verset/Ave_Maris_Stella-2e_verset.ly",
-        "sha256": "015f163c58e432542aa45cb388140b1f5c8b663d32fe069dc5b8148505547e8a",
-        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
-        "site": "Mutopia Project"
-      },
-      "output": {
-        "midi": "titelouzej_ave_maris_stella_2e_verset/titelouzej_ave_maris_stella_2e_verset.mid",
-        "tool": "LilyPond（MIDI 出力）"
-      },
-      "generated_on": "2026-11-29"
-    },
-    {
-      "id": "titelouzej_ave_maris_stella_3e_verset",
-      "title": "Ave Maris Stella",
-      "opus": "",
-      "composer": "Jean Titelouze",
-      "composer_death_year": 1633,
-      "source": {
-        "url": "https://www.mutopiaproject.org/ftp/TitelouzeJ/Ave_Maris_Stella-3e_verset/Ave_Maris_Stella-3e_verset.ly",
-        "sha256": "f1a756d60085e8d9c53fc644a4289432610ffbc8109d0f0952d3285d5b8a9ad7",
-        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
-        "site": "Mutopia Project"
-      },
-      "output": {
-        "midi": "titelouzej_ave_maris_stella_3e_verset/titelouzej_ave_maris_stella_3e_verset.mid",
-        "tool": "LilyPond（MIDI 出力）"
-      },
-      "generated_on": "2026-11-29"
-    },
-    {
-      "id": "titelouzej_ave_maris_stella_4e_verset",
-      "title": "Ave Maris Stella -- 4e verset",
-      "opus": "",
-      "composer": "Jean Titelouze",
-      "composer_death_year": 1633,
-      "source": {
-        "url": "https://www.mutopiaproject.org/ftp/TitelouzeJ/Ave_Maris_Stella-4e_verset/Ave_Maris_Stella-4e_verset.ly",
-        "sha256": "927a2987f096ff79f4d5eb6f24dd13416ed6c03a036abfe77ff9855aec7b1d34",
-        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
-        "site": "Mutopia Project"
-      },
-      "output": {
-        "midi": "titelouzej_ave_maris_stella_4e_verset/titelouzej_ave_maris_stella_4e_verset.mid",
-        "tool": "LilyPond（MIDI 出力）"
-      },
-      "generated_on": "2026-11-29"
-    },
-    {
-      "id": "titelouzej_pange_lingua_2e_verset",
-      "title": "Pange Lingua",
-      "opus": "",
-      "composer": "Jean Titelouze",
-      "composer_death_year": 1633,
-      "source": {
-        "url": "https://www.mutopiaproject.org/ftp/TitelouzeJ/Pange_Lingua-2e_verset/Pange_Lingua-2e_verset.ly",
-        "sha256": "9bfc563b74bd461fc486c437080af01bc2413f0c1669241f03ee038052a25579",
-        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
-        "site": "Mutopia Project"
-      },
-      "output": {
-        "midi": "titelouzej_pange_lingua_2e_verset/titelouzej_pange_lingua_2e_verset.mid",
-        "tool": "LilyPond（MIDI 出力）"
-      },
-      "generated_on": "2026-11-29"
-    },
-    {
-      "id": "titelouzej_cae2",
-      "title": "Ad Cœnam",
-      "opus": "",
-      "composer": "Jean Titelouze",
-      "composer_death_year": 1633,
-      "source": {
-        "url": "https://www.mutopiaproject.org/ftp/TitelouzeJ/cae2/cae2.ly",
-        "sha256": "aef4c27faa43734c9c96cce265cfe4909aa8e6f56c96ae0e41f27ddba5ba9856",
-        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
-        "site": "Mutopia Project"
-      },
-      "output": {
-        "midi": "titelouzej_cae2/titelouzej_cae2.mid",
-        "tool": "LilyPond（MIDI 出力）"
-      },
-      "generated_on": "2026-11-29"
-    },
-    {
-      "id": "titelouzej_cae3",
-      "title": "Ad Cœnam",
-      "opus": "",
-      "composer": "Jean Titelouze",
-      "composer_death_year": 1633,
-      "source": {
-        "url": "https://www.mutopiaproject.org/ftp/TitelouzeJ/cae3/cae3.ly",
-        "sha256": "6496cba2f0b187e67c617343a32f20f7e778e52adaff11e63627cfc3ca41c550",
-        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
-        "site": "Mutopia Project"
-      },
-      "output": {
-        "midi": "titelouzej_cae3/titelouzej_cae3.mid",
-        "tool": "LilyPond（MIDI 出力）"
-      },
-      "generated_on": "2026-11-29"
-    },
-    {
-      "id": "titelouzej_istec2",
-      "title": "Iste Confessor",
-      "opus": "",
-      "composer": "Jean Titelouze",
-      "composer_death_year": 1633,
-      "source": {
-        "url": "https://www.mutopiaproject.org/ftp/TitelouzeJ/istec2/istec2.ly",
-        "sha256": "092ad217f7aa483ecfc2056e492d2adbd385dc2c4308a4e94f21619f52292f8e",
-        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
-        "site": "Mutopia Project"
-      },
-      "output": {
-        "midi": "titelouzej_istec2/titelouzej_istec2.mid",
-        "tool": "LilyPond（MIDI 出力）"
-      },
-      "generated_on": "2026-11-29"
-    },
-    {
-      "id": "mozartwa_mozart_abendruhe",
-      "title": "Abendruhe",
-      "opus": "",
-      "composer": "Wolfgang Amadeus Mozart",
-      "composer_death_year": 1791,
-      "source": {
-        "url": "https://www.mutopiaproject.org/ftp/MozartWA/mozart_abendruhe/mozart_abendruhe.ly",
-        "sha256": "ae29ccbb2c0ca78feb0dbd1861f786c816436207597dee08c7a59e115062e2c2",
-        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
-        "site": "Mutopia Project"
-      },
-      "output": {
-        "midi": "mozartwa_mozart_abendruhe/mozartwa_mozart_abendruhe.mid",
-        "tool": "LilyPond（MIDI 出力）"
-      },
-      "generated_on": "2026-11-29"
-    },
-    {
-      "id": "bachjs_nun_komm_28",
-      "title": "28. Nun komm, der Heiden Heiland.",
-      "opus": "",
-      "composer": "arr. and harm. J.S. Bach",
-      "composer_death_year": 1750,
-      "source": {
-        "url": "https://www.mutopiaproject.org/ftp/BachJS/Nun_komm.28/Nun_komm.28.ly",
-        "sha256": "c1455f80d72152c9fd0c1983d3f6b6cd65587252b879533a002e99c84d1737d9",
-        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
-        "site": "Mutopia Project"
-      },
-      "output": {
-        "midi": "bachjs_nun_komm_28/bachjs_nun_komm_28.mid",
-        "tool": "LilyPond（MIDI 出力）"
-      },
-      "generated_on": "2026-11-29"
-    },
-    {
-      "id": "bachjs_o_haupt_voll_blut",
-      "title": "Choral \\",
-      "opus": "",
-      "composer": "J.S. Bach",
-      "composer_death_year": 1750,
-      "source": {
-        "url": "https://www.mutopiaproject.org/ftp/BachJS/O_Haupt_voll_Blut/O_Haupt_voll_Blut.ly",
-        "sha256": "ff681aa79e0e09bdfcfbc01980bbfb778b5567ec3612d9c155548ba018856b58",
-        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
-        "site": "Mutopia Project"
-      },
-      "output": {
-        "midi": "bachjs_o_haupt_voll_blut/bachjs_o_haupt_voll_blut.mid",
-        "tool": "LilyPond（MIDI 出力）"
-      },
-      "generated_on": "2026-11-29"
-    },
-    {
-      "id": "adamss_bluemtns",
-      "title": "The Blue Alsatian Mountains",
-      "opus": "",
-      "composer": "Stephen Adams",
-      "composer_death_year": 1913,
-      "source": {
-        "url": "https://www.mutopiaproject.org/ftp/AdamsS/bluemtns/bluemtns.ly",
-        "sha256": "231036c7c0df3abd2219fbd5feb8b8c217597fc881880a6614355c7ebb8c24cd",
-        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
-        "site": "Mutopia Project",
-        "normalized": [
-          "\\lyricsto の書き換え 3 件（LilyPond 2.20 以降の書き方へ）"
-        ]
-      },
-      "output": {
-        "midi": "adamss_bluemtns/adamss_bluemtns.mid",
-        "tool": "LilyPond（MIDI 出力）"
-      },
-      "generated_on": "2026-11-29"
-    },
-    {
-      "id": "glovercw_thinkhome",
-      "title": "Do They Think of Me At Home?",
-      "opus": "circ. 1851",
-      "composer": "Charles W. Glover",
-      "composer_death_year": 1868,
-      "source": {
-        "url": "https://www.mutopiaproject.org/ftp/GloverCW/thinkhome/thinkhome.ly",
-        "sha256": "5559ee8e725d4a7937756398c3141b58f9c9e69a2fa6648fc08956d4a7dbc2fe",
-        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
-        "site": "Mutopia Project",
-        "normalized": [
-          "\\lyricsto の書き換え 3 件（LilyPond 2.20 以降の書き方へ）"
-        ]
-      },
-      "output": {
-        "midi": "glovercw_thinkhome/glovercw_thinkhome.mid",
-        "tool": "LilyPond（MIDI 出力）"
-      },
-      "generated_on": "2026-11-29"
-    },
-    {
-      "id": "abtf_swallows",
-      "title": "When the Swallows Homeward Fly",
-      "opus": "c. 1846",
-      "composer": "Franz Abt",
-      "composer_death_year": 1885,
-      "source": {
-        "url": "https://www.mutopiaproject.org/ftp/AbtF/swallows/swallows.ly",
-        "sha256": "a6c2da4393c74c005bcbe15dff0bda944d75e9632c2f22c46248b629a9d37d67",
-        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
-        "site": "Mutopia Project",
-        "normalized": [
-          "\\lyricsto の書き換え 3 件（LilyPond 2.20 以降の書き方へ）"
-        ]
-      },
-      "output": {
-        "midi": "abtf_swallows/abtf_swallows.mid",
-        "tool": "LilyPond（MIDI 出力）"
-      },
-      "generated_on": "2026-11-29"
-    },
-    {
-      "id": "rootgf_musicinair",
-      "title": "There's Music in the Air",
-      "opus": "",
-      "composer": "Geo. F. Root",
-      "composer_death_year": 1895,
-      "source": {
-        "url": "https://www.mutopiaproject.org/ftp/RootGF/musicinair/musicinair.ly",
-        "sha256": "444acae94d17f977c5aa390360426347e348f294eed89a6abe4757ba395ffb75",
-        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
-        "site": "Mutopia Project",
-        "normalized": [
-          "\\lyricsto の書き換え 3 件（LilyPond 2.20 以降の書き方へ）"
-        ]
-      },
-      "output": {
-        "midi": "rootgf_musicinair/rootgf_musicinair.mid",
-        "tool": "LilyPond（MIDI 出力）"
-      },
-      "generated_on": "2026-11-29"
-    },
-    {
-      "id": "bishophr_homeshome",
-      "title": "Home, Sweet Home",
-      "opus": "",
-      "composer": "Sir Henry Rowley Bishop",
-      "composer_death_year": 1855,
-      "source": {
-        "url": "https://www.mutopiaproject.org/ftp/BishopHR/homeshome/homeshome.ly",
-        "composer_dir": "BishopHR",
-        "work_dir": "homeshome",
-        "sha256": "6a202db0514baba691576b96faa9bb484be3671dfbb3aa99e52d5d3cb4bc2be7",
-        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
-        "site": "Mutopia Project",
-        "normalized": [
-          "convert-ly で古い記法を変換（LilyPond 2.24 系）"
-        ]
-      },
-      "output": {
-        "midi": "bishophr_homeshome/bishophr_homeshome.mid",
-        "tool": "LilyPond（MIDI 出力）"
-      },
-      "generated_on": "2026-11-29"
-    },
-    {
-      "id": "claribel_oldsong",
-      "title": "I Cannot Sing the Old Songs",
-      "opus": "",
-      "composer": "Claribel",
-      "composer_death_year": 1869,
-      "source": {
-        "url": "https://www.mutopiaproject.org/ftp/Claribel/oldsong/oldsong.ly",
-        "composer_dir": "Claribel",
-        "work_dir": "oldsong",
-        "sha256": "ecd00ecf23dd9f5d047b3c95c23db635bda544d94fd0b70c0b6980f24ba66490",
-        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
-        "site": "Mutopia Project",
-        "normalized": [
-          "convert-ly で古い記法を変換（LilyPond 2.24 系）"
-        ]
-      },
-      "output": {
-        "midi": "claribel_oldsong/claribel_oldsong.mid",
-        "tool": "LilyPond（MIDI 出力）"
-      },
-      "generated_on": "2026-11-29"
-    },
-    {
-      "id": "grignynd_grigny_fugue_a_5",
-      "title": "Fugue à 5",
-      "opus": "",
-      "composer": "Nicolas de Grigny",
-      "composer_death_year": 1703,
-      "source": {
-        "url": "https://www.mutopiaproject.org/ftp/GrignyNd/Grigny-Fugue_a_5/Grigny-Fugue_a_5.ly",
-        "composer_dir": "GrignyNd",
-        "work_dir": "Grigny-Fugue_a_5",
-        "sha256": "b92bb303678a2e983f4669fd8e5601240ea62e33ee39ab0625dc7129c97056e6",
-        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
-        "site": "Mutopia Project",
-        "normalized": [
-          "convert-ly で古い記法を変換（LilyPond 2.24 系）"
-        ]
-      },
-      "output": {
-        "midi": "grignynd_grigny_fugue_a_5/grignynd_grigny_fugue_a_5.mid",
-        "tool": "LilyPond（MIDI 出力）"
-      },
-      "generated_on": "2026-11-29"
-    },
-    {
-      "id": "kiallmarkgf_oakbucket",
-      "title": "The Old Oaken Bucket",
-      "opus": "1826",
-      "composer": "George F. Kiallmark",
-      "composer_death_year": 1887,
-      "source": {
-        "url": "https://www.mutopiaproject.org/ftp/KiallmarkGF/oakbucket/oakbucket.ly",
-        "composer_dir": "KiallmarkGF",
-        "work_dir": "oakbucket",
-        "sha256": "ec094a76654b53e1d5901711816e6b15281a3faccc9ab86f42951c3e00012b29",
-        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
-        "site": "Mutopia Project",
-        "normalized": [
-          "convert-ly で古い記法を変換（LilyPond 2.24 系）"
-        ]
-      },
-      "output": {
-        "midi": "kiallmarkgf_oakbucket/kiallmarkgf_oakbucket.mid",
-        "tool": "LilyPond（MIDI 出力）"
-      },
-      "generated_on": "2026-11-29"
+      "quality_score": 1.0
     },
     {
       "id": "mercadantes_nelseggioplacido",
@@ -923,30 +157,197 @@
         "midi": "mercadantes_nelseggioplacido/mercadantes_nelseggioplacido.mid",
         "tool": "LilyPond（MIDI 出力）"
       },
-      "generated_on": "2026-11-29"
+      "generated_on": "2026-11-29",
+      "features": {
+        "notes": 1093,
+        "pitch_span": 57,
+        "notes_per_sec": 9.79,
+        "length_sec": 111.6,
+        "mean_pitch": 66.5
+      },
+      "quality_score": 1.0
     },
     {
-      "id": "mooret_lrose",
-      "title": "The Last Rose of Summer",
-      "opus": "",
-      "composer": "Thomas Moore",
-      "composer_death_year": 1833,
+      "id": "woo59_fur_elise",
+      "title": "エリーゼのために（Für Elise）",
+      "opus": "WoO 59",
+      "composer": "Ludwig van Beethoven",
+      "composer_death_year": 1827,
       "source": {
-        "url": "https://www.mutopiaproject.org/ftp/MooreT/lrose/lrose.ly",
-        "composer_dir": "MooreT",
-        "work_dir": "lrose",
-        "sha256": "b0fd103b4068d7a06adc7440df7dd4fec86859852ae915478840d2caed9bcb3a",
-        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
-        "site": "Mutopia Project",
-        "normalized": [
-          "convert-ly で古い記法を変換（LilyPond 2.24 系）"
-        ]
+        "url": "https://www.mutopiaproject.org/ftp/BeethovenLv/WoO59/fur_Elise_WoO59/fur_Elise_WoO59.ly",
+        "sha256": "828a7bd1b42e441fe1b0eb0389ba46f1502dab28bbe488389e635fb446ba7a67",
+        "license": "Mutopia Project の表示では Public Domain（組版者による公開）。原典の版は Breitkopf & Härtel 1888",
+        "site": "Mutopia Project"
       },
       "output": {
-        "midi": "mooret_lrose/mooret_lrose.mid",
+        "midi": "woo59_fur_elise/woo59_fur_elise.mid",
         "tool": "LilyPond（MIDI 出力）"
       },
-      "generated_on": "2026-11-29"
+      "generated_on": "2026-11-29",
+      "features": {
+        "notes": 905,
+        "pitch_span": 67,
+        "notes_per_sec": 6.92,
+        "length_sec": 130.8,
+        "mean_pitch": 63.9
+      },
+      "quality_score": 0.994
+    },
+    {
+      "id": "lottia_crucifixus_a_10_voce",
+      "title": "Crucifixus a 10 voce",
+      "opus": "",
+      "composer": "Antonio Lotti",
+      "composer_death_year": 1740,
+      "source": {
+        "url": "https://www.mutopiaproject.org/ftp/LottiA/crucifixus_a_10_voce/crucifixus_a_10_voce.ly",
+        "sha256": "658d6785f3b0eb3df17169643e7b9b661ff01dd7fb1231f9a99dfc19b2619e63",
+        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
+        "site": "Mutopia Project"
+      },
+      "output": {
+        "midi": "lottia_crucifixus_a_10_voce/lottia_crucifixus_a_10_voce.mid",
+        "tool": "LilyPond（MIDI 出力）"
+      },
+      "generated_on": "2026-11-29",
+      "features": {
+        "notes": 876,
+        "pitch_span": 36,
+        "notes_per_sec": 5.47,
+        "length_sec": 160.0,
+        "mean_pitch": 61.9
+      },
+      "quality_score": 0.992
+    },
+    {
+      "id": "titelouzej_cae3",
+      "title": "Ad Cœnam",
+      "opus": "",
+      "composer": "Jean Titelouze",
+      "composer_death_year": 1633,
+      "source": {
+        "url": "https://www.mutopiaproject.org/ftp/TitelouzeJ/cae3/cae3.ly",
+        "sha256": "6496cba2f0b187e67c617343a32f20f7e778e52adaff11e63627cfc3ca41c550",
+        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
+        "site": "Mutopia Project"
+      },
+      "output": {
+        "midi": "titelouzej_cae3/titelouzej_cae3.mid",
+        "tool": "LilyPond（MIDI 出力）"
+      },
+      "generated_on": "2026-11-29",
+      "features": {
+        "notes": 1127,
+        "pitch_span": 35,
+        "notes_per_sec": 7.16,
+        "length_sec": 157.3,
+        "mean_pitch": 60.2
+      },
+      "quality_score": 0.989
+    },
+    {
+      "id": "titelouzej_pange_lingua_2e_verset",
+      "title": "Pange Lingua",
+      "opus": "",
+      "composer": "Jean Titelouze",
+      "composer_death_year": 1633,
+      "source": {
+        "url": "https://www.mutopiaproject.org/ftp/TitelouzeJ/Pange_Lingua-2e_verset/Pange_Lingua-2e_verset.ly",
+        "sha256": "9bfc563b74bd461fc486c437080af01bc2413f0c1669241f03ee038052a25579",
+        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
+        "site": "Mutopia Project"
+      },
+      "output": {
+        "midi": "titelouzej_pange_lingua_2e_verset/titelouzej_pange_lingua_2e_verset.mid",
+        "tool": "LilyPond（MIDI 出力）"
+      },
+      "generated_on": "2026-11-29",
+      "features": {
+        "notes": 758,
+        "pitch_span": 36,
+        "notes_per_sec": 6.8,
+        "length_sec": 111.4,
+        "mean_pitch": 60.0
+      },
+      "quality_score": 0.984
+    },
+    {
+      "id": "titelouzej_cae2",
+      "title": "Ad Cœnam",
+      "opus": "",
+      "composer": "Jean Titelouze",
+      "composer_death_year": 1633,
+      "source": {
+        "url": "https://www.mutopiaproject.org/ftp/TitelouzeJ/cae2/cae2.ly",
+        "sha256": "aef4c27faa43734c9c96cce265cfe4909aa8e6f56c96ae0e41f27ddba5ba9856",
+        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
+        "site": "Mutopia Project"
+      },
+      "output": {
+        "midi": "titelouzej_cae2/titelouzej_cae2.mid",
+        "tool": "LilyPond（MIDI 出力）"
+      },
+      "generated_on": "2026-11-29",
+      "features": {
+        "notes": 764,
+        "pitch_span": 39,
+        "notes_per_sec": 5.74,
+        "length_sec": 133.1,
+        "mean_pitch": 58.7
+      },
+      "quality_score": 0.984
+    },
+    {
+      "id": "titelouzej_istec2",
+      "title": "Iste Confessor",
+      "opus": "",
+      "composer": "Jean Titelouze",
+      "composer_death_year": 1633,
+      "source": {
+        "url": "https://www.mutopiaproject.org/ftp/TitelouzeJ/istec2/istec2.ly",
+        "sha256": "092ad217f7aa483ecfc2056e492d2adbd385dc2c4308a4e94f21619f52292f8e",
+        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
+        "site": "Mutopia Project"
+      },
+      "output": {
+        "midi": "titelouzej_istec2/titelouzej_istec2.mid",
+        "tool": "LilyPond（MIDI 出力）"
+      },
+      "generated_on": "2026-11-29",
+      "features": {
+        "notes": 751,
+        "pitch_span": 37,
+        "notes_per_sec": 4.97,
+        "length_sec": 151.2,
+        "mean_pitch": 59.6
+      },
+      "quality_score": 0.983
+    },
+    {
+      "id": "titelouzej_ave_maris_stella_2e_verset",
+      "title": "Ave Maris Stella",
+      "opus": "",
+      "composer": "Jean Titelouze",
+      "composer_death_year": 1633,
+      "source": {
+        "url": "https://www.mutopiaproject.org/ftp/TitelouzeJ/Ave_Maris_Stella-2e_verset/Ave_Maris_Stella-2e_verset.ly",
+        "sha256": "015f163c58e432542aa45cb388140b1f5c8b663d32fe069dc5b8148505547e8a",
+        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
+        "site": "Mutopia Project"
+      },
+      "output": {
+        "midi": "titelouzej_ave_maris_stella_2e_verset/titelouzej_ave_maris_stella_2e_verset.mid",
+        "tool": "LilyPond（MIDI 出力）"
+      },
+      "generated_on": "2026-11-29",
+      "features": {
+        "notes": 673,
+        "pitch_span": 36,
+        "notes_per_sec": 5.61,
+        "length_sec": 120.0,
+        "mean_pitch": 59.6
+      },
+      "quality_score": 0.977
     },
     {
       "id": "ascherj_alice",
@@ -969,19 +370,53 @@
         "midi": "ascherj_alice/ascherj_alice.mid",
         "tool": "LilyPond（MIDI 出力）"
       },
-      "generated_on": "2026-11-29"
+      "generated_on": "2026-11-29",
+      "features": {
+        "notes": 674,
+        "pitch_span": 53,
+        "notes_per_sec": 7.49,
+        "length_sec": 90.0,
+        "mean_pitch": 61.8
+      },
+      "quality_score": 0.977
     },
     {
-      "id": "rootgf_musairch",
-      "title": "There's Music in the Air",
+      "id": "rougetdelislecj_marseillaise1792",
+      "title": "Chant de guerre pour l'Armée du Rhin",
       "opus": "",
-      "composer": "Geo. F. Root",
-      "composer_death_year": 1895,
+      "composer": "Claude Joseph Rouget de Lisle",
+      "composer_death_year": 1836,
       "source": {
-        "url": "https://www.mutopiaproject.org/ftp/RootGF/MusAirCh/MusAirCh.ly",
-        "composer_dir": "RootGF",
-        "work_dir": "MusAirCh",
-        "sha256": "26d00b653294ebe832190e9a0beca8192e4544c57d9afcef5e87fdbb3b6ec8f5",
+        "url": "https://www.mutopiaproject.org/ftp/RougetdeLisleCJ/Marseillaise1792/Marseillaise1792.ly",
+        "sha256": "b18204bc64ff424ccac85bbd457dc6ba303b5ed523e05abb555b8c370d75e923",
+        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
+        "site": "Mutopia Project"
+      },
+      "output": {
+        "midi": "rougetdelislecj_marseillaise1792/rougetdelislecj_marseillaise1792.mid",
+        "tool": "LilyPond（MIDI 出力）"
+      },
+      "generated_on": "2026-11-29",
+      "features": {
+        "notes": 655,
+        "pitch_span": 41,
+        "notes_per_sec": 9.36,
+        "length_sec": 70.0,
+        "mean_pitch": 67.6
+      },
+      "quality_score": 0.976
+    },
+    {
+      "id": "grignynd_grigny_fugue_a_5",
+      "title": "Fugue à 5",
+      "opus": "",
+      "composer": "Nicolas de Grigny",
+      "composer_death_year": 1703,
+      "source": {
+        "url": "https://www.mutopiaproject.org/ftp/GrignyNd/Grigny-Fugue_a_5/Grigny-Fugue_a_5.ly",
+        "composer_dir": "GrignyNd",
+        "work_dir": "Grigny-Fugue_a_5",
+        "sha256": "b92bb303678a2e983f4669fd8e5601240ea62e33ee39ab0625dc7129c97056e6",
         "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
         "site": "Mutopia Project",
         "normalized": [
@@ -989,10 +424,216 @@
         ]
       },
       "output": {
-        "midi": "rootgf_musairch/rootgf_musairch.mid",
+        "midi": "grignynd_grigny_fugue_a_5/grignynd_grigny_fugue_a_5.mid",
         "tool": "LilyPond（MIDI 出力）"
       },
-      "generated_on": "2026-11-29"
+      "generated_on": "2026-11-29",
+      "features": {
+        "notes": 638,
+        "pitch_span": 46,
+        "notes_per_sec": 5.66,
+        "length_sec": 112.8,
+        "mean_pitch": 62.6
+      },
+      "quality_score": 0.974
+    },
+    {
+      "id": "bwv846_prelude1",
+      "title": "平均律クラヴィーア曲集 第1巻 第1番 ハ長調 前奏曲",
+      "opus": "BWV 846",
+      "composer": "Johann Sebastian Bach",
+      "composer_death_year": 1750,
+      "source": {
+        "url": "https://www.mutopiaproject.org/ftp/BachJS/BWV846/wtk1-prelude1/wtk1-prelude1.ly",
+        "sha256": "afa237b10637ca7839b4c9e98b64ba89c781e2cfc1b980679b2632a31951aacd",
+        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
+        "site": "Mutopia Project"
+      },
+      "output": {
+        "midi": "bwv846_prelude1/bwv846_prelude1.mid",
+        "tool": "LilyPond（MIDI 出力）"
+      },
+      "generated_on": "2026-11-29",
+      "features": {
+        "notes": 549,
+        "pitch_span": 45,
+        "notes_per_sec": 3.92,
+        "length_sec": 140.0,
+        "mean_pitch": 61.5
+      },
+      "quality_score": 0.965
+    },
+    {
+      "id": "titelouzej_ave_maris_stella_4e_verset",
+      "title": "Ave Maris Stella -- 4e verset",
+      "opus": "",
+      "composer": "Jean Titelouze",
+      "composer_death_year": 1633,
+      "source": {
+        "url": "https://www.mutopiaproject.org/ftp/TitelouzeJ/Ave_Maris_Stella-4e_verset/Ave_Maris_Stella-4e_verset.ly",
+        "sha256": "927a2987f096ff79f4d5eb6f24dd13416ed6c03a036abfe77ff9855aec7b1d34",
+        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
+        "site": "Mutopia Project"
+      },
+      "output": {
+        "midi": "titelouzej_ave_maris_stella_4e_verset/titelouzej_ave_maris_stella_4e_verset.mid",
+        "tool": "LilyPond（MIDI 出力）"
+      },
+      "generated_on": "2026-11-29",
+      "features": {
+        "notes": 722,
+        "pitch_span": 34,
+        "notes_per_sec": 7.01,
+        "length_sec": 103.0,
+        "mean_pitch": 61.9
+      },
+      "quality_score": 0.959
+    },
+    {
+      "id": "adamss_bluemtns",
+      "title": "The Blue Alsatian Mountains",
+      "opus": "",
+      "composer": "Stephen Adams",
+      "composer_death_year": 1913,
+      "source": {
+        "url": "https://www.mutopiaproject.org/ftp/AdamsS/bluemtns/bluemtns.ly",
+        "sha256": "231036c7c0df3abd2219fbd5feb8b8c217597fc881880a6614355c7ebb8c24cd",
+        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
+        "site": "Mutopia Project",
+        "normalized": [
+          "\\lyricsto の書き換え 3 件（LilyPond 2.20 以降の書き方へ）"
+        ]
+      },
+      "output": {
+        "midi": "adamss_bluemtns/adamss_bluemtns.mid",
+        "tool": "LilyPond（MIDI 出力）"
+      },
+      "generated_on": "2026-11-29",
+      "features": {
+        "notes": 485,
+        "pitch_span": 40,
+        "notes_per_sec": 5.99,
+        "length_sec": 81.0,
+        "mean_pitch": 62.4
+      },
+      "quality_score": 0.958
+    },
+    {
+      "id": "smallwoodw_the_harebell",
+      "title": "The Harebell",
+      "opus": "",
+      "composer": "William Smallwood",
+      "composer_death_year": 1897,
+      "source": {
+        "url": "https://www.mutopiaproject.org/ftp/SmallwoodW/the_harebell/the_harebell.ly",
+        "sha256": "288c8eca5af4c48e054789d122d5f7beb7e76372a2d3e07472a0b864ebe7de37",
+        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
+        "site": "Mutopia Project"
+      },
+      "output": {
+        "midi": "smallwoodw_the_harebell/smallwoodw_the_harebell.mid",
+        "tool": "LilyPond（MIDI 出力）"
+      },
+      "generated_on": "2026-11-29",
+      "features": {
+        "notes": 403,
+        "pitch_span": 38,
+        "notes_per_sec": 5.6,
+        "length_sec": 72.0,
+        "mean_pitch": 61.6
+      },
+      "quality_score": 0.948
+    },
+    {
+      "id": "bishophr_homeshome",
+      "title": "Home, Sweet Home",
+      "opus": "",
+      "composer": "Sir Henry Rowley Bishop",
+      "composer_death_year": 1855,
+      "source": {
+        "url": "https://www.mutopiaproject.org/ftp/BishopHR/homeshome/homeshome.ly",
+        "composer_dir": "BishopHR",
+        "work_dir": "homeshome",
+        "sha256": "6a202db0514baba691576b96faa9bb484be3671dfbb3aa99e52d5d3cb4bc2be7",
+        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
+        "site": "Mutopia Project",
+        "normalized": [
+          "convert-ly で古い記法を変換（LilyPond 2.24 系）"
+        ]
+      },
+      "output": {
+        "midi": "bishophr_homeshome/bishophr_homeshome.mid",
+        "tool": "LilyPond（MIDI 出力）"
+      },
+      "generated_on": "2026-11-29",
+      "features": {
+        "notes": 404,
+        "pitch_span": 41,
+        "notes_per_sec": 6.31,
+        "length_sec": 64.0,
+        "mean_pitch": 59.7
+      },
+      "quality_score": 0.948
+    },
+    {
+      "id": "abtf_swallows",
+      "title": "When the Swallows Homeward Fly",
+      "opus": "c. 1846",
+      "composer": "Franz Abt",
+      "composer_death_year": 1885,
+      "source": {
+        "url": "https://www.mutopiaproject.org/ftp/AbtF/swallows/swallows.ly",
+        "sha256": "a6c2da4393c74c005bcbe15dff0bda944d75e9632c2f22c46248b629a9d37d67",
+        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
+        "site": "Mutopia Project",
+        "normalized": [
+          "\\lyricsto の書き換え 3 件（LilyPond 2.20 以降の書き方へ）"
+        ]
+      },
+      "output": {
+        "midi": "abtf_swallows/abtf_swallows.mid",
+        "tool": "LilyPond（MIDI 出力）"
+      },
+      "generated_on": "2026-11-29",
+      "features": {
+        "notes": 399,
+        "pitch_span": 38,
+        "notes_per_sec": 5.54,
+        "length_sec": 72.0,
+        "mean_pitch": 58.5
+      },
+      "quality_score": 0.947
+    },
+    {
+      "id": "mooret_lrose",
+      "title": "The Last Rose of Summer",
+      "opus": "",
+      "composer": "Thomas Moore",
+      "composer_death_year": 1833,
+      "source": {
+        "url": "https://www.mutopiaproject.org/ftp/MooreT/lrose/lrose.ly",
+        "composer_dir": "MooreT",
+        "work_dir": "lrose",
+        "sha256": "b0fd103b4068d7a06adc7440df7dd4fec86859852ae915478840d2caed9bcb3a",
+        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
+        "site": "Mutopia Project",
+        "normalized": [
+          "convert-ly で古い記法を変換（LilyPond 2.24 系）"
+        ]
+      },
+      "output": {
+        "midi": "mooret_lrose/mooret_lrose.mid",
+        "tool": "LilyPond（MIDI 出力）"
+      },
+      "generated_on": "2026-11-29",
+      "features": {
+        "notes": 379,
+        "pitch_span": 48,
+        "notes_per_sec": 5.41,
+        "length_sec": 70.0,
+        "mean_pitch": 62.2
+      },
+      "quality_score": 0.944
     },
     {
       "id": "rootgf_chair",
@@ -1015,53 +656,44 @@
         "midi": "rootgf_chair/rootgf_chair.mid",
         "tool": "LilyPond（MIDI 出力）"
       },
-      "generated_on": "2026-11-29"
+      "generated_on": "2026-11-29",
+      "features": {
+        "notes": 379,
+        "pitch_span": 43,
+        "notes_per_sec": 5.19,
+        "length_sec": 73.0,
+        "mean_pitch": 62.0
+      },
+      "quality_score": 0.944
     },
     {
-      "id": "silcherf_loreley",
-      "title": "The Loreley",
-      "opus": "circ. 1837",
-      "composer": "F. Silcher",
-      "composer_death_year": 1860,
-      "source": {
-        "url": "https://www.mutopiaproject.org/ftp/SilcherF/loreley/loreley.ly",
-        "composer_dir": "SilcherF",
-        "work_dir": "loreley",
-        "sha256": "e3f11a39b913a128341bf903a8569b6e1562bebdce470e1a485117844e7cd14f",
-        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
-        "site": "Mutopia Project",
-        "normalized": [
-          "convert-ly で古い記法を変換（LilyPond 2.24 系）"
-        ]
-      },
-      "output": {
-        "midi": "silcherf_loreley/silcherf_loreley.mid",
-        "tool": "LilyPond（MIDI 出力）"
-      },
-      "generated_on": "2026-11-29"
-    },
-    {
-      "id": "haydnfj_tantum_ergo",
-      "title": "Tantum Ergo Sacramentum",
+      "id": "rootgf_musicinair",
+      "title": "There's Music in the Air",
       "opus": "",
-      "composer": "F.J.Haydn",
-      "composer_death_year": 1809,
+      "composer": "Geo. F. Root",
+      "composer_death_year": 1895,
       "source": {
-        "url": "https://www.mutopiaproject.org/ftp/HaydnFJ/tantum_ergo/tantum_ergo.ly",
-        "composer_dir": "HaydnFJ",
-        "work_dir": "tantum_ergo",
-        "sha256": "e3ae628f72cb02344d81402bd5ff6b1e6a2f3ec6d943805dfbea4e10a99fc5d5",
+        "url": "https://www.mutopiaproject.org/ftp/RootGF/musicinair/musicinair.ly",
+        "sha256": "444acae94d17f977c5aa390360426347e348f294eed89a6abe4757ba395ffb75",
         "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
         "site": "Mutopia Project",
         "normalized": [
-          "convert-ly で古い記法を変換（LilyPond 2.24 系）"
+          "\\lyricsto の書き換え 3 件（LilyPond 2.20 以降の書き方へ）"
         ]
       },
       "output": {
-        "midi": "haydnfj_tantum_ergo/haydnfj_tantum_ergo.mid",
+        "midi": "rootgf_musicinair/rootgf_musicinair.mid",
         "tool": "LilyPond（MIDI 出力）"
       },
-      "generated_on": "2026-11-29"
+      "generated_on": "2026-11-29",
+      "features": {
+        "notes": 349,
+        "pitch_span": 57,
+        "notes_per_sec": 6.23,
+        "length_sec": 56.0,
+        "mean_pitch": 65.6
+      },
+      "quality_score": 0.939
     },
     {
       "id": "titelouzej_ave_maris_stella_1er_verset",
@@ -1084,7 +716,823 @@
         "midi": "titelouzej_ave_maris_stella_1er_verset/titelouzej_ave_maris_stella_1er_verset.mid",
         "tool": "LilyPond（MIDI 出力）"
       },
-      "generated_on": "2026-11-29"
+      "generated_on": "2026-11-29",
+      "features": {
+        "notes": 584,
+        "pitch_span": 33,
+        "notes_per_sec": 6.79,
+        "length_sec": 86.0,
+        "mean_pitch": 66.0
+      },
+      "quality_score": 0.936
+    },
+    {
+      "id": "glovercw_thinkhome",
+      "title": "Do They Think of Me At Home?",
+      "opus": "circ. 1851",
+      "composer": "Charles W. Glover",
+      "composer_death_year": 1868,
+      "source": {
+        "url": "https://www.mutopiaproject.org/ftp/GloverCW/thinkhome/thinkhome.ly",
+        "sha256": "5559ee8e725d4a7937756398c3141b58f9c9e69a2fa6648fc08956d4a7dbc2fe",
+        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
+        "site": "Mutopia Project",
+        "normalized": [
+          "\\lyricsto の書き換え 3 件（LilyPond 2.20 以降の書き方へ）"
+        ]
+      },
+      "output": {
+        "midi": "glovercw_thinkhome/glovercw_thinkhome.mid",
+        "tool": "LilyPond（MIDI 出力）"
+      },
+      "generated_on": "2026-11-29",
+      "features": {
+        "notes": 320,
+        "pitch_span": 41,
+        "notes_per_sec": 6.76,
+        "length_sec": 47.4,
+        "mean_pitch": 60.6
+      },
+      "quality_score": 0.934
+    },
+    {
+      "id": "purcellh_fairestisle",
+      "title": "Fairest Isle (King Arthur)",
+      "opus": "",
+      "composer": "Henry Purcell",
+      "composer_death_year": 1695,
+      "source": {
+        "url": "https://www.mutopiaproject.org/ftp/PurcellH/FairestIsle/FairestIsle.ly",
+        "sha256": "3d0530f724ef1b34cdf83018218bb604ef4299e510b0f638b9cd2ae3d75d5b5c",
+        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
+        "site": "Mutopia Project"
+      },
+      "output": {
+        "midi": "purcellh_fairestisle/purcellh_fairestisle.mid",
+        "tool": "LilyPond（MIDI 出力）"
+      },
+      "generated_on": "2026-11-29",
+      "features": {
+        "notes": 312,
+        "pitch_span": 39,
+        "notes_per_sec": 6.5,
+        "length_sec": 48.0,
+        "mean_pitch": 64.1
+      },
+      "quality_score": 0.933
+    },
+    {
+      "id": "dandrieuj_fugue_sur_l_ave_maris_stella",
+      "title": "Fugue sur l'hymne de la Vierge, Ave Maris Stella",
+      "opus": "",
+      "composer": "Jean-François Dandrieu",
+      "composer_death_year": 1738,
+      "source": {
+        "url": "https://www.mutopiaproject.org/ftp/DandrieuJ/Fugue_sur_l_Ave_maris_stella/Fugue_sur_l_Ave_maris_stella.ly",
+        "sha256": "3d3d18f9c6624c0236fb148f135eaaaf7af4217b449a313ab62a4dfcbf696a84",
+        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
+        "site": "Mutopia Project"
+      },
+      "output": {
+        "midi": "dandrieuj_fugue_sur_l_ave_maris_stella/dandrieuj_fugue_sur_l_ave_maris_stella.mid",
+        "tool": "LilyPond（MIDI 出力）"
+      },
+      "generated_on": "2026-11-29",
+      "features": {
+        "notes": 276,
+        "pitch_span": 39,
+        "notes_per_sec": 2.67,
+        "length_sec": 103.2,
+        "mean_pitch": 59.7
+      },
+      "quality_score": 0.926
+    },
+    {
+      "id": "silcherf_loreley",
+      "title": "The Loreley",
+      "opus": "circ. 1837",
+      "composer": "F. Silcher",
+      "composer_death_year": 1860,
+      "source": {
+        "url": "https://www.mutopiaproject.org/ftp/SilcherF/loreley/loreley.ly",
+        "composer_dir": "SilcherF",
+        "work_dir": "loreley",
+        "sha256": "e3f11a39b913a128341bf903a8569b6e1562bebdce470e1a485117844e7cd14f",
+        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
+        "site": "Mutopia Project",
+        "normalized": [
+          "convert-ly で古い記法を変換（LilyPond 2.24 系）"
+        ]
+      },
+      "output": {
+        "midi": "silcherf_loreley/silcherf_loreley.mid",
+        "tool": "LilyPond（MIDI 出力）"
+      },
+      "generated_on": "2026-11-29",
+      "features": {
+        "notes": 272,
+        "pitch_span": 40,
+        "notes_per_sec": 7.1,
+        "length_sec": 38.3,
+        "mean_pitch": 62.3
+      },
+      "quality_score": 0.925
+    },
+    {
+      "id": "pleyelij_pleyel_menuett",
+      "title": "Menuett",
+      "opus": "",
+      "composer": "Ignaz Joseph Pleyel",
+      "composer_death_year": 1831,
+      "source": {
+        "url": "https://www.mutopiaproject.org/ftp/PleyelIJ/pleyel-menuett/pleyel-menuett.ly",
+        "sha256": "4bfda915b610eb2094a7136b395878d3ba6383fb031529008f7e60f83664aa89",
+        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
+        "site": "Mutopia Project"
+      },
+      "output": {
+        "midi": "pleyelij_pleyel_menuett/pleyelij_pleyel_menuett.mid",
+        "tool": "LilyPond（MIDI 出力）"
+      },
+      "generated_on": "2026-11-29",
+      "features": {
+        "notes": 269,
+        "pitch_span": 45,
+        "notes_per_sec": 4.86,
+        "length_sec": 55.4,
+        "mean_pitch": 64.8
+      },
+      "quality_score": 0.924
+    },
+    {
+      "id": "claribel_oldsong",
+      "title": "I Cannot Sing the Old Songs",
+      "opus": "",
+      "composer": "Claribel",
+      "composer_death_year": 1869,
+      "source": {
+        "url": "https://www.mutopiaproject.org/ftp/Claribel/oldsong/oldsong.ly",
+        "composer_dir": "Claribel",
+        "work_dir": "oldsong",
+        "sha256": "ecd00ecf23dd9f5d047b3c95c23db635bda544d94fd0b70c0b6980f24ba66490",
+        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
+        "site": "Mutopia Project",
+        "normalized": [
+          "convert-ly で古い記法を変換（LilyPond 2.24 系）"
+        ]
+      },
+      "output": {
+        "midi": "claribel_oldsong/claribel_oldsong.mid",
+        "tool": "LilyPond（MIDI 出力）"
+      },
+      "generated_on": "2026-11-29",
+      "features": {
+        "notes": 269,
+        "pitch_span": 40,
+        "notes_per_sec": 6.72,
+        "length_sec": 40.0,
+        "mean_pitch": 62.0
+      },
+      "quality_score": 0.924
+    },
+    {
+      "id": "muellerae_muller_siciliano",
+      "title": "Siciliano",
+      "opus": "",
+      "composer": "August Eberhardt Müller",
+      "composer_death_year": 1817,
+      "source": {
+        "url": "https://www.mutopiaproject.org/ftp/MuellerAE/muller-siciliano/muller-siciliano.ly",
+        "sha256": "0aa4286c9639cfeacf918d11064f9f21bc8a4fc5a4351a2f5891d4c433f7172c",
+        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
+        "site": "Mutopia Project"
+      },
+      "output": {
+        "midi": "muellerae_muller_siciliano/muellerae_muller_siciliano.mid",
+        "tool": "LilyPond（MIDI 出力）"
+      },
+      "generated_on": "2026-11-29",
+      "features": {
+        "notes": 263,
+        "pitch_span": 45,
+        "notes_per_sec": 5.58,
+        "length_sec": 47.1,
+        "mean_pitch": 65.2
+      },
+      "quality_score": 0.923
+    },
+    {
+      "id": "bachjs_o_haupt_voll_blut",
+      "title": "Choral \\",
+      "opus": "",
+      "composer": "J.S. Bach",
+      "composer_death_year": 1750,
+      "source": {
+        "url": "https://www.mutopiaproject.org/ftp/BachJS/O_Haupt_voll_Blut/O_Haupt_voll_Blut.ly",
+        "sha256": "ff681aa79e0e09bdfcfbc01980bbfb778b5567ec3612d9c155548ba018856b58",
+        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
+        "site": "Mutopia Project"
+      },
+      "output": {
+        "midi": "bachjs_o_haupt_voll_blut/bachjs_o_haupt_voll_blut.mid",
+        "tool": "LilyPond（MIDI 出力）"
+      },
+      "generated_on": "2026-11-29",
+      "features": {
+        "notes": 252,
+        "pitch_span": 36,
+        "notes_per_sec": 3.94,
+        "length_sec": 64.0,
+        "mean_pitch": 63.6
+      },
+      "quality_score": 0.92
+    },
+    {
+      "id": "masonl_nmgtt",
+      "title": "Nearer My God to Thee",
+      "opus": "",
+      "composer": "Lowell Mason",
+      "composer_death_year": 1872,
+      "source": {
+        "url": "https://www.mutopiaproject.org/ftp/MasonL/nmgtt/nmgtt.ly",
+        "sha256": "f141a679ba6ea40368235a73db914846ab1bc3eb8926ff344ca86e6182dc20d7",
+        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
+        "site": "Mutopia Project"
+      },
+      "output": {
+        "midi": "masonl_nmgtt/masonl_nmgtt.mid",
+        "tool": "LilyPond（MIDI 出力）"
+      },
+      "generated_on": "2026-11-29",
+      "features": {
+        "notes": 244,
+        "pitch_span": 45,
+        "notes_per_sec": 3.81,
+        "length_sec": 64.0,
+        "mean_pitch": 56.8
+      },
+      "quality_score": 0.919
+    },
+    {
+      "id": "mertzjk_mertz_etude",
+      "title": "Etude in A minor",
+      "opus": "",
+      "composer": "Johann Kaspar Mertz",
+      "composer_death_year": 1856,
+      "source": {
+        "url": "https://www.mutopiaproject.org/ftp/MertzJK/mertz_etude/mertz_etude.ly",
+        "sha256": "9a913b7b91c8c4e6a03cbf256042edd8f501a5b37b9c86c68e35aee53a5cd6f0",
+        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
+        "site": "Mutopia Project"
+      },
+      "output": {
+        "midi": "mertzjk_mertz_etude/mertzjk_mertz_etude.mid",
+        "tool": "LilyPond（MIDI 出力）"
+      },
+      "generated_on": "2026-11-29",
+      "features": {
+        "notes": 222,
+        "pitch_span": 36,
+        "notes_per_sec": 4.39,
+        "length_sec": 50.5,
+        "mean_pitch": 57.1
+      },
+      "quality_score": 0.913
+    },
+    {
+      "id": "haydnfj_tantum_ergo",
+      "title": "Tantum Ergo Sacramentum",
+      "opus": "",
+      "composer": "F.J.Haydn",
+      "composer_death_year": 1809,
+      "source": {
+        "url": "https://www.mutopiaproject.org/ftp/HaydnFJ/tantum_ergo/tantum_ergo.ly",
+        "composer_dir": "HaydnFJ",
+        "work_dir": "tantum_ergo",
+        "sha256": "e3ae628f72cb02344d81402bd5ff6b1e6a2f3ec6d943805dfbea4e10a99fc5d5",
+        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
+        "site": "Mutopia Project",
+        "normalized": [
+          "convert-ly で古い記法を変換（LilyPond 2.24 系）"
+        ]
+      },
+      "output": {
+        "midi": "haydnfj_tantum_ergo/haydnfj_tantum_ergo.mid",
+        "tool": "LilyPond（MIDI 出力）"
+      },
+      "generated_on": "2026-11-29",
+      "features": {
+        "notes": 221,
+        "pitch_span": 38,
+        "notes_per_sec": 2.83,
+        "length_sec": 78.0,
+        "mean_pitch": 68.1
+      },
+      "quality_score": 0.913
+    },
+    {
+      "id": "galileiv_saltarello",
+      "title": "Saltarello",
+      "opus": "",
+      "composer": "Vincenzo Galilei",
+      "composer_death_year": 1591,
+      "source": {
+        "url": "https://www.mutopiaproject.org/ftp/GalileiV/saltarello/saltarello.ly",
+        "sha256": "e76111735a2a26e86a7e563ad15ff14c78ed77b7f3bc0f3282777ea0afb7d043",
+        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
+        "site": "Mutopia Project"
+      },
+      "output": {
+        "midi": "galileiv_saltarello/galileiv_saltarello.mid",
+        "tool": "LilyPond（MIDI 出力）"
+      },
+      "generated_on": "2026-11-29",
+      "features": {
+        "notes": 202,
+        "pitch_span": 45,
+        "notes_per_sec": 3.08,
+        "length_sec": 65.6,
+        "mean_pitch": 54.8
+      },
+      "quality_score": 0.908
+    },
+    {
+      "id": "abtf_vocalise1",
+      "title": "Vocalise № 1",
+      "opus": "",
+      "composer": "Franz Abt",
+      "composer_death_year": 1885,
+      "source": {
+        "url": "https://www.mutopiaproject.org/ftp/AbtF/Vocalise1/Vocalise1.ly",
+        "sha256": "aa50b699783d99604572a4137094d447b999fa6cd56c12fc2b827de3153276c6",
+        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
+        "site": "Mutopia Project"
+      },
+      "output": {
+        "midi": "abtf_vocalise1/abtf_vocalise1.mid",
+        "tool": "LilyPond（MIDI 出力）"
+      },
+      "generated_on": "2026-11-29",
+      "features": {
+        "notes": 181,
+        "pitch_span": 36,
+        "notes_per_sec": 5.18,
+        "length_sec": 34.9,
+        "mean_pitch": 58.3
+      },
+      "quality_score": 0.901
+    },
+    {
+      "id": "rootgf_musairch",
+      "title": "There's Music in the Air",
+      "opus": "",
+      "composer": "Geo. F. Root",
+      "composer_death_year": 1895,
+      "source": {
+        "url": "https://www.mutopiaproject.org/ftp/RootGF/MusAirCh/MusAirCh.ly",
+        "composer_dir": "RootGF",
+        "work_dir": "MusAirCh",
+        "sha256": "26d00b653294ebe832190e9a0beca8192e4544c57d9afcef5e87fdbb3b6ec8f5",
+        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
+        "site": "Mutopia Project",
+        "normalized": [
+          "convert-ly で古い記法を変換（LilyPond 2.24 系）"
+        ]
+      },
+      "output": {
+        "midi": "rootgf_musairch/rootgf_musairch.mid",
+        "tool": "LilyPond（MIDI 出力）"
+      },
+      "generated_on": "2026-11-29",
+      "features": {
+        "notes": 569,
+        "pitch_span": 57,
+        "notes_per_sec": 10.16,
+        "length_sec": 56.0,
+        "mean_pitch": 64.5
+      },
+      "quality_score": 0.884
+    },
+    {
+      "id": "sullivana_constance_28_2",
+      "title": "I've found a Friend",
+      "opus": "",
+      "composer": "Sir Arthur Sullivan",
+      "composer_death_year": 1900,
+      "source": {
+        "url": "https://www.mutopiaproject.org/ftp/SullivanA/Constance_28_2/Constance_28_2.ly",
+        "sha256": "8c4b4af6abecb4eb6bf31c31477cd40a6fdb213b29c4fb19e160dda7c004a9f0",
+        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
+        "site": "Mutopia Project"
+      },
+      "output": {
+        "midi": "sullivana_constance_28_2/sullivana_constance_28_2.mid",
+        "tool": "LilyPond（MIDI 出力）"
+      },
+      "generated_on": "2026-11-29",
+      "features": {
+        "notes": 239,
+        "pitch_span": 32,
+        "notes_per_sec": 7.35,
+        "length_sec": 32.5,
+        "mean_pitch": 61.3
+      },
+      "quality_score": 0.873
+    },
+    {
+      "id": "speerd_sonata_speer",
+      "title": "Sonata in a for 2 cornets and 3 sackbuts and basso continuo",
+      "opus": "",
+      "composer": "Daniel Speer",
+      "composer_death_year": 1707,
+      "source": {
+        "url": "https://www.mutopiaproject.org/ftp/SpeerD/sonata-speer/sonata-speer.ly",
+        "sha256": "205e78b57c9687f7294d76a4b5a5c2cb00fd83c88328bd423a34e9c705a4ba37",
+        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
+        "site": "Mutopia Project"
+      },
+      "output": {
+        "midi": "speerd_sonata_speer/speerd_sonata_speer.mid",
+        "tool": "LilyPond（MIDI 出力）"
+      },
+      "generated_on": "2026-11-29",
+      "features": {
+        "notes": 928,
+        "pitch_span": 43,
+        "notes_per_sec": 12.21,
+        "length_sec": 76.0,
+        "mean_pitch": 62.0
+      },
+      "quality_score": 0.872
+    },
+    {
+      "id": "tallist_tallis_love",
+      "title": "If Ye Love Me",
+      "opus": "",
+      "composer": "Thomas Tallis",
+      "composer_death_year": 1585,
+      "source": {
+        "url": "https://www.mutopiaproject.org/ftp/TallisT/tallis-love/tallis-love.ly",
+        "sha256": "97b09684c79737fee5c84e4b59b872f9f5871873aa73dba0449bd5a7bf422eee",
+        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
+        "site": "Mutopia Project"
+      },
+      "output": {
+        "midi": "tallist_tallis_love/tallist_tallis_love.mid",
+        "tool": "LilyPond（MIDI 出力）"
+      },
+      "generated_on": "2026-11-29",
+      "features": {
+        "notes": 271,
+        "pitch_span": 31,
+        "notes_per_sec": 2.98,
+        "length_sec": 90.9,
+        "mean_pitch": 59.1
+      },
+      "quality_score": 0.869
+    },
+    {
+      "id": "vaccain_lessoni",
+      "title": "Lesson I",
+      "opus": "",
+      "composer": "Nicola Vaccai",
+      "composer_death_year": 1848,
+      "source": {
+        "url": "https://www.mutopiaproject.org/ftp/VaccaiN/LessonI/LessonI.ly",
+        "sha256": "8ba0c5acde9f79b8ff59ebb4827718961e7e8c582c4f6c4e47aaea5a845d2ebf",
+        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
+        "site": "Mutopia Project"
+      },
+      "output": {
+        "midi": "vaccain_lessoni/vaccain_lessoni.mid",
+        "tool": "LilyPond（MIDI 出力）"
+      },
+      "generated_on": "2026-11-29",
+      "features": {
+        "notes": 166,
+        "pitch_span": 33,
+        "notes_per_sec": 3.24,
+        "length_sec": 51.2,
+        "mean_pitch": 59.6
+      },
+      "quality_score": 0.863
+    },
+    {
+      "id": "ellorj_diadem",
+      "title": "Diadem",
+      "opus": "",
+      "composer": "J. Ellor",
+      "composer_death_year": 1899,
+      "source": {
+        "url": "https://www.mutopiaproject.org/ftp/EllorJ/diadem/diadem.ly",
+        "sha256": "6e720393e39fbdc25548e35405133c8644838440468d622be65c8468918d7f40",
+        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
+        "site": "Mutopia Project"
+      },
+      "output": {
+        "midi": "ellorj_diadem/ellorj_diadem.mid",
+        "tool": "LilyPond（MIDI 出力）"
+      },
+      "generated_on": "2026-11-29",
+      "features": {
+        "notes": 235,
+        "pitch_span": 31,
+        "notes_per_sec": 6.81,
+        "length_sec": 34.5,
+        "mean_pitch": 62.1
+      },
+      "quality_score": 0.861
+    },
+    {
+      "id": "turpint_turpin",
+      "title": "THE ST. LOUIS RAG.",
+      "opus": "1903",
+      "composer": "Tom Turpin",
+      "composer_death_year": 1922,
+      "source": {
+        "url": "https://www.mutopiaproject.org/ftp/TurpinT/turpin/turpin.ly",
+        "sha256": "8ade5af8da486ef5e2d1ef6fc33033cedf52c7bc404a5be690c7edd0ae7c14f6",
+        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
+        "site": "Mutopia Project"
+      },
+      "output": {
+        "midi": "turpint_turpin/turpint_turpin.mid",
+        "tool": "LilyPond（MIDI 出力）"
+      },
+      "generated_on": "2026-11-29",
+      "features": {
+        "notes": 1185,
+        "pitch_span": 64,
+        "notes_per_sec": 13.17,
+        "length_sec": 90.0,
+        "mean_pitch": 64.5
+      },
+      "quality_score": 0.857
+    },
+    {
+      "id": "bartokb_rom_folk_dance_1_bartok",
+      "title": "Romanian Folk Dance No.2",
+      "opus": "",
+      "composer": "Bela Bartok",
+      "composer_death_year": 1945,
+      "source": {
+        "url": "https://www.mutopiaproject.org/ftp/BartokB/rom_folk_dance_1_bartok/rom_folk_dance_1_bartok.ly",
+        "sha256": "453e8cef2d870c1137048a0ffb2ff8e6b9389224bfeba46e8cbcbfbcc4f0ae67",
+        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
+        "site": "Mutopia Project"
+      },
+      "output": {
+        "midi": "bartokb_rom_folk_dance_1_bartok/bartokb_rom_folk_dance_1_bartok.mid",
+        "tool": "LilyPond（MIDI 出力）"
+      },
+      "generated_on": "2026-11-29",
+      "features": {
+        "notes": 106,
+        "pitch_span": 34,
+        "notes_per_sec": 8.28,
+        "length_sec": 12.8,
+        "mean_pitch": 60.7
+      },
+      "quality_score": 0.848
+    },
+    {
+      "id": "titelouzej_ave_maris_stella_3e_verset",
+      "title": "Ave Maris Stella",
+      "opus": "",
+      "composer": "Jean Titelouze",
+      "composer_death_year": 1633,
+      "source": {
+        "url": "https://www.mutopiaproject.org/ftp/TitelouzeJ/Ave_Maris_Stella-3e_verset/Ave_Maris_Stella-3e_verset.ly",
+        "sha256": "f1a756d60085e8d9c53fc644a4289432610ffbc8109d0f0952d3285d5b8a9ad7",
+        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
+        "site": "Mutopia Project"
+      },
+      "output": {
+        "midi": "titelouzej_ave_maris_stella_3e_verset/titelouzej_ave_maris_stella_3e_verset.mid",
+        "tool": "LilyPond（MIDI 出力）"
+      },
+      "generated_on": "2026-11-29",
+      "features": {
+        "notes": 314,
+        "pitch_span": 28,
+        "notes_per_sec": 4.03,
+        "length_sec": 78.0,
+        "mean_pitch": 63.4
+      },
+      "quality_score": 0.844
+    },
+    {
+      "id": "bachjs_nun_komm_28",
+      "title": "28. Nun komm, der Heiden Heiland.",
+      "opus": "",
+      "composer": "arr. and harm. J.S. Bach",
+      "composer_death_year": 1750,
+      "source": {
+        "url": "https://www.mutopiaproject.org/ftp/BachJS/Nun_komm.28/Nun_komm.28.ly",
+        "sha256": "c1455f80d72152c9fd0c1983d3f6b6cd65587252b879533a002e99c84d1737d9",
+        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
+        "site": "Mutopia Project"
+      },
+      "output": {
+        "midi": "bachjs_nun_komm_28/bachjs_nun_komm_28.mid",
+        "tool": "LilyPond（MIDI 出力）"
+      },
+      "generated_on": "2026-11-29",
+      "features": {
+        "notes": 147,
+        "pitch_span": 31,
+        "notes_per_sec": 4.59,
+        "length_sec": 32.0,
+        "mean_pitch": 63.2
+      },
+      "quality_score": 0.834
+    },
+    {
+      "id": "kiallmarkgf_oakbucket",
+      "title": "The Old Oaken Bucket",
+      "opus": "1826",
+      "composer": "George F. Kiallmark",
+      "composer_death_year": 1887,
+      "source": {
+        "url": "https://www.mutopiaproject.org/ftp/KiallmarkGF/oakbucket/oakbucket.ly",
+        "composer_dir": "KiallmarkGF",
+        "work_dir": "oakbucket",
+        "sha256": "ec094a76654b53e1d5901711816e6b15281a3faccc9ab86f42951c3e00012b29",
+        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
+        "site": "Mutopia Project",
+        "normalized": [
+          "convert-ly で古い記法を変換（LilyPond 2.24 系）"
+        ]
+      },
+      "output": {
+        "midi": "kiallmarkgf_oakbucket/kiallmarkgf_oakbucket.mid",
+        "tool": "LilyPond（MIDI 出力）"
+      },
+      "generated_on": "2026-11-29",
+      "features": {
+        "notes": 478,
+        "pitch_span": 33,
+        "notes_per_sec": 11.95,
+        "length_sec": 40.0,
+        "mean_pitch": 62.9
+      },
+      "quality_score": 0.805
+    },
+    {
+      "id": "mozartwa_mozart_abendruhe",
+      "title": "Abendruhe",
+      "opus": "",
+      "composer": "Wolfgang Amadeus Mozart",
+      "composer_death_year": 1791,
+      "source": {
+        "url": "https://www.mutopiaproject.org/ftp/MozartWA/mozart_abendruhe/mozart_abendruhe.ly",
+        "sha256": "ae29ccbb2c0ca78feb0dbd1861f786c816436207597dee08c7a59e115062e2c2",
+        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
+        "site": "Mutopia Project"
+      },
+      "output": {
+        "midi": "mozartwa_mozart_abendruhe/mozartwa_mozart_abendruhe.mid",
+        "tool": "LilyPond（MIDI 出力）"
+      },
+      "generated_on": "2026-11-29",
+      "features": {
+        "notes": 183,
+        "pitch_span": 27,
+        "notes_per_sec": 4.07,
+        "length_sec": 45.0,
+        "mean_pitch": 60.5
+      },
+      "quality_score": 0.802
+    },
+    {
+      "id": "doanewh_togodbetheglory",
+      "title": "To God be the Glory",
+      "opus": "",
+      "composer": "W. H. Doane",
+      "composer_death_year": 1915,
+      "source": {
+        "url": "https://www.mutopiaproject.org/ftp/DoaneWH/ToGodBeTheGlory/ToGodBeTheGlory.ly",
+        "sha256": "f7b9d38ca0ec535513f0350d3bc415f48ef440d9ef310c620a53536cd11fac9c",
+        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
+        "site": "Mutopia Project"
+      },
+      "output": {
+        "midi": "doanewh_togodbetheglory/doanewh_togodbetheglory.mid",
+        "tool": "LilyPond（MIDI 出力）"
+      },
+      "generated_on": "2026-11-29",
+      "features": {
+        "notes": 664,
+        "pitch_span": 34,
+        "notes_per_sec": 13.83,
+        "length_sec": 48.0,
+        "mean_pitch": 63.0
+      },
+      "quality_score": 0.798
+    },
+    {
+      "id": "milanl_milan_pavan2",
+      "title": "Pavan 2",
+      "opus": "",
+      "composer": "Luis Milan",
+      "composer_death_year": 1561,
+      "source": {
+        "url": "https://www.mutopiaproject.org/ftp/MilanL/milan-pavan2/milan-pavan2.ly",
+        "sha256": "511d11dbab3d0428772d55bb975210af0903080d09d9fc79ff77592888e14a94",
+        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
+        "site": "Mutopia Project"
+      },
+      "output": {
+        "midi": "milanl_milan_pavan2/milanl_milan_pavan2.mid",
+        "tool": "LilyPond（MIDI 出力）"
+      },
+      "generated_on": "2026-11-29",
+      "features": {
+        "notes": 204,
+        "pitch_span": 26,
+        "notes_per_sec": 3.54,
+        "length_sec": 57.6,
+        "mean_pitch": 56.9
+      },
+      "quality_score": 0.797
+    },
+    {
+      "id": "brahmsj_lullabybrahms_c",
+      "title": "Cancion de Cuna",
+      "opus": "",
+      "composer": "Johannes Brahms",
+      "composer_death_year": 1897,
+      "source": {
+        "url": "https://www.mutopiaproject.org/ftp/BrahmsJ/LullabyBrahms-C/LullabyBrahms-C.ly",
+        "sha256": "aff1e891da1c4af266d39834cb9d530d3bcaf1bb9e41c3965d6b5d2f274d1ed8",
+        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
+        "site": "Mutopia Project"
+      },
+      "output": {
+        "midi": "brahmsj_lullabybrahms_c/brahmsj_lullabybrahms_c.mid",
+        "tool": "LilyPond（MIDI 出力）"
+      },
+      "generated_on": "2026-11-29",
+      "features": {
+        "notes": 140,
+        "pitch_span": 19,
+        "notes_per_sec": 3.89,
+        "length_sec": 36.0,
+        "mean_pitch": 64.1
+      },
+      "quality_score": 0.698
+    },
+    {
+      "id": "ecclesh_sonata",
+      "title": "Sonata",
+      "opus": "",
+      "composer": "Henri Eccles",
+      "composer_death_year": 1742,
+      "source": {
+        "url": "https://www.mutopiaproject.org/ftp/EcclesH/sonata/sonata.ly",
+        "sha256": "ed91e151146af0fa0403f120b19e91ee9da0c7af5e2b41d6b9c365eda5a8fbaa",
+        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
+        "site": "Mutopia Project"
+      },
+      "output": {
+        "midi": "ecclesh_sonata/ecclesh_sonata.mid",
+        "tool": "LilyPond（MIDI 出力）"
+      },
+      "generated_on": "2026-11-29",
+      "features": {
+        "notes": 113,
+        "pitch_span": 24,
+        "notes_per_sec": 1.06,
+        "length_sec": 106.8,
+        "mean_pitch": 76.1
+      },
+      "quality_score": 0.642
+    },
+    {
+      "id": "behrf_in_may_piano",
+      "title": "In May",
+      "opus": "",
+      "composer": "Franz Behr",
+      "composer_death_year": 1898,
+      "source": {
+        "url": "https://www.mutopiaproject.org/ftp/BehrF/in_may_piano/in_may_piano.ly",
+        "sha256": "8cfcfa42d020834ecedfea6b8b8e2ffc27da2efa957b42109d44de179d442b48",
+        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
+        "site": "Mutopia Project"
+      },
+      "output": {
+        "midi": "behrf_in_may_piano/behrf_in_may_piano.mid",
+        "tool": "LilyPond（MIDI 出力）"
+      },
+      "generated_on": "2026-11-29",
+      "features": {
+        "notes": 166,
+        "pitch_span": 20,
+        "notes_per_sec": 1.73,
+        "length_sec": 96.0,
+        "mean_pitch": 68.7
+      },
+      "quality_score": 0.633
     }
   ],
   "failed": {
@@ -1398,5 +1846,6 @@
       "url": "https://www.mutopiaproject.org/ftp/TelemannGP/TelemannGP-canons-sonate2/TelemannGP-canons-sonate2.ly",
       "composer_dir": "TelemannGP"
     }
-  }
+  },
+  "quality_note": "音域・音数・音密度からの機械的な目安スコア。実際の良し悪しを保証しない"
 }
