@@ -1939,13 +1939,16 @@
         "sha256": "9d96bcc8e86f5c6c51266d3e529f8996988a710ccfcc3a7ec7e364fbf71f70d5",
         "license": "Mutopia Project の表示では Creative Commons Attribution（帰属表示が必要。派生にも同じ表示を残す）",
         "license_code": "CC-BY",
-        "site": "Mutopia Project"
+        "site": "Mutopia Project",
+        "normalized": [
+          "convert-ly で古い記法を変換（LilyPond 2.24 系）"
+        ]
       },
       "output": {
         "midi": "silcherf_inderferne/silcherf_inderferne.mid",
         "tool": "LilyPond（MIDI 出力）"
       },
-      "generated_on": ""
+      "generated_on": "2026-11-29"
     },
     {
       "id": "silcherf_inderfernem",
@@ -1960,13 +1963,16 @@
         "sha256": "932a438583758c562163335c700dac7a996ab76ee202a8050971ce68c57eb65e",
         "license": "Mutopia Project の表示では Creative Commons Attribution（帰属表示が必要。派生にも同じ表示を残す）",
         "license_code": "CC-BY",
-        "site": "Mutopia Project"
+        "site": "Mutopia Project",
+        "normalized": [
+          "convert-ly で古い記法を変換（LilyPond 2.24 系）"
+        ]
       },
       "output": {
         "midi": "silcherf_inderfernem/silcherf_inderfernem.mid",
         "tool": "LilyPond（MIDI 出力）"
       },
-      "generated_on": ""
+      "generated_on": "2026-11-29"
     },
     {
       "id": "silcherf_soldatenbraut",
@@ -1981,13 +1987,16 @@
         "sha256": "b7d8b0020fe4661cb7155245e2a274e939728090abcff2c7dcfcb7b8c173f5a0",
         "license": "Mutopia Project の表示では Creative Commons Attribution（帰属表示が必要。派生にも同じ表示を残す）",
         "license_code": "CC-BY",
-        "site": "Mutopia Project"
+        "site": "Mutopia Project",
+        "normalized": [
+          "convert-ly で古い記法を変換（LilyPond 2.24 系）"
+        ]
       },
       "output": {
         "midi": "silcherf_soldatenbraut/silcherf_soldatenbraut.mid",
         "tool": "LilyPond（MIDI 出力）"
       },
-      "generated_on": ""
+      "generated_on": "2026-11-29"
     },
     {
       "id": "silcherf_tharau",
@@ -2002,13 +2011,16 @@
         "sha256": "369c18124f015c32d9a1778f8c3acd01cfa69ff377fa5333221e22c2c1676f0d",
         "license": "Mutopia Project の表示では Creative Commons Attribution（帰属表示が必要。派生にも同じ表示を残す）",
         "license_code": "CC-BY",
-        "site": "Mutopia Project"
+        "site": "Mutopia Project",
+        "normalized": [
+          "convert-ly で古い記法を変換（LilyPond 2.24 系）"
+        ]
       },
       "output": {
         "midi": "silcherf_tharau/silcherf_tharau.mid",
         "tool": "LilyPond（MIDI 出力）"
       },
-      "generated_on": ""
+      "generated_on": "2026-11-29"
     },
     {
       "id": "silcherf_untreuem",
@@ -2023,13 +2035,16 @@
         "sha256": "92b03d9542d7fd173c2412e6104fd55bc683ce72542a22c7b23346f791f1c834",
         "license": "Mutopia Project の表示では Creative Commons Attribution（帰属表示が必要。派生にも同じ表示を残す）",
         "license_code": "CC-BY",
-        "site": "Mutopia Project"
+        "site": "Mutopia Project",
+        "normalized": [
+          "convert-ly で古い記法を変換（LilyPond 2.24 系）"
+        ]
       },
       "output": {
         "midi": "silcherf_untreuem/silcherf_untreuem.mid",
         "tool": "LilyPond（MIDI 出力）"
       },
-      "generated_on": ""
+      "generated_on": "2026-11-29"
     },
     {
       "id": "haydnfj_deutschlandlied",
@@ -2044,13 +2059,16 @@
         "sha256": "029ce7ab96946450c724b068e94be116017b4369189410ee381d9df5af03b127",
         "license": "Mutopia Project の表示では Creative Commons Attribution（帰属表示が必要。派生にも同じ表示を残す）",
         "license_code": "CC-BY",
-        "site": "Mutopia Project"
+        "site": "Mutopia Project",
+        "normalized": [
+          "convert-ly で古い記法を変換（LilyPond 2.24 系）"
+        ]
       },
       "output": {
         "midi": "haydnfj_deutschlandlied/haydnfj_deutschlandlied.mid",
         "tool": "LilyPond（MIDI 出力）"
       },
-      "generated_on": ""
+      "generated_on": "2026-11-29"
     },
     {
       "id": "haydnfj_greis",
@@ -2065,13 +2083,16 @@
         "sha256": "ac2dfa0fb5e929aa84e0993abe8e0493defdd2d83db28bb67914797cad7048cb",
         "license": "Mutopia Project の表示では Creative Commons Attribution（帰属表示が必要。派生にも同じ表示を残す）",
         "license_code": "CC-BY",
-        "site": "Mutopia Project"
+        "site": "Mutopia Project",
+        "normalized": [
+          "convert-ly で古い記法を変換（LilyPond 2.24 系）"
+        ]
       },
       "output": {
         "midi": "haydnfj_greis/haydnfj_greis.mid",
         "tool": "LilyPond（MIDI 出力）"
       },
-      "generated_on": ""
+      "generated_on": "2026-11-29"
     },
     {
       "id": "methfessela_weihelied",
@@ -2086,13 +2107,16 @@
         "sha256": "36e22dd604e014ed7644c28e5e93e581f06a9ea9b8f6e35544db843360aefc6c",
         "license": "Mutopia Project の表示では Creative Commons Attribution（帰属表示が必要。派生にも同じ表示を残す）",
         "license_code": "CC-BY",
-        "site": "Mutopia Project"
+        "site": "Mutopia Project",
+        "normalized": [
+          "convert-ly で古い記法を変換（LilyPond 2.24 系）"
+        ]
       },
       "output": {
         "midi": "methfessela_weihelied/methfessela_weihelied.mid",
         "tool": "LilyPond（MIDI 出力）"
       },
-      "generated_on": ""
+      "generated_on": "2026-11-29"
     },
     {
       "id": "spohrl_daslied",
@@ -2107,13 +2131,16 @@
         "sha256": "6235a2fa1a3d269fa19842d05e3a6eefbc74ca74e3b362f0d0d54d82f6874cff",
         "license": "Mutopia Project の表示では Creative Commons Attribution（帰属表示が必要。派生にも同じ表示を残す）",
         "license_code": "CC-BY",
-        "site": "Mutopia Project"
+        "site": "Mutopia Project",
+        "normalized": [
+          "convert-ly で古い記法を変換（LilyPond 2.24 系）"
+        ]
       },
       "output": {
         "midi": "spohrl_daslied/spohrl_daslied.mid",
         "tool": "LilyPond（MIDI 出力）"
       },
-      "generated_on": ""
+      "generated_on": "2026-11-29"
     },
     {
       "id": "benoitp_benoit_ave_maria",
@@ -2128,13 +2155,16 @@
         "sha256": "ba0a26df2da4dc82d1f1f9cad6e0d8ee922518bc81a5f407b45d2c54f3469c2c",
         "license": "Mutopia Project の表示では Creative Commons Attribution（帰属表示が必要。派生にも同じ表示を残す）",
         "license_code": "CC-BY",
-        "site": "Mutopia Project"
+        "site": "Mutopia Project",
+        "normalized": [
+          "convert-ly で古い記法を変換（LilyPond 2.24 系）"
+        ]
       },
       "output": {
         "midi": "benoitp_benoit_ave_maria/benoitp_benoit_ave_maria.mid",
         "tool": "LilyPond（MIDI 出力）"
       },
-      "generated_on": ""
+      "generated_on": "2026-11-29"
     },
     {
       "id": "muellerw_abschied",
@@ -2149,13 +2179,16 @@
         "sha256": "15ce9f601b2288daf7b6df3b725e83b7b6aaf6fb4a765ac180680be5f03e5c19",
         "license": "Mutopia Project の表示では Creative Commons Attribution（帰属表示が必要。派生にも同じ表示を残す）",
         "license_code": "CC-BY",
-        "site": "Mutopia Project"
+        "site": "Mutopia Project",
+        "normalized": [
+          "convert-ly で古い記法を変換（LilyPond 2.24 系）"
+        ]
       },
       "output": {
         "midi": "muellerw_abschied/muellerw_abschied.mid",
         "tool": "LilyPond（MIDI 出力）"
       },
-      "generated_on": ""
+      "generated_on": "2026-11-29"
     },
     {
       "id": "muellerw_abschiedm",
@@ -2170,13 +2203,16 @@
         "sha256": "ea830be537aff817b64c583a9ba2b5603d926bd9bf91b46175f3fed4dbcc9d8e",
         "license": "Mutopia Project の表示では Creative Commons Attribution（帰属表示が必要。派生にも同じ表示を残す）",
         "license_code": "CC-BY",
-        "site": "Mutopia Project"
+        "site": "Mutopia Project",
+        "normalized": [
+          "convert-ly で古い記法を変換（LilyPond 2.24 系）"
+        ]
       },
       "output": {
         "midi": "muellerw_abschiedm/muellerw_abschiedm.mid",
         "tool": "LilyPond（MIDI 出力）"
       },
-      "generated_on": ""
+      "generated_on": "2026-11-29"
     },
     {
       "id": "neumarkg_wernurdenliebengott",
@@ -2191,13 +2227,16 @@
         "sha256": "ef2cf42d7c1170d073445a176b986cb6607392b3a097f19e744da75091cd133c",
         "license": "Mutopia Project の表示では Creative Commons Attribution（帰属表示が必要。派生にも同じ表示を残す）",
         "license_code": "CC-BY",
-        "site": "Mutopia Project"
+        "site": "Mutopia Project",
+        "normalized": [
+          "convert-ly で古い記法を変換（LilyPond 2.24 系）"
+        ]
       },
       "output": {
         "midi": "neumarkg_wernurdenliebengott/neumarkg_wernurdenliebengott.mid",
         "tool": "LilyPond（MIDI 出力）"
       },
-      "generated_on": ""
+      "generated_on": "2026-11-29"
     },
     {
       "id": "volkmannr_abendlied",
@@ -2212,13 +2251,16 @@
         "sha256": "20f3cc583ee3076a1b9d4b775be1d54c6b915fe055b3806ea717eabb634643fe",
         "license": "Mutopia Project の表示では Creative Commons Attribution（帰属表示が必要。派生にも同じ表示を残す）",
         "license_code": "CC-BY",
-        "site": "Mutopia Project"
+        "site": "Mutopia Project",
+        "normalized": [
+          "convert-ly で古い記法を変換（LilyPond 2.24 系）"
+        ]
       },
       "output": {
         "midi": "volkmannr_abendlied/volkmannr_abendlied.mid",
         "tool": "LilyPond（MIDI 出力）"
       },
-      "generated_on": ""
+      "generated_on": "2026-11-29"
     },
     {
       "id": "wernerh_heidenroeslein",
@@ -2233,13 +2275,16 @@
         "sha256": "d1c4c55e6e034baa40433980ffc0e0c6c938020f930f4d09d2374e5049defa2f",
         "license": "Mutopia Project の表示では Creative Commons Attribution（帰属表示が必要。派生にも同じ表示を残す）",
         "license_code": "CC-BY",
-        "site": "Mutopia Project"
+        "site": "Mutopia Project",
+        "normalized": [
+          "convert-ly で古い記法を変換（LilyPond 2.24 系）"
+        ]
       },
       "output": {
         "midi": "wernerh_heidenroeslein/wernerh_heidenroeslein.mid",
         "tool": "LilyPond（MIDI 出力）"
       },
-      "generated_on": ""
+      "generated_on": "2026-11-29"
     },
     {
       "id": "wernerh_heidenroesleinm",
@@ -2254,13 +2299,16 @@
         "sha256": "119ad71efa86d8091fa58fef5fbd7e32bf91054a96dd17590523e0607ad685f0",
         "license": "Mutopia Project の表示では Creative Commons Attribution（帰属表示が必要。派生にも同じ表示を残す）",
         "license_code": "CC-BY",
-        "site": "Mutopia Project"
+        "site": "Mutopia Project",
+        "normalized": [
+          "convert-ly で古い記法を変換（LilyPond 2.24 系）"
+        ]
       },
       "output": {
         "midi": "wernerh_heidenroesleinm/wernerh_heidenroesleinm.mid",
         "tool": "LilyPond（MIDI 出力）"
       },
-      "generated_on": ""
+      "generated_on": "2026-11-29"
     },
     {
       "id": "schreckg_vomhimmelhoch",
@@ -2275,13 +2323,16 @@
         "sha256": "e371c67cf7eda987557347df58b7bb90df446808aa9de57ebddb1c1fa0ccb5ef",
         "license": "Mutopia Project の表示では Creative Commons Attribution（帰属表示が必要。派生にも同じ表示を残す）",
         "license_code": "CC-BY",
-        "site": "Mutopia Project"
+        "site": "Mutopia Project",
+        "normalized": [
+          "convert-ly で古い記法を変換（LilyPond 2.24 系）"
+        ]
       },
       "output": {
         "midi": "schreckg_vomhimmelhoch/schreckg_vomhimmelhoch.mid",
         "tool": "LilyPond（MIDI 出力）"
       },
-      "generated_on": ""
+      "generated_on": "2026-11-29"
     },
     {
       "id": "schreckg_wernurdenliebengott2",
@@ -2296,13 +2347,16 @@
         "sha256": "088ceba812502426c1c766344fc6d9628fff4ab1e7ca6e72fa0a683365c4e8a5",
         "license": "Mutopia Project の表示では Creative Commons Attribution（帰属表示が必要。派生にも同じ表示を残す）",
         "license_code": "CC-BY",
-        "site": "Mutopia Project"
+        "site": "Mutopia Project",
+        "normalized": [
+          "convert-ly で古い記法を変換（LilyPond 2.24 系）"
+        ]
       },
       "output": {
         "midi": "schreckg_wernurdenliebengott2/schreckg_wernurdenliebengott2.mid",
         "tool": "LilyPond（MIDI 出力）"
       },
-      "generated_on": ""
+      "generated_on": "2026-11-29"
     },
     {
       "id": "regerm_untreue",
@@ -2317,13 +2371,16 @@
         "sha256": "811002f40a70183f787e418395c3500f3630a7aaf62eeb689eb5482b7732a32b",
         "license": "Mutopia Project の表示では Creative Commons Attribution（帰属表示が必要。派生にも同じ表示を残す）",
         "license_code": "CC-BY",
-        "site": "Mutopia Project"
+        "site": "Mutopia Project",
+        "normalized": [
+          "convert-ly で古い記法を変換（LilyPond 2.24 系）"
+        ]
       },
       "output": {
         "midi": "regerm_untreue/regerm_untreue.mid",
         "tool": "LilyPond（MIDI 出力）"
       },
-      "generated_on": ""
+      "generated_on": "2026-11-29"
     },
     {
       "id": "brahmsj_instillernacht",
@@ -2338,13 +2395,16 @@
         "sha256": "0047a1363b9afad0730c09a1524a23dad1028c33e78d8aaeed518c6f03d1622b",
         "license": "Mutopia Project の表示では Creative Commons Attribution（帰属表示が必要。派生にも同じ表示を残す）",
         "license_code": "CC-BY",
-        "site": "Mutopia Project"
+        "site": "Mutopia Project",
+        "normalized": [
+          "convert-ly で古い記法を変換（LilyPond 2.24 系）"
+        ]
       },
       "output": {
         "midi": "brahmsj_instillernacht/brahmsj_instillernacht.mid",
         "tool": "LilyPond（MIDI 出力）"
       },
-      "generated_on": ""
+      "generated_on": "2026-11-29"
     },
     {
       "id": "mozartwa_aveverumm",
@@ -2359,13 +2419,16 @@
         "sha256": "5afdeedfda8d5120b7c1adf422ecf534dc169bfac78bca204620ce90c0fb93c2",
         "license": "Mutopia Project の表示では Creative Commons Attribution（帰属表示が必要。派生にも同じ表示を残す）",
         "license_code": "CC-BY",
-        "site": "Mutopia Project"
+        "site": "Mutopia Project",
+        "normalized": [
+          "convert-ly で古い記法を変換（LilyPond 2.24 系）"
+        ]
       },
       "output": {
         "midi": "mozartwa_aveverumm/mozartwa_aveverumm.mid",
         "tool": "LilyPond（MIDI 出力）"
       },
-      "generated_on": ""
+      "generated_on": "2026-11-29"
     }
   ],
   "failed": {
