@@ -24,6 +24,8 @@ REPO_ROOT = Path(__file__).resolve().parent.parent
 DATA_DIR = REPO_ROOT / "Common" / "original" / "classical_music"
 MANIFEST_PATH = DATA_DIR / "manifest.json"
 SOUNDFONT = Path("/usr/share/sounds/sf2/FluidR3_GM.sf2")
+# 評価に使う音声の長さ（秒）。全長を一度に読むとメモリ不足になるため先頭だけを使う
+CLIP_SECONDS = 60
 
 
 # {"責務":{"render_wav":"MIDI を General MIDI 音源で WAV に変換する"},
@@ -41,6 +43,26 @@ def render_wav(midi, wav):
     result = subprocess.run(cmd, capture_output=True, text=True, check=False, timeout=300)
     if result.returncode != 0 or not wav.exists():
         raise RuntimeError(f"WAV の変換に失敗: {result.stderr[-500:]}")
+    # 先頭 CLIP_SECONDS 秒だけを残す（メモリ不足の防止）
+    clip_wav(wav, CLIP_SECONDS)
+    return wav
+
+
+# {"責務":{"clip_wav":"WAV の先頭だけを残して、評価用の長さに切り詰める"},
+#  "処理":["WAV の形式を読む","先頭の指定秒数分のフレームを読む","同じ形式で書き直す"],
+#  "引数":{"wav":"切り詰める WAV のパス","seconds":"残す長さ（秒）"},
+#  "戻り値":{"wav":"切り詰めた WAV のパス"},
+#  "副作用":{"wav":"ファイルを上書きする"}}
+def clip_wav(wav, seconds):
+    import wave
+    # 元の形式を保ったまま、先頭だけを読む
+    with wave.open(str(wav), "rb") as src:
+        params = src.getparams()
+        frames = src.readframes(min(params.nframes, seconds * params.framerate))
+    # 同じ形式で書き直す
+    with wave.open(str(wav), "wb") as dst:
+        dst.setparams(params)
+        dst.writeframes(frames)
     return wav
 
 
@@ -58,7 +80,8 @@ def score_wavs(items, work_dir):
         for _, wav in items:
             f.write(json.dumps({"path": str(wav)}) + "\n")
     # 推論の結果を1行ずつ読み、順番に作品へ対応させる
-    outputs = main_predict(str(jsonl), ckpt=None, batch_size=10)
+    # 1件ずつ推論して、メモリの使用量を抑える
+    outputs = main_predict(str(jsonl), ckpt=None, batch_size=1)
     scores = {}
     for (work_id, _), line in zip(items, outputs):
         scores[work_id] = json.loads(line)
