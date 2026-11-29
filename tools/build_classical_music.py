@@ -17,12 +17,15 @@
 """
 
 import argparse
+import datetime
 import hashlib
 import json
+import re
 import shutil
 import subprocess
 import sys
 import tempfile
+import urllib.error
 import urllib.request
 from pathlib import Path
 
@@ -32,6 +35,11 @@ DATA_DIR = REPO_ROOT / "Common" / "original" / "classical_music"
 MANIFEST_PATH = DATA_DIR / "manifest.json"
 REQUIRED_KEYS = ("id", "title", "composer", "composer_death_year", "source")
 REQUIRED_SOURCE_KEYS = ("url", "sha256", "license")
+MUTOPIA_FTP = "https://www.mutopiaproject.org/ftp/"
+# 没年がこの年以前の作曲者だけを対象にする（没後70年を過ぎる目安の安全側の年）
+DEATH_YEAR_CUTOFF = 1955
+# 1回の発見で追加する作品数の上限
+DISCOVER_LIMIT = 60
 
 
 # {"責務":{"load_manifest":"manifest.json を読み込み、作品の配列を返す"},
@@ -39,11 +47,21 @@ REQUIRED_SOURCE_KEYS = ("url", "sha256", "license")
 #  "引数":{},
 #  "戻り値":{"works":"作品情報の辞書の配列"},
 #  "エラー":{"FileNotFoundError":"manifest.json が無い","json.JSONDecodeError":"JSON として不正"}}
-def load_manifest():
-    # manifest を UTF-8 で読む
+def load_manifest_data():
+    # manifest 全体を UTF-8 で読む
     with MANIFEST_PATH.open(encoding="utf-8") as f:
-        data = json.load(f)
-    return data["works"]
+        return json.load(f)
+
+
+# {"責務":{"save_manifest_data":"manifest 全体を UTF-8・整形済みの JSON として書き戻す"},
+#  "処理":["作品の並びをそのまま保つ","インデント2で JSON を書く","日本語をエスケープせずに書く"],
+#  "引数":{"data":"manifest 全体の辞書"},
+#  "副作用":{"MANIFEST_PATH":"manifest.json を上書きする"}}
+def save_manifest_data(data):
+    # 日本語を残したまま書き戻す
+    with MANIFEST_PATH.open("w", encoding="utf-8") as f:
+        json.dump(data, f, ensure_ascii=False, indent=2)
+        f.write("\n")
 
 
 # {"責務":{"validate_work":"作品1件の必須項目と sha256 の形式を検査する"},
@@ -133,6 +151,130 @@ def build_work(work, work_dir):
     return output
 
 
+# {"責務":{"list_directory":"Mutopia のFTPディレクトリ一覧から、子のエントリ名を取り出す"},
+#  "処理":["ディレクトリ URL を取得する","href を取り出す","ソート用の列（?C=）と親ディレクトリを除く"],
+#  "引数":{"url":"ディレクトリの URL（末尾に / を付ける）"},
+#  "戻り値":{"names":"子のエントリ名の配列（ディレクトリは末尾に / を付ける）"},
+#  "エラー":{"urllib.error.URLError":"取得に失敗した"}}
+def list_directory(url):
+    # ディレクトリの HTML を取得する
+    with urllib.request.urlopen(url, timeout=60) as response:
+        html = response.read().decode("utf-8", errors="replace")
+    names = []
+    for href in re.findall(r'href="([^"]+)"', html):
+        # ソート指定と親ディレクトリは対象外
+        if href.startswith("?") or href.startswith("/") or href == "../":
+            continue
+        names.append(href)
+    return names
+
+
+# {"責務":{"parse_header":"LilyPond ソースのヘッダーから作品情報と権利表記を取り出す"},
+#  "処理":["\\paper または \\score より前をヘッダーとみなす","title・opus・composer を取り出す","composer から没年を取り出す","Public Domain の表記があるかを確認する"],
+#  "引数":{"text":"LilyPond ソースの全文"},
+#  "戻り値":{"info":"title・opus・composer・death_year・public_domain を含む辞書"}}
+def parse_header(text):
+    # ヘッダーの範囲を決める（楽譜本体の前まで）
+    cut = len(text)
+    for marker in ("\\paper", "\\score"):
+        index = text.find(marker)
+        if index != -1:
+            cut = min(cut, index)
+    header = text[:cut]
+
+    def field(name):
+        # name = "値" の最初の値を返す
+        match = re.search(rf'^\s*{name}\s*=\s*"([^"]*)"', header, re.M)
+        return match.group(1) if match else ""
+
+    # composer の「(1685-1750)」から没年を取り出す
+    death = re.search(r"\(\s*(\d{4})\s*[-–]\s*(\d{4})\s*\)", field("composer"))
+    return {
+        "title": field("title"),
+        "opus": field("opus"),
+        "composer": re.sub(r"\s*\(.*?\)\s*$", "", field("composer")),
+        "death_year": int(death.group(2)) if death else None,
+        "public_domain": "public domain" in header.lower(),
+    }
+
+
+# {"責務":{"make_work_id":"作曲者フォルダ名と作品フォルダ名から、安全な作品IDを作る"},
+#  "処理":["2つの名前を連結する","英小文字・数字以外を _ に置き換える","連続する _ をまとめる"],
+#  "引数":{"composer_dir":"作曲者フォルダ名","work_dir":"作品フォルダ名"},
+#  "戻り値":{"work_id":"作品ID"}}
+def make_work_id(composer_dir, work_dir):
+    # 2つの名前を連結して小文字にする
+    raw = f"{composer_dir}_{work_dir}".lower()
+    # 英小文字と数字以外を _ に置き換える
+    return re.sub(r"_+", "_", re.sub(r"[^a-z0-9]", "_", raw)).strip("_")
+
+
+# {"責務":{"discover_works":"Mutopia から PD 作品を探し、作品数の少ない作曲者から順に manifest 用の情報を集める"},
+#  "処理":["作曲者フォルダを一覧する","各作曲者の作品数を数えて少ない順に並べる","作品ごとに .ly を取得してヘッダーを読む","没年が基準以下で Public Domain の作品だけを採用する","上限件数に達したら止める"],
+#  "引数":{"limit":"採用する作品数の上限","existing_ids":"既に manifest にある作品ID の集合（重複を避ける）"},
+#  "戻り値":{"works":"manifest の works に追加できる作品情報の配列"},
+#  "エラー":{"urllib.error.URLError":"一覧または原典の取得に失敗した（その作品は飛ばす）"},
+#  "副作用":{"DATA_DIR":"なし（取得したファイルは一時ディレクトリに置く）"},
+#  "補足":["作品数の少ない作曲者から探すのは、珍しい作品を優先するための目安","作品の取得に失敗したものは飛ばして続ける"]}
+def discover_works(limit, existing_ids, work_dir):
+    # 作曲者フォルダを一覧し、作品数を数える
+    composers = [name.rstrip("/") for name in list_directory(MUTOPIA_FTP) if name.endswith("/")]
+    counted = []
+    for composer in composers:
+        try:
+            works = [n.rstrip("/") for n in list_directory(f"{MUTOPIA_FTP}{composer}/") if n.endswith("/")]
+        except urllib.error.URLError:
+            continue
+        counted.append((len(works), composer, works))
+    # 作品数の少ない作曲者から順に調べる
+    counted.sort(key=lambda item: (item[0], item[1]))
+
+    found = []
+    for _, composer, works in counted:
+        for work in works:
+            if len(found) >= limit:
+                return found
+            # 作品フォルダ内の最初の .ly を探す
+            try:
+                files = list_directory(f"{MUTOPIA_FTP}{composer}/{work}/")
+            except urllib.error.URLError:
+                continue
+            ly_files = [f for f in files if f.endswith(".ly") and not f.startswith("?")]
+            if not ly_files:
+                continue
+            ly_name = ly_files[0]
+            work_id = make_work_id(composer, work)
+            if work_id in existing_ids:
+                continue
+            url = f"{MUTOPIA_FTP}{composer}/{work}/{ly_name}"
+            # 原典を取得してヘッダーを読む
+            try:
+                with urllib.request.urlopen(url, timeout=60) as response:
+                    data = response.read()
+            except urllib.error.URLError:
+                continue
+            info = parse_header(data.decode("utf-8", errors="replace"))
+            # 没年が基準以下で Public Domain の作品だけを採用する
+            if info["death_year"] is None or info["death_year"] > DEATH_YEAR_CUTOFF or not info["public_domain"]:
+                continue
+            found.append({
+                "id": work_id,
+                "title": info["title"] or work,
+                "opus": info["opus"],
+                "composer": info["composer"],
+                "composer_death_year": info["death_year"],
+                "source": {
+                    "url": url,
+                    "sha256": hashlib.sha256(data).hexdigest(),
+                    "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
+                    "site": "Mutopia Project",
+                },
+                "output": {"midi": f"{work_id}/{work_id}.mid", "tool": "LilyPond（MIDI 出力）"},
+                "generated_on": "",
+            })
+    return found
+
+
 # {"責務":{"main":"コマンドライン引数を解釈し、対象作品をビルドまたは検査する"},
 #  "処理":["引数を解析する","manifest を読む","対象作品を選ぶ","--check なら検査だけ行う","そうでなければ作品ごとにビルドする"],
 #  "引数":{},
@@ -142,9 +284,22 @@ def main():
     parser.add_argument("--work", action="append", default=[], help="処理する作品ID（複数指定可）")
     parser.add_argument("--work-dir", default=None, help="一時ファイルの置き場所")
     parser.add_argument("--check", action="store_true", help="生成せず manifest だけを検査する")
+    parser.add_argument("--discover", type=int, default=0, help="Mutopia から作品を探して manifest に追加する件数")
     args = parser.parse_args()
 
-    works = load_manifest()
+    data = load_manifest_data()
+    works = data["works"]
+
+    # 発見モード: 新しい作品を manifest に追加して保存する
+    if args.discover:
+        work_dir = Path(args.work_dir) if args.work_dir else Path(tempfile.mkdtemp(prefix="classical_discover_"))
+        work_dir.mkdir(parents=True, exist_ok=True)
+        existing = {w["id"] for w in works}
+        found = discover_works(min(args.discover, DISCOVER_LIMIT), existing, work_dir)
+        works.extend(found)
+        save_manifest_data(data)
+        print(f"追加: {len(found)} 件（manifest の合計: {len(works)} 件）")
+        return 0
     # 指定された ID の作品だけを対象にする
     if args.work:
         selected = [w for w in works if w.get("id") in args.work]
@@ -171,10 +326,14 @@ def main():
     for work in selected:
         try:
             output = build_work(work, work_dir)
+            # 生成日を manifest に記録する
+            work["generated_on"] = datetime.date.today().isoformat()
             print(f"生成: {output.relative_to(REPO_ROOT)}")
         except (RuntimeError, ValueError, OSError) as error:
             failed += 1
             print(f"失敗: {work.get('id', '?')}: {error}", file=sys.stderr)
+    # 生成日を含めて manifest を保存する
+    save_manifest_data(data)
     return 1 if failed else 0
 
 
