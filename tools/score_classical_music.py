@@ -24,8 +24,8 @@ REPO_ROOT = Path(__file__).resolve().parent.parent
 DATA_DIR = REPO_ROOT / "Common" / "original" / "classical_music"
 MANIFEST_PATH = DATA_DIR / "manifest.json"
 SOUNDFONT = Path("/usr/share/sounds/sf2/FluidR3_GM.sf2")
-# 評価に使う音声の長さ（秒）。全長を一度に読むとメモリ不足になるため先頭だけを使う
-CLIP_SECONDS = 60
+# 評価する区間の長さ（秒）。全長を一度に読むとメモリ不足になるため、区間ごとに分けて採点する
+SEGMENT_SECONDS = 60
 
 
 # {"責務":{"render_wav":"MIDI を General MIDI 音源で WAV に変換する"},
@@ -43,33 +43,39 @@ def render_wav(midi, wav):
     result = subprocess.run(cmd, capture_output=True, text=True, check=False, timeout=300)
     if result.returncode != 0 or not wav.exists():
         raise RuntimeError(f"WAV の変換に失敗: {result.stderr[-500:]}")
-    # 先頭 CLIP_SECONDS 秒だけを残す（メモリ不足の防止）
-    clip_wav(wav, CLIP_SECONDS)
     return wav
 
 
-# {"責務":{"clip_wav":"WAV の先頭だけを残して、評価用の長さに切り詰める"},
-#  "処理":["WAV の形式を読む","先頭の指定秒数分のフレームを読む","同じ形式で書き直す"],
-#  "引数":{"wav":"切り詰める WAV のパス","seconds":"残す長さ（秒）"},
-#  "戻り値":{"wav":"切り詰めた WAV のパス"},
-#  "副作用":{"wav":"ファイルを上書きする"}}
-def clip_wav(wav, seconds):
+# {"責務":{"split_wav":"WAV を指定秒数の区間に分割し、区間ごとの WAV を書き出す"},
+#  "処理":["WAV の形式を読む","区間ごとのフレームを読む","区間ごとに同じ形式の WAV を書く"],
+#  "引数":{"wav":"分割する WAV のパス","seconds":"1区間の長さ（秒）","out_dir":"区間の WAV を置くフォルダ"},
+#  "戻り値":{"segments":"区間の WAV パスの配列（順番どおり）"},
+#  "補足":["最後の区間は短くなることがある","区間を分けて採点するのは、全長を一度に読むとメモリ不足になるため"]}
+def split_wav(wav, seconds, out_dir):
     import wave
-    # 元の形式を保ったまま、先頭だけを読む
+    segments = []
     with wave.open(str(wav), "rb") as src:
         params = src.getparams()
-        frames = src.readframes(min(params.nframes, seconds * params.framerate))
-    # 同じ形式で書き直す
-    with wave.open(str(wav), "wb") as dst:
-        dst.setparams(params)
-        dst.writeframes(frames)
-    return wav
+        per_segment = seconds * params.framerate
+        index = 0
+        # 区間ごとに読み、同じ形式で書き出す
+        while True:
+            frames = src.readframes(per_segment)
+            if not frames:
+                break
+            out = out_dir / f"{wav.stem}_{index:02d}.wav"
+            with wave.open(str(out), "wb") as dst:
+                dst.setparams(params)
+                dst.writeframes(frames)
+            segments.append(out)
+            index += 1
+    return segments
 
 
 # {"責務":{"score_wavs":"WAV の一覧を Audiobox Aesthetics で採点し、作品ごとの結果を返す"},
 #  "処理":["採点用の JSONL を作る","モデルで推論する","出力を作品順に戻す"],
 #  "引数":{"items":"作品IDと WAV パスの組の配列","work_dir":"一時ファイルの置き場所"},
-#  "戻り値":{"scores":"作品IDから4軸の辞書へのマップ"},
+#  "戻り値":{"scores":"作品IDから、区間ごとの4軸の辞書の配列へのマップ"},
 #  "エラー":{"ImportError":"audiobox_aesthetics が無い"},
 #  "補足":["軸は CE（内容の楽しさ）、CU（内容の有用性）、PC（制作の複雑さ）、PQ（制作の品質）"]}
 def score_wavs(items, work_dir):
@@ -82,9 +88,10 @@ def score_wavs(items, work_dir):
     # 推論の結果を1行ずつ読み、順番に作品へ対応させる
     # 1件ずつ推論して、メモリの使用量を抑える
     outputs = main_predict(str(jsonl), ckpt=None, batch_size=1)
+    # 同じ作品の区間は同じキーにまとめて、リストとして返す
     scores = {}
     for (work_id, _), line in zip(items, outputs):
-        scores[work_id] = json.loads(line)
+        scores.setdefault(work_id, []).append(json.loads(line))
     return scores
 
 
@@ -101,7 +108,7 @@ def main():
     work_dir = Path(args.work_dir) if args.work_dir else Path(tempfile.mkdtemp(prefix="aesthetics_"))
     work_dir.mkdir(parents=True, exist_ok=True)
 
-    # 収録済みの MIDI を WAV にする
+    # 収録済みの MIDI を WAV にし、60秒ごとの区間に分ける
     items = []
     for work in data["works"]:
         midi = DATA_DIR / work["output"]["midi"]
@@ -109,13 +116,18 @@ def main():
             continue
         wav = work_dir / f"{work['id']}.wav"
         render_wav(midi, wav)
-        items.append((work["id"], wav))
+        for segment in split_wav(wav, SEGMENT_SECONDS, work_dir):
+            items.append((work["id"], segment))
 
-    # 評価して manifest に記録する
-    scores = score_wavs(items, work_dir)
+    # 区間ごとに採点し、作品ごとに平均を取って manifest に記録する
+    segment_scores = score_wavs(items, work_dir)
     for work in data["works"]:
-        if work["id"] in scores:
-            work["aesthetics"] = scores[work["id"]]
+        results = segment_scores.get(work["id"])
+        if not results:
+            continue
+        keys = ("CE", "CU", "PC", "PQ")
+        work["aesthetics"] = {k: round(sum(r[k] for r in results) / len(results), 3) for k in keys}
+        work["aesthetics"]["segments"] = len(results)
     MANIFEST_PATH.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"採点: {len(scores)} 件")
     return 0
