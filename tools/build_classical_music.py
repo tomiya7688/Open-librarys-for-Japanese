@@ -328,6 +328,33 @@ def discover_works(limit, existing_ids, work_dir, success_composers, failed_comp
     return found
 
 
+# {"責務":{"write_attribution":"manifest の作品から、作品ごとの帰属表示（ATTRIBUTION.md）を生成する"},
+#  "処理":["生成済みの作品だけを対象にする","権利区分ごとに作品ID・作品名・作曲者・取得元を書く","CC-BY の作品には帰属表示の必要を明記する"],
+#  "引数":{"data":"manifest 全体の辞書"},
+#  "戻り値":{"path":"書き出した ATTRIBUTION.md のパス"},
+#  "副作用":{"ATTRIBUTION.md":"帰属表示のファイルを作成・上書きする"}}
+def write_attribution(data):
+    # 生成済みの作品だけを対象にする
+    works = [w for w in data["works"] if (DATA_DIR / w["output"]["midi"]).exists()]
+    lines = [
+        "# 帰属表示（自動生成）",
+        "",
+        "このファイルは `tools/build_classical_music.py --attribution` が manifest から生成します。手で編集しないでください。",
+        "",
+        "| 作品ID | 作品 | 作曲者 | 権利 | 取得元 |",
+        "| --- | --- | --- | --- | --- |",
+    ]
+    for w in works:
+        code = w["source"].get("license_code", "PD")
+        title = w["title"] + (f"（{w['opus']}）" if w.get("opus") else "")
+        lines.append(f"| {w['id']} | {title} | {w['composer']} | {code} | {w['source']['url']} |")
+    cc_by = [w for w in works if w["source"].get("license_code") == "CC-BY"]
+    lines += ["", f"CC-BY の作品は {len(cc_by)} 件です。利用するときは、Mutopia Project と上の取得元を表示してください。改変や派生にも同じ表示を残してください。"]
+    path = DATA_DIR / "ATTRIBUTION.md"
+    path.write_text("\n".join(lines) + "\n", encoding="utf-8")
+    return path
+
+
 # {"責務":{"main":"コマンドライン引数を解釈し、対象作品をビルドまたは検査する"},
 #  "処理":["引数を解析する","manifest を読む","対象作品を選ぶ","--check なら検査だけ行う","そうでなければ作品ごとにビルドする"],
 #  "引数":{},
@@ -338,10 +365,17 @@ def main():
     parser.add_argument("--work-dir", default=None, help="一時ファイルの置き場所")
     parser.add_argument("--check", action="store_true", help="生成せず manifest だけを検査する")
     parser.add_argument("--discover", type=int, default=0, help="Mutopia から作品を探して manifest に追加する件数")
+    parser.add_argument("--attribution", action="store_true", help="帰属表示（ATTRIBUTION.md）だけを生成する")
     args = parser.parse_args()
 
     data = load_manifest_data()
     works = data["works"]
+
+    # 帰属表示の生成だけを行う
+    if args.attribution:
+        path = write_attribution(data)
+        print(f"生成: {path.relative_to(REPO_ROOT)}")
+        return 0
 
     # 発見モード: 新しい作品を manifest に追加して保存する
     if args.discover:

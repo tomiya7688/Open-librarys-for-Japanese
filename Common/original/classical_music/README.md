@@ -93,6 +93,8 @@
 
 ## 権利と帰属
 
+作品ごとの帰属表示は [ATTRIBUTION.md](./ATTRIBUTION.md) にあります（manifest から生成）。
+
 - **PD**：Public Domain の表示があるものです。
 - **CC-BY**：Creative Commons Attribution の作品です。利用するときは、Mutopia Project と原典の作品の出典を表示してください。改変や派生も、同じ帰属表示を残す必要があります。SA・NC・ND の制限がある作品は除外しています。
 
