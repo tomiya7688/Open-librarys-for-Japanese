@@ -124,6 +124,42 @@ def upgrade_lilypond_syntax(source):
     return True
 
 
+# {"責務":{"strip_layout_blocks":"\\paper と \\layout のブロックを取り除く（MIDI の生成に体裁の定義は不要）"},
+#  "処理":["\\paper または \\layout の直後の波括弧を探す","対応する閉じ括弧までを数えて範囲を決める","その範囲を削除する"],
+#  "引数":{"text":"LilyPond ソースの全文"},
+#  "戻り値":{"text":"ブロックを除いたソース","count":"除いたブロックの数"},
+#  "補足":["\\midi ブロックと音楽の記述は残す","文字列リテラル内の括弧は数えない"]}
+def strip_layout_blocks(text):
+    # 除く対象のブロックを左から順に探して削除する
+    count = 0
+    pattern = re.compile(r"\\(paper|layout)\s*\{")
+    while True:
+        match = pattern.search(text)
+        if not match:
+            break
+        # 開き括弧から対応する閉じ括弧までを数える
+        depth = 0
+        in_string = False
+        end = None
+        for i in range(match.end() - 1, len(text)):
+            ch = text[i]
+            if ch == '"':
+                in_string = not in_string
+            elif not in_string:
+                if ch == "{":
+                    depth += 1
+                elif ch == "}":
+                    depth -= 1
+                    if depth == 0:
+                        end = i + 1
+                        break
+        if end is None:
+            break
+        text = text[:match.start()] + text[end:]
+        count += 1
+    return text, count
+
+
 # {"責務":{"render_midi":"LilyPond で原典から MIDI を生成する"},
 #  "処理":["lilypond を -dno-print-pages -dmidi-extension=mid で実行する","生成された .mid のパスを返す"],
 #  "引数":{"source":"原典の .ly のパス","out_prefix":"出力のファイル名（拡張子を除く）"},
@@ -169,7 +205,16 @@ def build_work(work, work_dir):
     # 古い記法を convert-ly で直した派生ファイルから MIDI を生成する
     upgrade_lilypond_syntax(render_path)
     work["source"]["normalized"] = ["convert-ly で古い記法を変換（LilyPond 2.24 系）"]
-    midi_path = render_midi(render_path, work_dir / work["id"])
+    try:
+        midi_path = render_midi(render_path, work_dir / work["id"])
+    except RuntimeError:
+        # 体裁（\paper・\layout）の誤りは MIDI に不要なので、除いて再試行する
+        stripped, count = strip_layout_blocks(render_path.read_text(encoding="utf-8", errors="replace"))
+        if count == 0:
+            raise
+        render_path.write_text(stripped, encoding="utf-8")
+        midi_path = render_midi(render_path, work_dir / work["id"])
+        work["source"]["normalized"].append(f"\\paper と \\layout を {count} 件除去（MIDI には不要）")
     # 成果物を作品フォルダへ置く
     output_dir = DATA_DIR / work["id"]
     output_dir.mkdir(parents=True, exist_ok=True)
@@ -328,6 +373,49 @@ def discover_works(limit, existing_ids, work_dir, success_composers, failed_comp
     return found
 
 
+# {"責務":{"requeue_failed":"失敗記録の作品を原典から取り直し、権利と没年を確認して作品一覧へ戻す"},
+#  "処理":["失敗記録ごとに原典 URL を取得する","ヘッダーから没年と権利区分を読む","条件を満たす作品は作品一覧へ戻し、失敗記録から消す"],
+#  "引数":{"data":"manifest 全体の辞書"},
+#  "戻り値":{"moved":"作品一覧へ戻した件数"},
+#  "エラー":{"urllib.error.URLError":"取得に失敗した作品は飛ばす"},
+#  "副作用":{"data":"works に作品を追加し、failed から消す"},
+#  "補足":["sha256 は再取得した原典の値を記録する（取得時点の内容を固定するため）"]}
+def requeue_failed(data):
+    moved = 0
+    for work_id, record in list(data.get("failed", {}).items()):
+        # URL を持つ記録だけを対象にする（古い文字列の記録は対象外）
+        if not isinstance(record, dict) or not record.get("url"):
+            continue
+        try:
+            with urllib.request.urlopen(record["url"], timeout=60) as response:
+                body = response.read()
+        except urllib.error.URLError:
+            continue
+        info = parse_header(body.decode("utf-8", errors="replace"))
+        if info["death_year"] is None or info["death_year"] > DEATH_YEAR_CUTOFF or not info["license_code"]:
+            continue
+        data["works"].append({
+            "id": work_id,
+            "title": info["title"] or work_id,
+            "opus": info["opus"],
+            "composer": info["composer"],
+            "composer_death_year": info["death_year"],
+            "source": {
+                "url": record["url"],
+                "composer_dir": record.get("composer_dir", ""),
+                "sha256": hashlib.sha256(body).hexdigest(),
+                "license": LICENSE_TEXT[info["license_code"]],
+                "license_code": info["license_code"],
+                "site": "Mutopia Project",
+            },
+            "output": {"midi": f"{work_id}/{work_id}.mid", "tool": "LilyPond（MIDI 出力）"},
+            "generated_on": "",
+        })
+        del data["failed"][work_id]
+        moved += 1
+    return moved
+
+
 # {"責務":{"write_attribution":"manifest の作品から、作品ごとの帰属表示（ATTRIBUTION.md）を生成する"},
 #  "処理":["生成済みの作品だけを対象にする","権利区分ごとに作品ID・作品名・作曲者・取得元を書く","CC-BY の作品には帰属表示の必要を明記する"],
 #  "引数":{"data":"manifest 全体の辞書"},
@@ -366,9 +454,13 @@ def main():
     parser.add_argument("--check", action="store_true", help="生成せず manifest だけを検査する")
     parser.add_argument("--discover", type=int, default=0, help="Mutopia から作品を探して manifest に追加する件数")
     parser.add_argument("--attribution", action="store_true", help="帰属表示（ATTRIBUTION.md）だけを生成する")
+    parser.add_argument("--retry-failed", action="store_true", help="失敗記録の作品を取り直して、体裁を除いて再ビルドする")
     args = parser.parse_args()
 
     data = load_manifest_data()
+    # 失敗記録の作品を作品一覧へ戻す（その後は通常のビルドで生成する）
+    if args.retry_failed:
+        print(f"再試行の対象へ戻した件数: {requeue_failed(data)}")
     works = data["works"]
 
     # 帰属表示の生成だけを行う
