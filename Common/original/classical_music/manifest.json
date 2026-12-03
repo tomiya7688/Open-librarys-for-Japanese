@@ -2597,316 +2597,1380 @@
         "segments": 1
       },
       "aesthetics_mean": 5.614
+    },
+    {
+      "id": "blisspp_villeduh",
+      "title": "Ville de Havre",
+      "opus": "",
+      "composer": "Philip Paul Bliss (1838-1876), 1876",
+      "composer_death_year": 1876,
+      "source": {
+        "url": "https://www.mutopiaproject.org/ftp/BlissPP/villeduh/villeduh.ly",
+        "composer_dir": "BlissPP",
+        "sha256": "5804c3713f792404e2a85efc7207b5467bcee5e511739320eabed65d2f1bb0cc",
+        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
+        "license_code": "PD",
+        "site": "Mutopia Project",
+        "normalized": [
+          "convert-ly で古い記法を変換（LilyPond 2.24 系）",
+          "\\paper と \\layout を 2 件除去（MIDI には不要）"
+        ]
+      },
+      "output": {
+        "midi": "blisspp_villeduh/blisspp_villeduh.mid",
+        "tool": "LilyPond（MIDI 出力）"
+      },
+      "generated_on": "2026-12-03"
+    },
+    {
+      "id": "croftw_st_anne",
+      "title": "St. Anne",
+      "opus": "",
+      "composer": "William Croft (1678-1727), 1708",
+      "composer_death_year": 1727,
+      "source": {
+        "url": "https://www.mutopiaproject.org/ftp/CroftW/st_anne/st_anne.ly",
+        "composer_dir": "CroftW",
+        "sha256": "27a83b88c50f7c9a3420d03be331c691e8e982f29cb666fd04fbbe10fd8032d8",
+        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
+        "license_code": "PD",
+        "site": "Mutopia Project",
+        "normalized": [
+          "convert-ly で古い記法を変換（LilyPond 2.24 系）",
+          "\\paper と \\layout を 2 件除去（MIDI には不要）"
+        ]
+      },
+      "output": {
+        "midi": "croftw_st_anne/croftw_st_anne.mid",
+        "tool": "LilyPond（MIDI 出力）"
+      },
+      "generated_on": "2026-12-03"
+    },
+    {
+      "id": "dickinsoncj_agape",
+      "title": "Agape",
+      "opus": "",
+      "composer": "Charles J. Dickinson",
+      "composer_death_year": 1883,
+      "source": {
+        "url": "https://www.mutopiaproject.org/ftp/DickinsonCJ/agape/agape.ly",
+        "composer_dir": "DickinsonCJ",
+        "sha256": "5a14adefc21b3f487b5f33e186e25d7935704c4059a2fc2ad3a0b1d69326ecbb",
+        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
+        "license_code": "PD",
+        "site": "Mutopia Project",
+        "normalized": [
+          "convert-ly で古い記法を変換（LilyPond 2.24 系）",
+          "\\paper と \\layout を 2 件除去（MIDI には不要）"
+        ]
+      },
+      "output": {
+        "midi": "dickinsoncj_agape/dickinsoncj_agape.mid",
+        "tool": "LilyPond（MIDI 出力）"
+      },
+      "generated_on": "2026-12-03"
+    },
+    {
+      "id": "gauntletthj_irby",
+      "title": "Irby",
+      "opus": "",
+      "composer": "Henry J. Gauntlett (1805-1876), 1858",
+      "composer_death_year": 1876,
+      "source": {
+        "url": "https://www.mutopiaproject.org/ftp/GauntlettHJ/irby/irby.ly",
+        "composer_dir": "GauntlettHJ",
+        "sha256": "ffe4ee7a33e365a9c74642645877802bbb0ec8aaaa790b5966671ca466630e3e",
+        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
+        "license_code": "PD",
+        "site": "Mutopia Project",
+        "normalized": [
+          "convert-ly で古い記法を変換（LilyPond 2.24 系）",
+          "\\paper と \\layout を 2 件除去（MIDI には不要）"
+        ]
+      },
+      "output": {
+        "midi": "gauntletthj_irby/gauntletthj_irby.mid",
+        "tool": "LilyPond（MIDI 出力）"
+      },
+      "generated_on": "2026-12-03"
+    },
+    {
+      "id": "glasercg_azmon",
+      "title": "Azmon",
+      "opus": "",
+      "composer": "Carl Gotthelf Glaser",
+      "composer_death_year": 1829,
+      "source": {
+        "url": "https://www.mutopiaproject.org/ftp/GlaserCG/azmon/azmon.ly",
+        "composer_dir": "GlaserCG",
+        "sha256": "2e3b17a37a21db0ac8701e097ea0e340f28fb576f2a66eb28ce4b7c7ada0b785",
+        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
+        "license_code": "PD",
+        "site": "Mutopia Project",
+        "normalized": [
+          "convert-ly で古い記法を変換（LilyPond 2.24 系）",
+          "\\paper と \\layout を 2 件除去（MIDI には不要）"
+        ]
+      },
+      "output": {
+        "midi": "glasercg_azmon/glasercg_azmon.mid",
+        "tool": "LilyPond（MIDI 出力）"
+      },
+      "generated_on": "2026-12-03"
+    },
+    {
+      "id": "gossj_lauda_anima",
+      "title": "Lauda Anima",
+      "opus": "",
+      "composer": "John Goss (1800-1880), 1869",
+      "composer_death_year": 1880,
+      "source": {
+        "url": "https://www.mutopiaproject.org/ftp/GossJ/lauda_anima/lauda_anima.ly",
+        "composer_dir": "GossJ",
+        "sha256": "b603787bec701267d5d228fb3eea3994b4e5ce0ec049d135c8f1d0597418240a",
+        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
+        "license_code": "PD",
+        "site": "Mutopia Project",
+        "normalized": [
+          "convert-ly で古い記法を変換（LilyPond 2.24 系）",
+          "\\paper と \\layout を 2 件除去（MIDI には不要）"
+        ]
+      },
+      "output": {
+        "midi": "gossj_lauda_anima/gossj_lauda_anima.mid",
+        "tool": "LilyPond（MIDI 出力）"
+      },
+      "generated_on": "2026-12-03"
+    },
+    {
+      "id": "greatorexhw_gloria_patri_greatorex",
+      "title": "Gloria Patri (Greatorex)",
+      "opus": "",
+      "composer": "Henry Wellington Greatorex (1816-1853), 1851",
+      "composer_death_year": 1853,
+      "source": {
+        "url": "https://www.mutopiaproject.org/ftp/GreatorexHW/gloria_patri_greatorex/gloria_patri_greatorex.ly",
+        "composer_dir": "GreatorexHW",
+        "sha256": "5c3d78cf0d661f79109b699326fde156f869309de6638f97ea51db3b9c978cce",
+        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
+        "license_code": "PD",
+        "site": "Mutopia Project",
+        "normalized": [
+          "convert-ly で古い記法を変換（LilyPond 2.24 系）",
+          "\\paper と \\layout を 2 件除去（MIDI には不要）"
+        ]
+      },
+      "output": {
+        "midi": "greatorexhw_gloria_patri_greatorex/greatorexhw_gloria_patri_greatorex.mid",
+        "tool": "LilyPond（MIDI 出力）"
+      },
+      "generated_on": "2026-12-03"
+    },
+    {
+      "id": "greiterm_old_113th",
+      "title": "Old 113th",
+      "opus": "",
+      "composer": "Matthaus Greiter (1500-1552), 1525",
+      "composer_death_year": 1552,
+      "source": {
+        "url": "https://www.mutopiaproject.org/ftp/GreiterM/old_113th/old_113th.ly",
+        "composer_dir": "GreiterM",
+        "sha256": "10e3c5108caaa499b09c1730a08ce810fefc80a1ab967a7f71b6c71b85a7c9da",
+        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
+        "license_code": "PD",
+        "site": "Mutopia Project",
+        "normalized": [
+          "convert-ly で古い記法を変換（LilyPond 2.24 系）",
+          "\\paper と \\layout を 2 件除去（MIDI には不要）"
+        ]
+      },
+      "output": {
+        "midi": "greiterm_old_113th/greiterm_old_113th.mid",
+        "tool": "LilyPond（MIDI 出力）"
+      },
+      "generated_on": "2026-12-03"
+    },
+    {
+      "id": "haydnjm_lyons",
+      "title": "Lyons",
+      "opus": "",
+      "composer": "Johann Michael Haydn (1737-1806) (possibly spurious); arr. William Gardiner (1770-1853), 1815",
+      "composer_death_year": 1806,
+      "source": {
+        "url": "https://www.mutopiaproject.org/ftp/HaydnJM/lyons/lyons.ly",
+        "composer_dir": "HaydnJM",
+        "sha256": "39c7ad9c9afaf108e39db242104d335e388282db0222366d7727e1765842d4cb",
+        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
+        "license_code": "PD",
+        "site": "Mutopia Project",
+        "normalized": [
+          "convert-ly で古い記法を変換（LilyPond 2.24 系）",
+          "\\paper と \\layout を 2 件除去（MIDI には不要）"
+        ]
+      },
+      "output": {
+        "midi": "haydnjm_lyons/haydnjm_lyons.mid",
+        "tool": "LilyPond（MIDI 出力）"
+      },
+      "generated_on": "2026-12-03"
+    },
+    {
+      "id": "inallsj_fillmore",
+      "title": "Fillmore",
+      "opus": "",
+      "composer": "Jeremiah Inalls",
+      "composer_death_year": 1828,
+      "source": {
+        "url": "https://www.mutopiaproject.org/ftp/InallsJ/fillmore/fillmore.ly",
+        "composer_dir": "InallsJ",
+        "sha256": "0a23004dc99ff6b555b83d4ff032011ce8de0226162fc23c5ee8c7da4022475c",
+        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
+        "license_code": "PD",
+        "site": "Mutopia Project",
+        "normalized": [
+          "convert-ly で古い記法を変換（LilyPond 2.24 系）",
+          "\\paper と \\layout を 2 件除去（MIDI には不要）"
+        ]
+      },
+      "output": {
+        "midi": "inallsj_fillmore/inallsj_fillmore.mid",
+        "tool": "LilyPond（MIDI 出力）"
+      },
+      "generated_on": "2026-12-03"
+    },
+    {
+      "id": "judewh_galilee_jude",
+      "title": "Galilee",
+      "opus": "",
+      "composer": "William H. Jude (1851-1922), 1874",
+      "composer_death_year": 1922,
+      "source": {
+        "url": "https://www.mutopiaproject.org/ftp/JudeWH/galilee_jude/galilee_jude.ly",
+        "composer_dir": "JudeWH",
+        "sha256": "23fe4e30df621317cc25c6449b3ccd1caa4f2ac146e4a3214676a59773e3f3de",
+        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
+        "license_code": "PD",
+        "site": "Mutopia Project",
+        "normalized": [
+          "convert-ly で古い記法を変換（LilyPond 2.24 系）",
+          "\\paper と \\layout を 2 件除去（MIDI には不要）"
+        ]
+      },
+      "output": {
+        "midi": "judewh_galilee_jude/judewh_galilee_jude.mid",
+        "tool": "LilyPond（MIDI 出力）"
+      },
+      "generated_on": "2026-12-03"
+    },
+    {
+      "id": "knapppp_blessed_assurance",
+      "title": "Blessed Assurance",
+      "opus": "",
+      "composer": "Phoebe P. Knapp",
+      "composer_death_year": 1908,
+      "source": {
+        "url": "https://www.mutopiaproject.org/ftp/KnappPP/blessed_assurance/blessed_assurance.ly",
+        "composer_dir": "KnappPP",
+        "sha256": "828a8b28112acd4f2dc2a0f8e1b98355d0d578e47c6316e5a43725a756d17038",
+        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
+        "license_code": "PD",
+        "site": "Mutopia Project",
+        "normalized": [
+          "convert-ly で古い記法を変換（LilyPond 2.24 系）",
+          "\\paper と \\layout を 2 件除去（MIDI には不要）"
+        ]
+      },
+      "output": {
+        "midi": "knapppp_blessed_assurance/knapppp_blessed_assurance.mid",
+        "tool": "LilyPond（MIDI 出力）"
+      },
+      "generated_on": "2026-12-03"
+    },
+    {
+      "id": "kocherc_dix",
+      "title": "Dix",
+      "opus": "",
+      "composer": "Conrad Kocher (1786-1872), 1838",
+      "composer_death_year": 1872,
+      "source": {
+        "url": "https://www.mutopiaproject.org/ftp/KocherC/dix/dix.ly",
+        "composer_dir": "KocherC",
+        "sha256": "b9999d835434535cd634d4fbab114742314a737a705a2404a4cd6af70c0e348c",
+        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
+        "license_code": "PD",
+        "site": "Mutopia Project",
+        "normalized": [
+          "convert-ly で古い記法を変換（LilyPond 2.24 系）",
+          "\\paper と \\layout を 2 件除去（MIDI には不要）"
+        ]
+      },
+      "output": {
+        "midi": "kocherc_dix/kocherc_dix.mid",
+        "tool": "LilyPond（MIDI 出力）"
+      },
+      "generated_on": "2026-12-03"
+    },
+    {
+      "id": "koenigjb_franconia",
+      "title": "Franconia",
+      "opus": "",
+      "composer": "Johann B. Koenig (1691-1758), 1738, arr. William Henry Havergal (1793-1870), 1840",
+      "composer_death_year": 1758,
+      "source": {
+        "url": "https://www.mutopiaproject.org/ftp/KoenigJB/franconia/franconia.ly",
+        "composer_dir": "KoenigJB",
+        "sha256": "fb99a5f3517a47bf29b085a95808296bde230505c40609430a9c9a62f80ab0e9",
+        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
+        "license_code": "PD",
+        "site": "Mutopia Project",
+        "normalized": [
+          "convert-ly で古い記法を変換（LilyPond 2.24 系）",
+          "\\paper と \\layout を 2 件除去（MIDI には不要）"
+        ]
+      },
+      "output": {
+        "midi": "koenigjb_franconia/koenigjb_franconia.mid",
+        "tool": "LilyPond（MIDI 出力）"
+      },
+      "generated_on": "2026-12-03"
+    },
+    {
+      "id": "lowryr_hanson_place",
+      "title": "Hanson Place",
+      "opus": "",
+      "composer": "Robert Lowry (1826-1899), 1864",
+      "composer_death_year": 1899,
+      "source": {
+        "url": "https://www.mutopiaproject.org/ftp/LowryR/hanson_place/hanson_place.ly",
+        "composer_dir": "LowryR",
+        "sha256": "d0a6da69dedeec104ad2e727e59287dd1ab0f75b07f44d738ca9d230ee4025fa",
+        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
+        "license_code": "PD",
+        "site": "Mutopia Project",
+        "normalized": [
+          "convert-ly で古い記法を変換（LilyPond 2.24 系）",
+          "\\paper と \\layout を 2 件除去（MIDI には不要）"
+        ]
+      },
+      "output": {
+        "midi": "lowryr_hanson_place/lowryr_hanson_place.mid",
+        "tool": "LilyPond（MIDI 出力）"
+      },
+      "generated_on": "2026-12-03"
+    },
+    {
+      "id": "mannah_angels_story",
+      "title": "Angel's Story",
+      "opus": "",
+      "composer": "Arthur Henry Mann (1850-1929), 1881",
+      "composer_death_year": 1929,
+      "source": {
+        "url": "https://www.mutopiaproject.org/ftp/MannAH/angels_story/angels_story.ly",
+        "composer_dir": "MannAH",
+        "sha256": "d998c600097e19f71f9a24bfb5c7f2d4f3d6ac5af7b9ecdddd12fb9a327184c9",
+        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
+        "license_code": "PD",
+        "site": "Mutopia Project",
+        "normalized": [
+          "convert-ly で古い記法を変換（LilyPond 2.24 系）",
+          "\\paper と \\layout を 2 件除去（MIDI には不要）"
+        ]
+      },
+      "output": {
+        "midi": "mannah_angels_story/mannah_angels_story.mid",
+        "tool": "LilyPond（MIDI 出力）"
+      },
+      "generated_on": "2026-12-03"
+    },
+    {
+      "id": "marshsb_martyn",
+      "title": "Martyn",
+      "opus": "",
+      "composer": "Simeon B. Marsh (1798-1875), 1834",
+      "composer_death_year": 1875,
+      "source": {
+        "url": "https://www.mutopiaproject.org/ftp/MarshSB/martyn/martyn.ly",
+        "composer_dir": "MarshSB",
+        "sha256": "2fb9768d2b1277145c5d9b3baf1ec2ce14f62468387c563ab4d9d3a4ad661466",
+        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
+        "license_code": "PD",
+        "site": "Mutopia Project",
+        "normalized": [
+          "convert-ly で古い記法を変換（LilyPond 2.24 系）",
+          "\\paper と \\layout を 2 件除去（MIDI には不要）"
+        ]
+      },
+      "output": {
+        "midi": "marshsb_martyn/marshsb_martyn.mid",
+        "tool": "LilyPond（MIDI 出力）"
+      },
+      "generated_on": "2026-12-03"
+    },
+    {
+      "id": "messiterah_marion",
+      "title": "Marion",
+      "opus": "",
+      "composer": "Arthur Henry Messiter (1834-1916), 1883",
+      "composer_death_year": 1916,
+      "source": {
+        "url": "https://www.mutopiaproject.org/ftp/MessiterAH/marion/marion.ly",
+        "composer_dir": "MessiterAH",
+        "sha256": "d1fc538b33cdee8c5cde01ce1f5f5803f2c9f9d16aed79f0dac5a57ba04019b0",
+        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
+        "license_code": "PD",
+        "site": "Mutopia Project",
+        "normalized": [
+          "convert-ly で古い記法を変換（LilyPond 2.24 系）",
+          "\\paper と \\layout を 2 件除去（MIDI には不要）"
+        ]
+      },
+      "output": {
+        "midi": "messiterah_marion/messiterah_marion.mid",
+        "tool": "LilyPond（MIDI 出力）"
+      },
+      "generated_on": "2026-12-03"
+    },
+    {
+      "id": "monkwh_eventide",
+      "title": "Eventide",
+      "opus": "",
+      "composer": "William H. Monk (1823-1889), 1861",
+      "composer_death_year": 1889,
+      "source": {
+        "url": "https://www.mutopiaproject.org/ftp/MonkWH/eventide/eventide.ly",
+        "composer_dir": "MonkWH",
+        "sha256": "afaf42fad2e4ffdfd28ad1c2d26b59434b2a1b0bbfd7a1189cccabb602fd12da",
+        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
+        "license_code": "PD",
+        "site": "Mutopia Project",
+        "normalized": [
+          "convert-ly で古い記法を変換（LilyPond 2.24 系）",
+          "\\paper と \\layout を 2 件除去（MIDI には不要）"
+        ]
+      },
+      "output": {
+        "midi": "monkwh_eventide/monkwh_eventide.mid",
+        "tool": "LilyPond（MIDI 出力）"
+      },
+      "generated_on": "2026-12-03"
+    },
+    {
+      "id": "murrayjr_mueller",
+      "title": "Mueller",
+      "opus": "",
+      "composer": "James Ramsey Murray",
+      "composer_death_year": 1905,
+      "source": {
+        "url": "https://www.mutopiaproject.org/ftp/MurrayJR/mueller/mueller.ly",
+        "composer_dir": "MurrayJR",
+        "sha256": "452892017f5b9487375d28787e1caafba190928191563c7a9d42ab1d4ba83f65",
+        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
+        "license_code": "PD",
+        "site": "Mutopia Project",
+        "normalized": [
+          "convert-ly で古い記法を変換（LilyPond 2.24 系）",
+          "\\paper と \\layout を 2 件除去（MIDI には不要）"
+        ]
+      },
+      "output": {
+        "midi": "murrayjr_mueller/murrayjr_mueller.mid",
+        "tool": "LilyPond（MIDI 出力）"
+      },
+      "generated_on": "2026-12-03"
+    },
+    {
+      "id": "peaceal_st_margaret_peace",
+      "title": "St. Margaret",
+      "opus": "",
+      "composer": "Albert Lister Peace (1844-1912), 1884",
+      "composer_death_year": 1912,
+      "source": {
+        "url": "https://www.mutopiaproject.org/ftp/PeaceAL/st_margaret_peace/st_margaret_peace.ly",
+        "composer_dir": "PeaceAL",
+        "sha256": "fc62fbba07daba22aff77eca3ce24d31b544cd19b58047ebefdd3543d27848ae",
+        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
+        "license_code": "PD",
+        "site": "Mutopia Project",
+        "normalized": [
+          "convert-ly で古い記法を変換（LilyPond 2.24 系）",
+          "\\paper と \\layout を 2 件除去（MIDI には不要）"
+        ]
+      },
+      "output": {
+        "midi": "peaceal_st_margaret_peace/peaceal_st_margaret_peace.mid",
+        "tool": "LilyPond（MIDI 出力）"
+      },
+      "generated_on": "2026-12-03"
+    },
+    {
+      "id": "rednerlh_st_louis",
+      "title": "St. Louis",
+      "opus": "",
+      "composer": "Lewis H. Redner (1830-1908), 1868",
+      "composer_death_year": 1908,
+      "source": {
+        "url": "https://www.mutopiaproject.org/ftp/RednerLH/st_louis/st_louis.ly",
+        "composer_dir": "RednerLH",
+        "sha256": "302611825c0733e76a878e8b1b4960b850ba3c21542c1fe4ba2a002160ee0d68",
+        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
+        "license_code": "PD",
+        "site": "Mutopia Project",
+        "normalized": [
+          "convert-ly で古い記法を変換（LilyPond 2.24 系）",
+          "\\paper と \\layout を 2 件除去（MIDI には不要）"
+        ]
+      },
+      "output": {
+        "midi": "rednerlh_st_louis/rednerlh_st_louis.mid",
+        "tool": "LilyPond（MIDI 出力）"
+      },
+      "generated_on": "2026-12-03"
+    },
+    {
+      "id": "scottchf_openeyes",
+      "title": "Open My Eyes",
+      "opus": "",
+      "composer": "Clara H. Fiske Scott (1841-1897), 1895",
+      "composer_death_year": 1897,
+      "source": {
+        "url": "https://www.mutopiaproject.org/ftp/ScottCHF/openeyes/openeyes.ly",
+        "composer_dir": "ScottCHF",
+        "sha256": "03919adcd95454c083ad0244cac69597b71cd87407c8f6087dc99cf055833017",
+        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
+        "license_code": "PD",
+        "site": "Mutopia Project",
+        "normalized": [
+          "convert-ly で古い記法を変換（LilyPond 2.24 系）",
+          "\\paper と \\layout を 2 件除去（MIDI には不要）"
+        ]
+      },
+      "output": {
+        "midi": "scottchf_openeyes/scottchf_openeyes.mid",
+        "tool": "LilyPond（MIDI 出力）"
+      },
+      "generated_on": "2026-12-03"
+    },
+    {
+      "id": "sherwinwf_bread_of_life",
+      "title": "Bread of Life",
+      "opus": "",
+      "composer": "William F. Sherwin (1826-1888),1877",
+      "composer_death_year": 1888,
+      "source": {
+        "url": "https://www.mutopiaproject.org/ftp/SherwinWF/bread_of_life/bread_of_life.ly",
+        "composer_dir": "SherwinWF",
+        "sha256": "96960b523d2fd17e48de96bfc127d66ba8bf7e44ccfc6835c2dd1a6b451da868",
+        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
+        "license_code": "PD",
+        "site": "Mutopia Project",
+        "normalized": [
+          "convert-ly で古い記法を変換（LilyPond 2.24 系）",
+          "\\paper と \\layout を 2 件除去（MIDI には不要）"
+        ]
+      },
+      "output": {
+        "midi": "sherwinwf_bread_of_life/sherwinwf_bread_of_life.mid",
+        "tool": "LilyPond（MIDI 出力）"
+      },
+      "generated_on": "2026-12-03"
+    },
+    {
+      "id": "smartht_regent_square",
+      "title": "Regent Square",
+      "opus": "",
+      "composer": "Henry Thomas Smart (1813-1879), 1867",
+      "composer_death_year": 1879,
+      "source": {
+        "url": "https://www.mutopiaproject.org/ftp/SmartHT/regent_square/regent_square.ly",
+        "composer_dir": "SmartHT",
+        "sha256": "87554f56f869878415a550582d47d8e5686dadcc4b52c4e2eb20708b094c6bbe",
+        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
+        "license_code": "PD",
+        "site": "Mutopia Project",
+        "normalized": [
+          "convert-ly で古い記法を変換（LilyPond 2.24 系）",
+          "\\paper と \\layout を 2 件除去（MIDI には不要）"
+        ]
+      },
+      "output": {
+        "midi": "smartht_regent_square/smartht_regent_square.mid",
+        "tool": "LilyPond（MIDI 出力）"
+      },
+      "generated_on": "2026-12-03"
+    },
+    {
+      "id": "teschnerm_st_theodulph",
+      "title": "St. Theodulph",
+      "opus": "",
+      "composer": "Melchior Teschner (1584-1635), 1615",
+      "composer_death_year": 1635,
+      "source": {
+        "url": "https://www.mutopiaproject.org/ftp/TeschnerM/st_theodulph/st_theodulph.ly",
+        "composer_dir": "TeschnerM",
+        "sha256": "e5920eae03fdcba81205dea77ad3a613634d561c961dc33f971e82c7338da6c7",
+        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
+        "license_code": "PD",
+        "site": "Mutopia Project",
+        "normalized": [
+          "convert-ly で古い記法を変換（LilyPond 2.24 系）",
+          "\\paper と \\layout を 2 件除去（MIDI には不要）"
+        ]
+      },
+      "output": {
+        "midi": "teschnerm_st_theodulph/teschnerm_st_theodulph.mid",
+        "tool": "LilyPond（MIDI 出力）"
+      },
+      "generated_on": "2026-12-03"
+    },
+    {
+      "id": "tiddemanm_ibstone",
+      "title": "Ibstone",
+      "opus": "",
+      "composer": "Maria Tiddeman (1837-1909), 1875",
+      "composer_death_year": 1909,
+      "source": {
+        "url": "https://www.mutopiaproject.org/ftp/TiddemanM/ibstone/ibstone.ly",
+        "composer_dir": "TiddemanM",
+        "sha256": "14d53e6b703583110c46bd63c31410b576026aa65c9ec54019410b2850280407",
+        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
+        "license_code": "PD",
+        "site": "Mutopia Project",
+        "normalized": [
+          "convert-ly で古い記法を変換（LilyPond 2.24 系）",
+          "\\paper と \\layout を 2 件除去（MIDI には不要）"
+        ]
+      },
+      "output": {
+        "midi": "tiddemanm_ibstone/tiddemanm_ibstone.mid",
+        "tool": "LilyPond（MIDI 出力）"
+      },
+      "generated_on": "2026-12-03"
+    },
+    {
+      "id": "tourjeele_wellesly",
+      "title": "Wellesley",
+      "opus": "",
+      "composer": "Lizzie E. Tourjee, (1858-1913), 1878",
+      "composer_death_year": 1913,
+      "source": {
+        "url": "https://www.mutopiaproject.org/ftp/TourjeeLE/wellesly/wellesly.ly",
+        "composer_dir": "TourjeeLE",
+        "sha256": "51e24faa1472ccdc39d3640dcbe802aed0db301fb6e0e78588db345f2996b5fd",
+        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
+        "license_code": "PD",
+        "site": "Mutopia Project",
+        "normalized": [
+          "convert-ly で古い記法を変換（LilyPond 2.24 系）",
+          "\\paper と \\layout を 2 件除去（MIDI には不要）"
+        ]
+      },
+      "output": {
+        "midi": "tourjeele_wellesly/tourjeele_wellesly.mid",
+        "tool": "LilyPond（MIDI 出力）"
+      },
+      "generated_on": "2026-12-03"
+    },
+    {
+      "id": "williamsr_llanfair",
+      "title": "Llanfair",
+      "opus": "",
+      "composer": "Robert Williams (1782-1818), 1817",
+      "composer_death_year": 1818,
+      "source": {
+        "url": "https://www.mutopiaproject.org/ftp/WilliamsR/llanfair/llanfair.ly",
+        "composer_dir": "WilliamsR",
+        "sha256": "254303464fd4fbf817448c670834b70f2c3e674667f23402b4ed450026c86e18",
+        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
+        "license_code": "PD",
+        "site": "Mutopia Project",
+        "normalized": [
+          "convert-ly で古い記法を変換（LilyPond 2.24 系）",
+          "\\paper と \\layout を 2 件除去（MIDI には不要）"
+        ]
+      },
+      "output": {
+        "midi": "williamsr_llanfair/williamsr_llanfair.mid",
+        "tool": "LilyPond（MIDI 出力）"
+      },
+      "generated_on": "2026-12-03"
+    },
+    {
+      "id": "willisrs_carol",
+      "title": "Carol",
+      "opus": "",
+      "composer": "Richard Storrs Willis (1819-1900), 1850",
+      "composer_death_year": 1900,
+      "source": {
+        "url": "https://www.mutopiaproject.org/ftp/WillisRS/carol/carol.ly",
+        "composer_dir": "WillisRS",
+        "sha256": "721e2c5bf7efe5cd0038c5ad6e62bcf591be2af910c74d5aa2b2e672c7f256ed",
+        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
+        "license_code": "PD",
+        "site": "Mutopia Project",
+        "normalized": [
+          "convert-ly で古い記法を変換（LilyPond 2.24 系）",
+          "\\paper と \\layout を 2 件除去（MIDI には不要）"
+        ]
+      },
+      "output": {
+        "midi": "willisrs_carol/willisrs_carol.mid",
+        "tool": "LilyPond（MIDI 出力）"
+      },
+      "generated_on": "2026-12-03"
+    },
+    {
+      "id": "wittcf_stuttgart",
+      "title": "Stuttgart",
+      "opus": "",
+      "composer": "Christian Friedrich Witt",
+      "composer_death_year": 1716,
+      "source": {
+        "url": "https://www.mutopiaproject.org/ftp/WittCF/stuttgart/stuttgart.ly",
+        "composer_dir": "WittCF",
+        "sha256": "edf23c1b71a4edb8033864fdba6f3646cb457650471d96f33159c276adb89583",
+        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
+        "license_code": "PD",
+        "site": "Mutopia Project",
+        "normalized": [
+          "convert-ly で古い記法を変換（LilyPond 2.24 系）",
+          "\\paper と \\layout を 2 件除去（MIDI には不要）"
+        ]
+      },
+      "output": {
+        "midi": "wittcf_stuttgart/wittcf_stuttgart.mid",
+        "tool": "LilyPond（MIDI 出力）"
+      },
+      "generated_on": "2026-12-03"
+    },
+    {
+      "id": "wyethj_nettleton",
+      "title": "Netteton",
+      "opus": "",
+      "composer": "John Wyeth (1770-1858), 1813",
+      "composer_death_year": 1858,
+      "source": {
+        "url": "https://www.mutopiaproject.org/ftp/WyethJ/nettleton/nettleton.ly",
+        "composer_dir": "WyethJ",
+        "sha256": "50037b9400499b3ce16a4a0dd5dddbf8daf0005af4c4bd23323299ed6b544814",
+        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
+        "license_code": "PD",
+        "site": "Mutopia Project",
+        "normalized": [
+          "convert-ly で古い記法を変換（LilyPond 2.24 系）",
+          "\\paper と \\layout を 2 件除去（MIDI には不要）"
+        ]
+      },
+      "output": {
+        "midi": "wyethj_nettleton/wyethj_nettleton.mid",
+        "tool": "LilyPond（MIDI 出力）"
+      },
+      "generated_on": "2026-12-03"
+    },
+    {
+      "id": "lutherm_ein_feste_burg",
+      "title": "Ein' Feste Burg",
+      "opus": "",
+      "composer": "Martin Luther (1483-1546), ca. 1529",
+      "composer_death_year": 1546,
+      "source": {
+        "url": "https://www.mutopiaproject.org/ftp/LutherM/ein_feste_burg/ein_feste_burg.ly",
+        "composer_dir": "LutherM",
+        "sha256": "db6a3526fb4b3114adb5f97884bf486d81d4be656391260b17bb54a8ec2b2263",
+        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
+        "license_code": "PD",
+        "site": "Mutopia Project",
+        "normalized": [
+          "convert-ly で古い記法を変換（LilyPond 2.24 系）",
+          "\\paper と \\layout を 2 件除去（MIDI には不要）"
+        ]
+      },
+      "output": {
+        "midi": "lutherm_ein_feste_burg/lutherm_ein_feste_burg.mid",
+        "tool": "LilyPond（MIDI 出力）"
+      },
+      "generated_on": "2026-12-03"
+    },
+    {
+      "id": "wadejf_adeste_fideles",
+      "title": "Adeste Fideles",
+      "opus": "",
+      "composer": "John Francis Wade (1711-1786), circa 1743",
+      "composer_death_year": 1786,
+      "source": {
+        "url": "https://www.mutopiaproject.org/ftp/WadeJF/adeste_fideles/adeste_fideles.ly",
+        "composer_dir": "WadeJF",
+        "sha256": "75e2152e43828a22e02632d57c5bf9a8325734a5b6132264c4021a51cc20a644",
+        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
+        "license_code": "PD",
+        "site": "Mutopia Project",
+        "normalized": [
+          "convert-ly で古い記法を変換（LilyPond 2.24 系）",
+          "\\paper と \\layout を 2 件除去（MIDI には不要）"
+        ]
+      },
+      "output": {
+        "midi": "wadejf_adeste_fideles/wadejf_adeste_fideles.mid",
+        "tool": "LilyPond（MIDI 出力）"
+      },
+      "generated_on": "2026-12-03"
+    },
+    {
+      "id": "bradburywb_bradbury",
+      "title": "Bradbury",
+      "opus": "",
+      "composer": "William B. Bradbury (1816-1868), 1859",
+      "composer_death_year": 1868,
+      "source": {
+        "url": "https://www.mutopiaproject.org/ftp/BradburyWB/bradbury/bradbury.ly",
+        "composer_dir": "BradburyWB",
+        "sha256": "c38e6f51402ef6ce526982fd41dd69339c293662e39656d3e9033c567e8e41b0",
+        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
+        "license_code": "PD",
+        "site": "Mutopia Project",
+        "normalized": [
+          "convert-ly で古い記法を変換（LilyPond 2.24 系）",
+          "\\paper と \\layout を 2 件除去（MIDI には不要）"
+        ]
+      },
+      "output": {
+        "midi": "bradburywb_bradbury/bradburywb_bradbury.mid",
+        "tool": "LilyPond（MIDI 出力）"
+      },
+      "generated_on": "2026-12-03"
+    },
+    {
+      "id": "bradburywb_he_leadeth_me",
+      "title": "He Leadeth Me",
+      "opus": "",
+      "composer": "William B. Bradbury (1816-1868), 1864",
+      "composer_death_year": 1868,
+      "source": {
+        "url": "https://www.mutopiaproject.org/ftp/BradburyWB/he_leadeth_me/he_leadeth_me.ly",
+        "composer_dir": "BradburyWB",
+        "sha256": "adfffa2ff1f0ae2445a6e503f3fc6789e7b99cab47892682d3a6ce2942e96bb6",
+        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
+        "license_code": "PD",
+        "site": "Mutopia Project",
+        "normalized": [
+          "convert-ly で古い記法を変換（LilyPond 2.24 系）",
+          "\\paper と \\layout を 2 件除去（MIDI には不要）"
+        ]
+      },
+      "output": {
+        "midi": "bradburywb_he_leadeth_me/bradburywb_he_leadeth_me.mid",
+        "tool": "LilyPond（MIDI 出力）"
+      },
+      "generated_on": "2026-12-03"
+    },
+    {
+      "id": "dykesjb_melita",
+      "title": "Melita",
+      "opus": "",
+      "composer": "John Bacchus Dykes (1823-1876), 1861",
+      "composer_death_year": 1876,
+      "source": {
+        "url": "https://www.mutopiaproject.org/ftp/DykesJB/melita/melita.ly",
+        "composer_dir": "DykesJB",
+        "sha256": "f6f034686938e61d2ba789403196118116d99ce6ba2a6820a9423d9dfb62553f",
+        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
+        "license_code": "PD",
+        "site": "Mutopia Project",
+        "normalized": [
+          "convert-ly で古い記法を変換（LilyPond 2.24 系）",
+          "\\paper と \\layout を 2 件除去（MIDI には不要）"
+        ]
+      },
+      "output": {
+        "midi": "dykesjb_melita/dykesjb_melita.mid",
+        "tool": "LilyPond（MIDI 出力）"
+      },
+      "generated_on": "2026-12-03"
+    },
+    {
+      "id": "dykesjb_nicaea",
+      "title": "Nicaea",
+      "opus": "",
+      "composer": "John Bacchus Dykes (1823-1876), 1861",
+      "composer_death_year": 1876,
+      "source": {
+        "url": "https://www.mutopiaproject.org/ftp/DykesJB/nicaea/nicaea.ly",
+        "composer_dir": "DykesJB",
+        "sha256": "dfb2f95db15dee1423ec51d5d5d48df7d0e892984fd4d011508c1a35a70b6890",
+        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
+        "license_code": "PD",
+        "site": "Mutopia Project",
+        "normalized": [
+          "convert-ly で古い記法を変換（LilyPond 2.24 系）",
+          "\\paper と \\layout を 2 件除去（MIDI には不要）"
+        ]
+      },
+      "output": {
+        "midi": "dykesjb_nicaea/dykesjb_nicaea.mid",
+        "tool": "LilyPond（MIDI 出力）"
+      },
+      "generated_on": "2026-12-03"
+    },
+    {
+      "id": "dykesjb_st_agnes",
+      "title": "St. Agnes",
+      "opus": "",
+      "composer": "John Bacchus Dykes (1823-1876), 1866",
+      "composer_death_year": 1876,
+      "source": {
+        "url": "https://www.mutopiaproject.org/ftp/DykesJB/st_agnes/st_agnes.ly",
+        "composer_dir": "DykesJB",
+        "sha256": "1e64fb2d4b381b0c74e0f60d0065451fd2a8ac8bb194527957049c769af73f9f",
+        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
+        "license_code": "PD",
+        "site": "Mutopia Project",
+        "normalized": [
+          "convert-ly で古い記法を変換（LilyPond 2.24 系）",
+          "\\paper と \\layout を 2 件除去（MIDI には不要）"
+        ]
+      },
+      "output": {
+        "midi": "dykesjb_st_agnes/dykesjb_st_agnes.mid",
+        "tool": "LilyPond（MIDI 出力）"
+      },
+      "generated_on": "2026-12-03"
+    },
+    {
+      "id": "gruberfx_stille_nacht",
+      "title": "Stille  Nacht",
+      "opus": "",
+      "composer": "Franz Gruber",
+      "composer_death_year": 1863,
+      "source": {
+        "url": "https://www.mutopiaproject.org/ftp/GruberFX/stille_nacht/stille_nacht.ly",
+        "composer_dir": "GruberFX",
+        "sha256": "41ac15027dc4626bd7d18beae68ef8a23fe2359e5f6ac618d5a2366e81aa4151",
+        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
+        "license_code": "PD",
+        "site": "Mutopia Project",
+        "normalized": [
+          "convert-ly で古い記法を変換（LilyPond 2.24 系）",
+          "\\paper と \\layout を 2 件除去（MIDI には不要）"
+        ]
+      },
+      "output": {
+        "midi": "gruberfx_stille_nacht/gruberfx_stille_nacht.mid",
+        "tool": "LilyPond（MIDI 出力）"
+      },
+      "generated_on": "2026-12-03"
+    },
+    {
+      "id": "holstgt_cranham",
+      "title": "Cranham",
+      "opus": "",
+      "composer": "Gustav Theodore Holst (1874-1934), 1906",
+      "composer_death_year": 1934,
+      "source": {
+        "url": "https://www.mutopiaproject.org/ftp/HolstGT/cranham/cranham.ly",
+        "composer_dir": "HolstGT",
+        "sha256": "e5ffd19b9aab0b5789b120e633151a8d5d8b97786646ead8cfb85b321fb073a0",
+        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
+        "license_code": "PD",
+        "site": "Mutopia Project",
+        "normalized": [
+          "convert-ly で古い記法を変換（LilyPond 2.24 系）",
+          "\\paper と \\layout を 2 件除去（MIDI には不要）"
+        ]
+      },
+      "output": {
+        "midi": "holstgt_cranham/holstgt_cranham.mid",
+        "tool": "LilyPond（MIDI 出力）"
+      },
+      "generated_on": "2026-12-03"
+    },
+    {
+      "id": "masonl_boylston",
+      "title": "Boylston",
+      "opus": "",
+      "composer": "Lowell Mason (1792-1872), 1832",
+      "composer_death_year": 1872,
+      "source": {
+        "url": "https://www.mutopiaproject.org/ftp/MasonL/boylston/boylston.ly",
+        "composer_dir": "MasonL",
+        "sha256": "71d658f737cca58b0de9e85e027c51471fe46a7a9e16be40b6a0ed923bb00e3d",
+        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
+        "license_code": "PD",
+        "site": "Mutopia Project",
+        "normalized": [
+          "convert-ly で古い記法を変換（LilyPond 2.24 系）",
+          "\\paper と \\layout を 2 件除去（MIDI には不要）"
+        ]
+      },
+      "output": {
+        "midi": "masonl_boylston/masonl_boylston.mid",
+        "tool": "LilyPond（MIDI 出力）"
+      },
+      "generated_on": "2026-12-03"
+    },
+    {
+      "id": "masonl_olivet_mason",
+      "title": "Olivet (Mason)",
+      "opus": "",
+      "composer": "Lowell Mason (1792-1872), 1830",
+      "composer_death_year": 1872,
+      "source": {
+        "url": "https://www.mutopiaproject.org/ftp/MasonL/olivet_mason/olivet_mason.ly",
+        "composer_dir": "MasonL",
+        "sha256": "9336c830e2dafcbab59f940e80c29706e4d91a7c1c32310bb8e33a3bc25c7e55",
+        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
+        "license_code": "PD",
+        "site": "Mutopia Project",
+        "normalized": [
+          "convert-ly で古い記法を変換（LilyPond 2.24 系）",
+          "\\paper と \\layout を 2 件除去（MIDI には不要）"
+        ]
+      },
+      "output": {
+        "midi": "masonl_olivet_mason/masonl_olivet_mason.mid",
+        "tool": "LilyPond（MIDI 出力）"
+      },
+      "generated_on": "2026-12-03"
+    },
+    {
+      "id": "doanewh_i_am_thine_o_lord",
+      "title": "I Am Thine",
+      "opus": "",
+      "composer": "William Howard Doane (1832-1915), 1875",
+      "composer_death_year": 1915,
+      "source": {
+        "url": "https://www.mutopiaproject.org/ftp/DoaneWH/i_am_Thine_o_Lord/i_am_Thine_o_Lord.ly",
+        "composer_dir": "DoaneWH",
+        "sha256": "c9c566491d4e07b5b92877a1a2fb374cd366cd36d43be73efdcb02c7c3c5db4c",
+        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
+        "license_code": "PD",
+        "site": "Mutopia Project",
+        "normalized": [
+          "convert-ly で古い記法を変換（LilyPond 2.24 系）",
+          "\\paper と \\layout を 2 件除去（MIDI には不要）"
+        ]
+      },
+      "output": {
+        "midi": "doanewh_i_am_thine_o_lord/doanewh_i_am_thine_o_lord.mid",
+        "tool": "LilyPond（MIDI 出力）"
+      },
+      "generated_on": "2026-12-03"
+    },
+    {
+      "id": "doanewh_more_love_to_thee_o_christ",
+      "title": "More Love to Thee",
+      "opus": "",
+      "composer": "William H. Doane (1832-1915), 1870",
+      "composer_death_year": 1915,
+      "source": {
+        "url": "https://www.mutopiaproject.org/ftp/DoaneWH/more_love_to_Thee_o_Christ/more_love_to_Thee_o_Christ.ly",
+        "composer_dir": "DoaneWH",
+        "sha256": "f55b0d3172a90fd7081c457a62d6af99066b9aa638c00a73e2b387c0a1c4609e",
+        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
+        "license_code": "PD",
+        "site": "Mutopia Project",
+        "normalized": [
+          "convert-ly で古い記法を変換（LilyPond 2.24 系）",
+          "\\paper と \\layout を 2 件除去（MIDI には不要）"
+        ]
+      },
+      "output": {
+        "midi": "doanewh_more_love_to_thee_o_christ/doanewh_more_love_to_thee_o_christ.mid",
+        "tool": "LilyPond（MIDI 出力）"
+      },
+      "generated_on": "2026-12-03"
+    },
+    {
+      "id": "doanewh_to_god_be_the_glory",
+      "title": "To God Be the Glory",
+      "opus": "",
+      "composer": "William Howard Doane (1832-1915), 1875",
+      "composer_death_year": 1915,
+      "source": {
+        "url": "https://www.mutopiaproject.org/ftp/DoaneWH/to_God_be_the_glory/to_God_be_the_glory.ly",
+        "composer_dir": "DoaneWH",
+        "sha256": "a9c6c9c093d2cb67e289549de913a6497107c43f34f60abc1b15e574cd7895c5",
+        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
+        "license_code": "PD",
+        "site": "Mutopia Project",
+        "normalized": [
+          "convert-ly で古い記法を変換（LilyPond 2.24 系）",
+          "\\paper と \\layout を 2 件除去（MIDI には不要）"
+        ]
+      },
+      "output": {
+        "midi": "doanewh_to_god_be_the_glory/doanewh_to_god_be_the_glory.mid",
+        "tool": "LilyPond（MIDI 出力）"
+      },
+      "generated_on": "2026-12-03"
+    },
+    {
+      "id": "mendelssohn_bartholdyf_consolation_mendelssohn",
+      "title": "Consolation (Mendelssohn)",
+      "opus": "",
+      "composer": "Felix Mendelssohn-Bartholdy",
+      "composer_death_year": 1847,
+      "source": {
+        "url": "https://www.mutopiaproject.org/ftp/Mendelssohn-BartholdyF/consolation_mendelssohn/consolation_mendelssohn.ly",
+        "composer_dir": "Mendelssohn-BartholdyF",
+        "sha256": "c1b79cd5e59cfa7152d4d7c84c8480b845362af724d731ccf2dff3da99ce71ee",
+        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
+        "license_code": "PD",
+        "site": "Mutopia Project",
+        "normalized": [
+          "convert-ly で古い記法を変換（LilyPond 2.24 系）",
+          "\\paper と \\layout を 2 件除去（MIDI には不要）"
+        ]
+      },
+      "output": {
+        "midi": "mendelssohn_bartholdyf_consolation_mendelssohn/mendelssohn_bartholdyf_consolation_mendelssohn.mid",
+        "tool": "LilyPond（MIDI 出力）"
+      },
+      "generated_on": "2026-12-03"
+    },
+    {
+      "id": "mendelssohn_bartholdyf_mendelssohn",
+      "title": "Mendelssohn",
+      "opus": "",
+      "composer": "Felix Mendelssohn-Bartholdy",
+      "composer_death_year": 1847,
+      "source": {
+        "url": "https://www.mutopiaproject.org/ftp/Mendelssohn-BartholdyF/mendelssohn/mendelssohn.ly",
+        "composer_dir": "Mendelssohn-BartholdyF",
+        "sha256": "98e4566aac8733138b97a6f96a35a2f873c47c933835bc48ff65898bd037dc7a",
+        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
+        "license_code": "PD",
+        "site": "Mutopia Project",
+        "normalized": [
+          "convert-ly で古い記法を変換（LilyPond 2.24 系）",
+          "\\paper と \\layout を 2 件除去（MIDI には不要）"
+        ]
+      },
+      "output": {
+        "midi": "mendelssohn_bartholdyf_mendelssohn/mendelssohn_bartholdyf_mendelssohn.mid",
+        "tool": "LilyPond（MIDI 出力）"
+      },
+      "generated_on": "2026-12-03"
+    },
+    {
+      "id": "anonymous_ellacombe",
+      "title": "Ellacombe",
+      "opus": "",
+      "composer": "Anonymous; Gesangbuch der H. W. K. Hofkapelle, 1784; arr. William Henry Monk (1823-1889), 1868",
+      "composer_death_year": 1889,
+      "source": {
+        "url": "https://www.mutopiaproject.org/ftp/Anonymous/ellacombe/ellacombe.ly",
+        "composer_dir": "Anonymous",
+        "sha256": "58b3a8436cbf3655b4d17734a04a4a80d285871a0d3f61a87c4ddc79d4ee228b",
+        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
+        "license_code": "PD",
+        "site": "Mutopia Project",
+        "normalized": [
+          "convert-ly で古い記法を変換（LilyPond 2.24 系）",
+          "\\paper と \\layout を 2 件除去（MIDI には不要）"
+        ]
+      },
+      "output": {
+        "midi": "anonymous_ellacombe/anonymous_ellacombe.mid",
+        "tool": "LilyPond（MIDI 出力）"
+      },
+      "generated_on": "2026-12-03"
+    },
+    {
+      "id": "anonymous_es_ist_ein_ros",
+      "title": "Es ist ein' Ros",
+      "opus": "",
+      "composer": "Anonymous; 16th Century German arr. Michael Praetorius",
+      "composer_death_year": 1621,
+      "source": {
+        "url": "https://www.mutopiaproject.org/ftp/Anonymous/es_ist_ein_ros/es_ist_ein_ros.ly",
+        "composer_dir": "Anonymous",
+        "sha256": "267d5323005433ba784ea1de02b5c8492a43fc872a983e85032af2a82faf595f",
+        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
+        "license_code": "PD",
+        "site": "Mutopia Project",
+        "normalized": [
+          "convert-ly で古い記法を変換（LilyPond 2.24 系）",
+          "\\paper と \\layout を 2 件除去（MIDI には不要）"
+        ]
+      },
+      "output": {
+        "midi": "anonymous_es_ist_ein_ros/anonymous_es_ist_ein_ros.mid",
+        "tool": "LilyPond（MIDI 出力）"
+      },
+      "generated_on": "2026-12-03"
+    },
+    {
+      "id": "anonymous_lobe_den_herren",
+      "title": "Lobe den Herren",
+      "opus": "",
+      "composer": "Anonymous; Stralsund Gesangbuch, 1665, arr. William S. Bennett (1816-1875), 1864",
+      "composer_death_year": 1875,
+      "source": {
+        "url": "https://www.mutopiaproject.org/ftp/Anonymous/lobe_den_Herren/lobe_den_Herren.ly",
+        "composer_dir": "Anonymous",
+        "sha256": "025474c3fa585ee72b2bb65122ee39315b78cff14fd0c96fba26f80bbaf455bd",
+        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
+        "license_code": "PD",
+        "site": "Mutopia Project",
+        "normalized": [
+          "convert-ly で古い記法を変換（LilyPond 2.24 系）",
+          "\\paper と \\layout を 2 件除去（MIDI には不要）"
+        ]
+      },
+      "output": {
+        "midi": "anonymous_lobe_den_herren/anonymous_lobe_den_herren.mid",
+        "tool": "LilyPond（MIDI 出力）"
+      },
+      "generated_on": "2026-12-03"
+    },
+    {
+      "id": "handelgf_antioch",
+      "title": "Antioch",
+      "opus": "",
+      "composer": "George Frederick Handel & Lowell Mason",
+      "composer_death_year": 1872,
+      "source": {
+        "url": "https://www.mutopiaproject.org/ftp/HandelGF/antioch/antioch.ly",
+        "composer_dir": "HandelGF",
+        "sha256": "ecd34e100586b875d39ef2989d62af7c8a4f1b89f39e52f44ddb3f2d28fc8761",
+        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
+        "license_code": "PD",
+        "site": "Mutopia Project",
+        "normalized": [
+          "convert-ly で古い記法を変換（LilyPond 2.24 系）",
+          "\\paper と \\layout を 2 件除去（MIDI には不要）"
+        ]
+      },
+      "output": {
+        "midi": "handelgf_antioch/handelgf_antioch.mid",
+        "tool": "LilyPond（MIDI 出力）"
+      },
+      "generated_on": "2026-12-03"
+    },
+    {
+      "id": "traditional_crusaders_hymn",
+      "title": "Crusader's Hymn",
+      "opus": "",
+      "composer": "Traditional; Silesian folk song arr. Richard S. Willis (1819-1900), 1850",
+      "composer_death_year": 1900,
+      "source": {
+        "url": "https://www.mutopiaproject.org/ftp/Traditional/crusaders_hymn/crusaders_hymn.ly",
+        "composer_dir": "Traditional",
+        "sha256": "ec6916a5cacce5c3cc9a595f95b413f749a30101154abc29e89ac798eff64074",
+        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
+        "license_code": "PD",
+        "site": "Mutopia Project",
+        "normalized": [
+          "convert-ly で古い記法を変換（LilyPond 2.24 系）",
+          "\\paper と \\layout を 2 件除去（MIDI には不要）"
+        ]
+      },
+      "output": {
+        "midi": "traditional_crusaders_hymn/traditional_crusaders_hymn.mid",
+        "tool": "LilyPond（MIDI 出力）"
+      },
+      "generated_on": "2026-12-03"
+    },
+    {
+      "id": "traditional_st_denio",
+      "title": "St. Denio",
+      "opus": "",
+      "composer": "Traditional; Welsh melody arr. John Roberts (1822-1877), 1839",
+      "composer_death_year": 1877,
+      "source": {
+        "url": "https://www.mutopiaproject.org/ftp/Traditional/st_denio/st_denio.ly",
+        "composer_dir": "Traditional",
+        "sha256": "5efc173d29f46b2ef7b3de43c390825634951c698b90120c75070c27fae6a7d0",
+        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
+        "license_code": "PD",
+        "site": "Mutopia Project",
+        "normalized": [
+          "convert-ly で古い記法を変換（LilyPond 2.24 系）",
+          "\\paper と \\layout を 2 件除去（MIDI には不要）"
+        ]
+      },
+      "output": {
+        "midi": "traditional_st_denio/traditional_st_denio.mid",
+        "tool": "LilyPond（MIDI 出力）"
+      },
+      "generated_on": "2026-12-03"
+    },
+    {
+      "id": "traditional_terra_beata",
+      "title": "Terra Beata",
+      "opus": "",
+      "composer": "Traditional; English melody arr. Franklin Lawrence Shepphard",
+      "composer_death_year": 1930,
+      "source": {
+        "url": "https://www.mutopiaproject.org/ftp/Traditional/terra_beata/terra_beata.ly",
+        "composer_dir": "Traditional",
+        "sha256": "2be1003183fb011e62165bfdc293c7fbaea61dd96a5a73cb5306afb88e4a2fb9",
+        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
+        "license_code": "PD",
+        "site": "Mutopia Project",
+        "normalized": [
+          "convert-ly で古い記法を変換（LilyPond 2.24 系）",
+          "\\paper と \\layout を 2 件除去（MIDI には不要）"
+        ]
+      },
+      "output": {
+        "midi": "traditional_terra_beata/traditional_terra_beata.mid",
+        "tool": "LilyPond（MIDI 出力）"
+      },
+      "generated_on": "2026-12-03"
+    },
+    {
+      "id": "traditional_tryggare_kan_ingen_vara",
+      "title": "Tryggare Kan Ingen Vara",
+      "opus": "",
+      "composer": "Traditional; arr. O. Ahnfelt",
+      "composer_death_year": 1882,
+      "source": {
+        "url": "https://www.mutopiaproject.org/ftp/Traditional/tryggare_kan_ingen_vara/tryggare_kan_ingen_vara.ly",
+        "composer_dir": "Traditional",
+        "sha256": "2926cb291b33e5a92390f1becbb123682209f84db06c64451295daa8fd326b33",
+        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
+        "license_code": "PD",
+        "site": "Mutopia Project",
+        "normalized": [
+          "convert-ly で古い記法を変換（LilyPond 2.24 系）",
+          "\\paper と \\layout を 2 件除去（MIDI には不要）"
+        ]
+      },
+      "output": {
+        "midi": "traditional_tryggare_kan_ingen_vara/traditional_tryggare_kan_ingen_vara.mid",
+        "tool": "LilyPond（MIDI 出力）"
+      },
+      "generated_on": "2026-12-03"
     }
   ],
   "failed": {
-    "blisspp_villeduh": {
-      "reason": "MIDI 生成に失敗（convert-ly 後も原典の構文・変数エラー）",
-      "url": "https://www.mutopiaproject.org/ftp/BlissPP/villeduh/villeduh.ly",
-      "composer_dir": "BlissPP"
-    },
-    "croftw_st_anne": {
-      "reason": "MIDI 生成に失敗（convert-ly 後も原典の構文・変数エラー）",
-      "url": "https://www.mutopiaproject.org/ftp/CroftW/st_anne/st_anne.ly",
-      "composer_dir": "CroftW"
-    },
-    "dickinsoncj_agape": {
-      "reason": "MIDI 生成に失敗（convert-ly 後も原典の構文・変数エラー）",
-      "url": "https://www.mutopiaproject.org/ftp/DickinsonCJ/agape/agape.ly",
-      "composer_dir": "DickinsonCJ"
-    },
     "emmettdd_bmh": {
-      "reason": "MIDI 生成に失敗（convert-ly 後も原典の構文・変数エラー）",
+      "reason": "体裁を除いても MIDI 生成に失敗",
       "url": "https://www.mutopiaproject.org/ftp/EmmettDD/bmh/bmh.ly",
       "composer_dir": "EmmettDD"
     },
-    "gauntletthj_irby": {
-      "reason": "MIDI 生成に失敗（convert-ly 後も原典の構文・変数エラー）",
-      "url": "https://www.mutopiaproject.org/ftp/GauntlettHJ/irby/irby.ly",
-      "composer_dir": "GauntlettHJ"
-    },
-    "glasercg_azmon": {
-      "reason": "MIDI 生成に失敗（convert-ly 後も原典の構文・変数エラー）",
-      "url": "https://www.mutopiaproject.org/ftp/GlaserCG/azmon/azmon.ly",
-      "composer_dir": "GlaserCG"
-    },
-    "gossj_lauda_anima": {
-      "reason": "MIDI 生成に失敗（convert-ly 後も原典の構文・変数エラー）",
-      "url": "https://www.mutopiaproject.org/ftp/GossJ/lauda_anima/lauda_anima.ly",
-      "composer_dir": "GossJ"
-    },
-    "greatorexhw_gloria_patri_greatorex": {
-      "reason": "MIDI 生成に失敗（convert-ly 後も原典の構文・変数エラー）",
-      "url": "https://www.mutopiaproject.org/ftp/GreatorexHW/gloria_patri_greatorex/gloria_patri_greatorex.ly",
-      "composer_dir": "GreatorexHW"
-    },
-    "greiterm_old_113th": {
-      "reason": "MIDI 生成に失敗（convert-ly 後も原典の構文・変数エラー）",
-      "url": "https://www.mutopiaproject.org/ftp/GreiterM/old_113th/old_113th.ly",
-      "composer_dir": "GreiterM"
-    },
-    "haydnjm_lyons": {
-      "reason": "MIDI 生成に失敗（convert-ly 後も原典の構文・変数エラー）",
-      "url": "https://www.mutopiaproject.org/ftp/HaydnJM/lyons/lyons.ly",
-      "composer_dir": "HaydnJM"
-    },
-    "inallsj_fillmore": {
-      "reason": "MIDI 生成に失敗（convert-ly 後も原典の構文・変数エラー）",
-      "url": "https://www.mutopiaproject.org/ftp/InallsJ/fillmore/fillmore.ly",
-      "composer_dir": "InallsJ"
-    },
-    "judewh_galilee_jude": {
-      "reason": "MIDI 生成に失敗（convert-ly 後も原典の構文・変数エラー）",
-      "url": "https://www.mutopiaproject.org/ftp/JudeWH/galilee_jude/galilee_jude.ly",
-      "composer_dir": "JudeWH"
-    },
-    "knapppp_blessed_assurance": {
-      "reason": "MIDI 生成に失敗（convert-ly 後も原典の構文・変数エラー）",
-      "url": "https://www.mutopiaproject.org/ftp/KnappPP/blessed_assurance/blessed_assurance.ly",
-      "composer_dir": "KnappPP"
-    },
-    "kocherc_dix": {
-      "reason": "MIDI 生成に失敗（convert-ly 後も原典の構文・変数エラー）",
-      "url": "https://www.mutopiaproject.org/ftp/KocherC/dix/dix.ly",
-      "composer_dir": "KocherC"
-    },
-    "koenigjb_franconia": {
-      "reason": "MIDI 生成に失敗（convert-ly 後も原典の構文・変数エラー）",
-      "url": "https://www.mutopiaproject.org/ftp/KoenigJB/franconia/franconia.ly",
-      "composer_dir": "KoenigJB"
-    },
-    "lowryr_hanson_place": {
-      "reason": "MIDI 生成に失敗（convert-ly 後も原典の構文・変数エラー）",
-      "url": "https://www.mutopiaproject.org/ftp/LowryR/hanson_place/hanson_place.ly",
-      "composer_dir": "LowryR"
-    },
-    "mannah_angels_story": {
-      "reason": "MIDI 生成に失敗（convert-ly 後も原典の構文・変数エラー）",
-      "url": "https://www.mutopiaproject.org/ftp/MannAH/angels_story/angels_story.ly",
-      "composer_dir": "MannAH"
-    },
-    "marshsb_martyn": {
-      "reason": "MIDI 生成に失敗（convert-ly 後も原典の構文・変数エラー）",
-      "url": "https://www.mutopiaproject.org/ftp/MarshSB/martyn/martyn.ly",
-      "composer_dir": "MarshSB"
-    },
-    "messiterah_marion": {
-      "reason": "MIDI 生成に失敗（convert-ly 後も原典の構文・変数エラー）",
-      "url": "https://www.mutopiaproject.org/ftp/MessiterAH/marion/marion.ly",
-      "composer_dir": "MessiterAH"
-    },
-    "monkwh_eventide": {
-      "reason": "MIDI 生成に失敗（convert-ly 後も原典の構文・変数エラー）",
-      "url": "https://www.mutopiaproject.org/ftp/MonkWH/eventide/eventide.ly",
-      "composer_dir": "MonkWH"
-    },
-    "murrayjr_mueller": {
-      "reason": "MIDI 生成に失敗（convert-ly 後も原典の構文・変数エラー）",
-      "url": "https://www.mutopiaproject.org/ftp/MurrayJR/mueller/mueller.ly",
-      "composer_dir": "MurrayJR"
-    },
-    "peaceal_st_margaret_peace": {
-      "reason": "MIDI 生成に失敗（convert-ly 後も原典の構文・変数エラー）",
-      "url": "https://www.mutopiaproject.org/ftp/PeaceAL/st_margaret_peace/st_margaret_peace.ly",
-      "composer_dir": "PeaceAL"
-    },
-    "rednerlh_st_louis": {
-      "reason": "MIDI 生成に失敗（convert-ly 後も原典の構文・変数エラー）",
-      "url": "https://www.mutopiaproject.org/ftp/RednerLH/st_louis/st_louis.ly",
-      "composer_dir": "RednerLH"
-    },
-    "scottchf_openeyes": {
-      "reason": "MIDI 生成に失敗（convert-ly 後も原典の構文・変数エラー）",
-      "url": "https://www.mutopiaproject.org/ftp/ScottCHF/openeyes/openeyes.ly",
-      "composer_dir": "ScottCHF"
-    },
-    "sherwinwf_bread_of_life": {
-      "reason": "MIDI 生成に失敗（convert-ly 後も原典の構文・変数エラー）",
-      "url": "https://www.mutopiaproject.org/ftp/SherwinWF/bread_of_life/bread_of_life.ly",
-      "composer_dir": "SherwinWF"
-    },
-    "smartht_regent_square": {
-      "reason": "MIDI 生成に失敗（convert-ly 後も原典の構文・変数エラー）",
-      "url": "https://www.mutopiaproject.org/ftp/SmartHT/regent_square/regent_square.ly",
-      "composer_dir": "SmartHT"
-    },
-    "teschnerm_st_theodulph": {
-      "reason": "MIDI 生成に失敗（convert-ly 後も原典の構文・変数エラー）",
-      "url": "https://www.mutopiaproject.org/ftp/TeschnerM/st_theodulph/st_theodulph.ly",
-      "composer_dir": "TeschnerM"
-    },
-    "tiddemanm_ibstone": {
-      "reason": "MIDI 生成に失敗（convert-ly 後も原典の構文・変数エラー）",
-      "url": "https://www.mutopiaproject.org/ftp/TiddemanM/ibstone/ibstone.ly",
-      "composer_dir": "TiddemanM"
-    },
-    "tourjeele_wellesly": {
-      "reason": "MIDI 生成に失敗（convert-ly 後も原典の構文・変数エラー）",
-      "url": "https://www.mutopiaproject.org/ftp/TourjeeLE/wellesly/wellesly.ly",
-      "composer_dir": "TourjeeLE"
-    },
-    "williamsr_llanfair": {
-      "reason": "MIDI 生成に失敗（convert-ly 後も原典の構文・変数エラー）",
-      "url": "https://www.mutopiaproject.org/ftp/WilliamsR/llanfair/llanfair.ly",
-      "composer_dir": "WilliamsR"
-    },
-    "willisrs_carol": {
-      "reason": "MIDI 生成に失敗（convert-ly 後も原典の構文・変数エラー）",
-      "url": "https://www.mutopiaproject.org/ftp/WillisRS/carol/carol.ly",
-      "composer_dir": "WillisRS"
-    },
-    "wittcf_stuttgart": {
-      "reason": "MIDI 生成に失敗（convert-ly 後も原典の構文・変数エラー）",
-      "url": "https://www.mutopiaproject.org/ftp/WittCF/stuttgart/stuttgart.ly",
-      "composer_dir": "WittCF"
-    },
-    "wyethj_nettleton": {
-      "reason": "MIDI 生成に失敗（convert-ly 後も原典の構文・変数エラー）",
-      "url": "https://www.mutopiaproject.org/ftp/WyethJ/nettleton/nettleton.ly",
-      "composer_dir": "WyethJ"
-    },
     "adama_minuit_chretiens": {
-      "reason": "MIDI 生成に失敗（convert-ly 後も原典の構文・変数エラー）",
+      "reason": "体裁を除いても MIDI 生成に失敗",
       "url": "https://www.mutopiaproject.org/ftp/AdamA/minuit_chretiens/minuit_chretiens.ly",
       "composer_dir": "AdamA"
     },
-    "lutherm_ein_feste_burg": {
-      "reason": "MIDI 生成に失敗（convert-ly 後も原典の構文・変数エラー）",
-      "url": "https://www.mutopiaproject.org/ftp/LutherM/ein_feste_burg/ein_feste_burg.ly",
-      "composer_dir": "LutherM"
-    },
-    "wadejf_adeste_fideles": {
-      "reason": "MIDI 生成に失敗（convert-ly 後も原典の構文・変数エラー）",
-      "url": "https://www.mutopiaproject.org/ftp/WadeJF/adeste_fideles/adeste_fideles.ly",
-      "composer_dir": "WadeJF"
-    },
-    "bradburywb_bradbury": {
-      "reason": "MIDI 生成に失敗（convert-ly 後も原典の構文・変数エラー）",
-      "url": "https://www.mutopiaproject.org/ftp/BradburyWB/bradbury/bradbury.ly",
-      "composer_dir": "BradburyWB"
-    },
-    "bradburywb_he_leadeth_me": {
-      "reason": "MIDI 生成に失敗（convert-ly 後も原典の構文・変数エラー）",
-      "url": "https://www.mutopiaproject.org/ftp/BradburyWB/he_leadeth_me/he_leadeth_me.ly",
-      "composer_dir": "BradburyWB"
-    },
-    "dykesjb_melita": {
-      "reason": "MIDI 生成に失敗（convert-ly 後も原典の構文・変数エラー）",
-      "url": "https://www.mutopiaproject.org/ftp/DykesJB/melita/melita.ly",
-      "composer_dir": "DykesJB"
-    },
-    "dykesjb_nicaea": {
-      "reason": "MIDI 生成に失敗（convert-ly 後も原典の構文・変数エラー）",
-      "url": "https://www.mutopiaproject.org/ftp/DykesJB/nicaea/nicaea.ly",
-      "composer_dir": "DykesJB"
-    },
-    "dykesjb_st_agnes": {
-      "reason": "MIDI 生成に失敗（convert-ly 後も原典の構文・変数エラー）",
-      "url": "https://www.mutopiaproject.org/ftp/DykesJB/st_agnes/st_agnes.ly",
-      "composer_dir": "DykesJB"
-    },
-    "gruberfx_stille_nacht": {
-      "reason": "MIDI 生成に失敗（convert-ly 後も原典の構文・変数エラー）",
-      "url": "https://www.mutopiaproject.org/ftp/GruberFX/stille_nacht/stille_nacht.ly",
-      "composer_dir": "GruberFX"
-    },
-    "holstgt_cranham": {
-      "reason": "MIDI 生成に失敗（convert-ly 後も原典の構文・変数エラー）",
-      "url": "https://www.mutopiaproject.org/ftp/HolstGT/cranham/cranham.ly",
-      "composer_dir": "HolstGT"
-    },
-    "masonl_boylston": {
-      "reason": "MIDI 生成に失敗（convert-ly 後も原典の構文・変数エラー）",
-      "url": "https://www.mutopiaproject.org/ftp/MasonL/boylston/boylston.ly",
-      "composer_dir": "MasonL"
-    },
-    "masonl_olivet_mason": {
-      "reason": "MIDI 生成に失敗（convert-ly 後も原典の構文・変数エラー）",
-      "url": "https://www.mutopiaproject.org/ftp/MasonL/olivet_mason/olivet_mason.ly",
-      "composer_dir": "MasonL"
-    },
     "weckmannm_mwfan": {
-      "reason": "MIDI 生成に失敗（convert-ly 後も原典の構文・変数エラー）",
+      "reason": "体裁を除いても MIDI 生成に失敗",
       "url": "https://www.mutopiaproject.org/ftp/WeckmannM/MWfan/MWfan.ly",
       "composer_dir": "WeckmannM"
     },
-    "doanewh_i_am_thine_o_lord": {
-      "reason": "MIDI 生成に失敗（convert-ly 後も原典の構文・変数エラー）",
-      "url": "https://www.mutopiaproject.org/ftp/DoaneWH/i_am_Thine_o_Lord/i_am_Thine_o_Lord.ly",
-      "composer_dir": "DoaneWH"
-    },
-    "doanewh_more_love_to_thee_o_christ": {
-      "reason": "MIDI 生成に失敗（convert-ly 後も原典の構文・変数エラー）",
-      "url": "https://www.mutopiaproject.org/ftp/DoaneWH/more_love_to_Thee_o_Christ/more_love_to_Thee_o_Christ.ly",
-      "composer_dir": "DoaneWH"
-    },
-    "doanewh_to_god_be_the_glory": {
-      "reason": "MIDI 生成に失敗（convert-ly 後も原典の構文・変数エラー）",
-      "url": "https://www.mutopiaproject.org/ftp/DoaneWH/to_God_be_the_glory/to_God_be_the_glory.ly",
-      "composer_dir": "DoaneWH"
-    },
     "telemanngp_telemanngp_canons_sonate1": {
-      "reason": "MIDI 生成に失敗（convert-ly 後も原典の構文・変数エラー）",
+      "reason": "体裁を除いても MIDI 生成に失敗",
       "url": "https://www.mutopiaproject.org/ftp/TelemannGP/TelemannGP-canons-sonate1/TelemannGP-canons-sonate1.ly",
       "composer_dir": "TelemannGP"
     },
-    "mendelssohn_bartholdyf_consolation_mendelssohn": {
-      "reason": "MIDI 生成に失敗（convert-ly 後も原典のエラー）",
-      "url": "https://www.mutopiaproject.org/ftp/Mendelssohn-BartholdyF/consolation_mendelssohn/consolation_mendelssohn.ly",
-      "composer_dir": "Mendelssohn-BartholdyF"
-    },
-    "mendelssohn_bartholdyf_mendelssohn": {
-      "reason": "MIDI 生成に失敗（convert-ly 後も原典のエラー）",
-      "url": "https://www.mutopiaproject.org/ftp/Mendelssohn-BartholdyF/mendelssohn/mendelssohn.ly",
-      "composer_dir": "Mendelssohn-BartholdyF"
-    },
     "titelouzej_veni_creator_1er_verset": {
-      "reason": "MIDI 生成に失敗（convert-ly 後も原典のエラー）",
+      "reason": "体裁を除いても MIDI 生成に失敗",
       "url": "https://www.mutopiaproject.org/ftp/TitelouzeJ/Veni_Creator-1er_verset/Veni_Creator-1er_verset.ly",
       "composer_dir": "TitelouzeJ"
     },
-    "anonymous_ellacombe": {
-      "reason": "MIDI 生成に失敗（convert-ly 後も原典のエラー）",
-      "url": "https://www.mutopiaproject.org/ftp/Anonymous/ellacombe/ellacombe.ly",
-      "composer_dir": "Anonymous"
-    },
-    "anonymous_es_ist_ein_ros": {
-      "reason": "MIDI 生成に失敗（convert-ly 後も原典のエラー）",
-      "url": "https://www.mutopiaproject.org/ftp/Anonymous/es_ist_ein_ros/es_ist_ein_ros.ly",
-      "composer_dir": "Anonymous"
-    },
-    "anonymous_lobe_den_herren": {
-      "reason": "MIDI 生成に失敗（convert-ly 後も原典のエラー）",
-      "url": "https://www.mutopiaproject.org/ftp/Anonymous/lobe_den_Herren/lobe_den_Herren.ly",
-      "composer_dir": "Anonymous"
-    },
-    "handelgf_antioch": {
-      "reason": "MIDI 生成に失敗（convert-ly 後も原典のエラー）",
-      "url": "https://www.mutopiaproject.org/ftp/HandelGF/antioch/antioch.ly",
-      "composer_dir": "HandelGF"
-    },
-    "traditional_crusaders_hymn": {
-      "reason": "MIDI 生成に失敗（convert-ly 後も原典のエラー）",
-      "url": "https://www.mutopiaproject.org/ftp/Traditional/crusaders_hymn/crusaders_hymn.ly",
-      "composer_dir": "Traditional"
-    },
-    "traditional_st_denio": {
-      "reason": "MIDI 生成に失敗（convert-ly 後も原典のエラー）",
-      "url": "https://www.mutopiaproject.org/ftp/Traditional/st_denio/st_denio.ly",
-      "composer_dir": "Traditional"
-    },
-    "traditional_terra_beata": {
-      "reason": "MIDI 生成に失敗（convert-ly 後も原典のエラー）",
-      "url": "https://www.mutopiaproject.org/ftp/Traditional/terra_beata/terra_beata.ly",
-      "composer_dir": "Traditional"
-    },
-    "traditional_tryggare_kan_ingen_vara": {
-      "reason": "MIDI 生成に失敗（convert-ly 後も原典のエラー）",
-      "url": "https://www.mutopiaproject.org/ftp/Traditional/tryggare_kan_ingen_vara/tryggare_kan_ingen_vara.ly",
-      "composer_dir": "Traditional"
-    },
     "telemanngp_telemanngp_canons_sonate2": {
-      "reason": "MIDI 生成に失敗（convert-ly 後も原典のエラー）",
+      "reason": "体裁を除いても MIDI 生成に失敗",
       "url": "https://www.mutopiaproject.org/ftp/TelemannGP/TelemannGP-canons-sonate2/TelemannGP-canons-sonate2.ly",
       "composer_dir": "TelemannGP"
     }
