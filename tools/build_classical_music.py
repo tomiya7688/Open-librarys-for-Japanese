@@ -452,6 +452,45 @@ def write_attribution(data):
     return path
 
 
+# {"責務":{"write_readme":"manifest の生成済み作品から、一覧 README の表だけを作り直す"},
+#  "処理":["生成済みの作品を manifest の順（採点の高い順）に並べる","権利区分を license_code または license の文言から求める","表の行を作り、一覧の節だけを差し替える"],
+#  "引数":{"data":"manifest 全体の辞書"},
+#  "戻り値":{"path":"書き換えた README のパス"},
+#  "エラー":{"ValueError":"README に「## 一覧」「## 使い方」の節が見つからない"},
+#  "副作用":{"README":"一覧の節を書き換える（それ以外の節は変えない）"},
+#  "補足":["採点が無い作品は採点の欄に「-」を書く"]}
+def write_readme(data):
+    path = DATA_DIR / "README.md"
+    works = [w for w in data["works"] if (DATA_DIR / w["output"]["midi"]).exists()]
+    rows = [
+        "| 作品ID | 作品 | 作曲者 | 権利 | 採点（平均） | 形式 |",
+        "| --- | --- | --- | --- | --- | --- |",
+    ]
+    for w in works:
+        source = w.get("source", {})
+        # 権利区分: 新しい記録は license_code を持ち、古い記録は文言から引き当てる
+        # 文言には原典の版などの注記が続くことがあるため、標準文言を含むかで引き当てる
+        rights = source.get("license_code") or next(
+            (code for code, text in LICENSE_TEXT.items() if text in source.get("license", "")), "不明"
+        )
+        score = w.get("aesthetics_mean")
+        score_text = str(round(score, 3)) if isinstance(score, (int, float)) else "-"
+        # 作品名の後ろに opus（作品番号や年代）があれば括弧で添える
+        title = f"{w['title']}（{w['opus']}）" if w.get("opus") else w["title"]
+        rows.append(
+            f"| {w['id']} | {title} | {w['composer']}（没 {w['composer_death_year']}） "
+            f"| {rights} | {score_text} | MIDI |"
+        )
+    text = path.read_text(encoding="utf-8")
+    # 一覧の節（見出しから次の見出しまで）だけを差し替える
+    pattern = re.compile(r"(## 一覧\n\n).*?(\n## 使い方)", re.DOTALL)
+    if not pattern.search(text):
+        raise ValueError("README に「## 一覧」の節が見つかりません")
+    text = pattern.sub(lambda m: m.group(1) + "\n".join(rows) + "\n" + m.group(2), text, count=1)
+    path.write_text(text, encoding="utf-8")
+    return path
+
+
 # {"責務":{"main":"コマンドライン引数を解釈し、対象作品をビルドまたは検査する"},
 #  "処理":["引数を解析する","manifest を読む","対象作品を選ぶ","--check なら検査だけ行う","そうでなければ作品ごとにビルドする"],
 #  "引数":{},
@@ -463,6 +502,7 @@ def main():
     parser.add_argument("--check", action="store_true", help="生成せず manifest だけを検査する")
     parser.add_argument("--discover", type=int, default=0, help="Mutopia から作品を探して manifest に追加する件数")
     parser.add_argument("--attribution", action="store_true", help="帰属表示（ATTRIBUTION.md）だけを生成する")
+    parser.add_argument("--readme", action="store_true", help="一覧 README の表だけを作り直す")
     parser.add_argument("--retry-failed", action="store_true", help="失敗記録の作品を取り直して、体裁を除いて再ビルドする")
     args = parser.parse_args()
 
@@ -475,6 +515,12 @@ def main():
     # 帰属表示の生成だけを行う
     if args.attribution:
         path = write_attribution(data)
+        print(f"生成: {path.relative_to(REPO_ROOT)}")
+        return 0
+
+    # 一覧 README の表だけを作り直す
+    if args.readme:
+        path = write_readme(data)
         print(f"生成: {path.relative_to(REPO_ROOT)}")
         return 0
 

@@ -166,6 +166,8 @@ LilyPond（`lilypond` コマンド）が必要です。
 ```bash
 python3 tools/build_classical_music.py --check               # manifest の検査
 python3 tools/build_classical_music.py --work bwv846_prelude1  # 作品を1件生成
+python3 tools/build_classical_music.py --readme                # この一覧の表を作り直す
+python3 tools/build_classical_music.py --attribution          # 帰属表示を作り直す
 ```
 
 ## 注意
