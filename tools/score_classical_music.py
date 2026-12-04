@@ -95,6 +95,21 @@ def score_wavs(items, work_dir):
     return scores
 
 
+# {"責務":{"summarize_aesthetics":"採点済みの作品に並べ替え用の平均を付け、採点の高い順に並べる"},
+#  "処理":["各作品の CE・CU・PQ の平均を aesthetics_mean に記録する","aesthetics_mean の高い順に作品を並べる（採点が無い作品は後ろ）"],
+#  "引数":{"data":"manifest 全体の辞書"},
+#  "戻り値":{"data":"同じ辞書（作品の並び順と aesthetics_mean を更新済み）"},
+#  "副作用":{"data":"作品の aesthetics_mean を追加し、works を並べ替える"},
+#  "補足":["PC は制作の複雑さの指標なので平均に含めない"]}
+def summarize_aesthetics(data):
+    for work in data["works"]:
+        scores = work.get("aesthetics")
+        if scores:
+            work["aesthetics_mean"] = round((scores["CE"] + scores["CU"] + scores["PQ"]) / 3, 3)
+    data["works"].sort(key=lambda w: w.get("aesthetics_mean", -1), reverse=True)
+    return data
+
+
 # {"責務":{"main":"収録済みの MIDI を採点し、manifest に結果を記録する"},
 #  "処理":["manifest を読む","各作品を WAV に変換する","WAV を採点する","結果を manifest に保存する"],
 #  "引数":{},
@@ -102,9 +117,15 @@ def score_wavs(items, work_dir):
 def main():
     parser = argparse.ArgumentParser(description="収録済みの演奏データを音声評価モデルで採点します。")
     parser.add_argument("--work-dir", default=None, help="一時ファイルの置き場所")
+    parser.add_argument("--summary-only", action="store_true", help="採点せず、既存の採点から平均と並び順だけを作り直す")
     args = parser.parse_args()
 
     data = json.loads(MANIFEST_PATH.read_text(encoding="utf-8"))
+    if args.summary_only:
+        summarize_aesthetics(data)
+        MANIFEST_PATH.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        print(f"並び順を更新: {len(data['works'])} 件")
+        return 0
     work_dir = Path(args.work_dir) if args.work_dir else Path(tempfile.mkdtemp(prefix="aesthetics_"))
     work_dir.mkdir(parents=True, exist_ok=True)
 
@@ -128,12 +149,7 @@ def main():
         keys = ("CE", "CU", "PC", "PQ")
         work["aesthetics"] = {k: round(sum(r[k] for r in results) / len(results), 3) for k in keys}
         work["aesthetics"]["segments"] = len(results)
-        # 並べ替えに使う平均（CE・CU・PQ の平均。PC は複雑さの指標なので含めない）
-        work["aesthetics_mean"] = round(
-            sum(work["aesthetics"][k] for k in ("CE", "CU", "PQ")) / 3, 3
-        )
-    # 採点の高い順に並べ、採点が無い作品は後ろに回す
-    data["works"].sort(key=lambda w: w.get("aesthetics_mean", -1), reverse=True)
+    summarize_aesthetics(data)
     MANIFEST_PATH.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"採点: {len(segment_scores)} 件（区間 {len(items)} 件）")
     return 0

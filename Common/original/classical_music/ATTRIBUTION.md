@@ -17,6 +17,7 @@
 | bishophr_homeshome | Home, Sweet Home | Sir Henry Rowley Bishop | PD | https://www.mutopiaproject.org/ftp/BishopHR/homeshome/homeshome.ly |
 | kiallmarkgf_oakbucket | The Old Oaken Bucket（1826） | George F. Kiallmark | PD | https://www.mutopiaproject.org/ftp/KiallmarkGF/oakbucket/oakbucket.ly |
 | galileiv_saltarello | Saltarello | Vincenzo Galilei | PD | https://www.mutopiaproject.org/ftp/GalileiV/saltarello/saltarello.ly |
+| telemanngp_telemanngp_canons_sonate1 | Première sonate en duo | Georg Philipp Telemann | PD | https://www.mutopiaproject.org/ftp/TelemannGP/TelemannGP-canons-sonate1/TelemannGP-canons-sonate1.ly |
 | turpint_turpinhar | THE HARLEM RAG. | Tom Turpin | PD | https://www.mutopiaproject.org/ftp/TurpinT/turpinhar/turpinhar.ly |
 | pleyelij_pleyel_menuett | Menuett | Ignaz Joseph Pleyel | PD | https://www.mutopiaproject.org/ftp/PleyelIJ/pleyel-menuett/pleyel-menuett.ly |
 | mercadantes_nelseggioplacido | NEL SEGGIO PLACIDO（From Opera Andronico (1821)） | Saverio MERCADANTE | PD | https://www.mutopiaproject.org/ftp/MercadanteS/NelSeggioPlacido/NelSeggioPlacido.ly |
@@ -27,6 +28,7 @@
 | muellerae_muller_siciliano | Siciliano | August Eberhardt Müller | PD | https://www.mutopiaproject.org/ftp/MuellerAE/muller-siciliano/muller-siciliano.ly |
 | abtf_swallows | When the Swallows Homeward Fly（c. 1846） | Franz Abt | PD | https://www.mutopiaproject.org/ftp/AbtF/swallows/swallows.ly |
 | claribel_oldsong | I Cannot Sing the Old Songs | Claribel | PD | https://www.mutopiaproject.org/ftp/Claribel/oldsong/oldsong.ly |
+| telemanngp_telemanngp_canons_sonate2 | Seconde sonate en duo | Georg Philipp Telemann | PD | https://www.mutopiaproject.org/ftp/TelemannGP/TelemannGP-canons-sonate2/TelemannGP-canons-sonate2.ly |
 | ellorj_diadem | Diadem | J. Ellor | PD | https://www.mutopiaproject.org/ftp/EllorJ/diadem/diadem.ly |
 | mooret_lrose | The Last Rose of Summer | Thomas Moore | PD | https://www.mutopiaproject.org/ftp/MooreT/lrose/lrose.ly |
 | bachjs_nun_komm_28 | 28. Nun komm, der Heiden Heiland. | arr. and harm. J.S. Bach | PD | https://www.mutopiaproject.org/ftp/BachJS/Nun_komm.28/Nun_komm.28.ly |

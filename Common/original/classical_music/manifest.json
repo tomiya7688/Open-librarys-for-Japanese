@@ -467,6 +467,38 @@
       "aesthetics_mean": 7.611
     },
     {
+      "id": "telemanngp_telemanngp_canons_sonate1",
+      "title": "Première sonate en duo",
+      "opus": "",
+      "composer": "Georg Philipp Telemann",
+      "composer_death_year": 1767,
+      "source": {
+        "url": "https://www.mutopiaproject.org/ftp/TelemannGP/TelemannGP-canons-sonate1/TelemannGP-canons-sonate1.ly",
+        "composer_dir": "TelemannGP",
+        "sha256": "3ed9a50844764f92b74d4f8717ff585cf63b0880fa84d752f6abf5f613d99367",
+        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
+        "license_code": "PD",
+        "site": "Mutopia Project",
+        "normalized": [
+          "convert-ly で古い記法を変換（LilyPond 2.24 系）",
+          "\\score ごとの MIDI 3 件を番号順に連結（telemanngp_telemanngp_canons_sonate1-2.mid, telemanngp_telemanngp_canons_sonate1-2-1.mid, telemanngp_telemanngp_canons_sonate1-2-2.mid）"
+        ]
+      },
+      "output": {
+        "midi": "telemanngp_telemanngp_canons_sonate1/telemanngp_telemanngp_canons_sonate1.mid",
+        "tool": "LilyPond（MIDI 出力）"
+      },
+      "generated_on": "2026-12-04",
+      "aesthetics": {
+        "CE": 7.198,
+        "CU": 7.891,
+        "PC": 3.606,
+        "PQ": 7.724,
+        "segments": 4
+      },
+      "aesthetics_mean": 7.604
+    },
+    {
       "id": "turpint_turpinhar",
       "title": "THE HARLEM RAG.",
       "opus": "",
@@ -807,6 +839,38 @@
         "segments": 1
       },
       "aesthetics_mean": 7.484
+    },
+    {
+      "id": "telemanngp_telemanngp_canons_sonate2",
+      "title": "Seconde sonate en duo",
+      "opus": "",
+      "composer": "Georg Philipp Telemann",
+      "composer_death_year": 1767,
+      "source": {
+        "url": "https://www.mutopiaproject.org/ftp/TelemannGP/TelemannGP-canons-sonate2/TelemannGP-canons-sonate2.ly",
+        "composer_dir": "TelemannGP",
+        "sha256": "279db9c86c47f22217f318db121b6dcbbd90ca66f0edcd860e3fd20b0e22a14f",
+        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
+        "license_code": "PD",
+        "site": "Mutopia Project",
+        "normalized": [
+          "convert-ly で古い記法を変換（LilyPond 2.24 系）",
+          "\\score ごとの MIDI 3 件を番号順に連結（telemanngp_telemanngp_canons_sonate2-2.mid, telemanngp_telemanngp_canons_sonate2-2-1.mid, telemanngp_telemanngp_canons_sonate2-2-2.mid）"
+        ]
+      },
+      "output": {
+        "midi": "telemanngp_telemanngp_canons_sonate2/telemanngp_telemanngp_canons_sonate2.mid",
+        "tool": "LilyPond（MIDI 出力）"
+      },
+      "generated_on": "2026-12-04",
+      "aesthetics": {
+        "CE": 6.985,
+        "CU": 7.799,
+        "PC": 3.319,
+        "PQ": 7.658,
+        "segments": 5
+      },
+      "aesthetics_mean": 7.481
     },
     {
       "id": "ellorj_diadem",
@@ -4389,54 +4453,6 @@
         "segments": 1
       },
       "aesthetics_mean": 5.614
-    },
-    {
-      "id": "telemanngp_telemanngp_canons_sonate1",
-      "title": "Première sonate en duo",
-      "opus": "",
-      "composer": "Georg Philipp Telemann",
-      "composer_death_year": 1767,
-      "source": {
-        "url": "https://www.mutopiaproject.org/ftp/TelemannGP/TelemannGP-canons-sonate1/TelemannGP-canons-sonate1.ly",
-        "composer_dir": "TelemannGP",
-        "sha256": "3ed9a50844764f92b74d4f8717ff585cf63b0880fa84d752f6abf5f613d99367",
-        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
-        "license_code": "PD",
-        "site": "Mutopia Project",
-        "normalized": [
-          "convert-ly で古い記法を変換（LilyPond 2.24 系）",
-          "\\score ごとの MIDI 3 件を番号順に連結（telemanngp_telemanngp_canons_sonate1-2.mid, telemanngp_telemanngp_canons_sonate1-2-1.mid, telemanngp_telemanngp_canons_sonate1-2-2.mid）"
-        ]
-      },
-      "output": {
-        "midi": "telemanngp_telemanngp_canons_sonate1/telemanngp_telemanngp_canons_sonate1.mid",
-        "tool": "LilyPond（MIDI 出力）"
-      },
-      "generated_on": "2026-12-04"
-    },
-    {
-      "id": "telemanngp_telemanngp_canons_sonate2",
-      "title": "Seconde sonate en duo",
-      "opus": "",
-      "composer": "Georg Philipp Telemann",
-      "composer_death_year": 1767,
-      "source": {
-        "url": "https://www.mutopiaproject.org/ftp/TelemannGP/TelemannGP-canons-sonate2/TelemannGP-canons-sonate2.ly",
-        "composer_dir": "TelemannGP",
-        "sha256": "279db9c86c47f22217f318db121b6dcbbd90ca66f0edcd860e3fd20b0e22a14f",
-        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
-        "license_code": "PD",
-        "site": "Mutopia Project",
-        "normalized": [
-          "convert-ly で古い記法を変換（LilyPond 2.24 系）",
-          "\\score ごとの MIDI 3 件を番号順に連結（telemanngp_telemanngp_canons_sonate2-2.mid, telemanngp_telemanngp_canons_sonate2-2-1.mid, telemanngp_telemanngp_canons_sonate2-2-2.mid）"
-        ]
-      },
-      "output": {
-        "midi": "telemanngp_telemanngp_canons_sonate2/telemanngp_telemanngp_canons_sonate2.mid",
-        "tool": "LilyPond（MIDI 出力）"
-      },
-      "generated_on": "2026-12-04"
     }
   ],
   "failed": {

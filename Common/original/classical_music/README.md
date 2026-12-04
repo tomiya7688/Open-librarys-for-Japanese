@@ -26,6 +26,7 @@
 | bishophr_homeshome | Home, Sweet Home | Sir Henry Rowley Bishop（没 1855） | PD | 7.615 | MIDI |
 | kiallmarkgf_oakbucket | The Old Oaken Bucket（1826） | George F. Kiallmark（没 1887） | PD | 7.612 | MIDI |
 | galileiv_saltarello | Saltarello | Vincenzo Galilei（没 1591） | PD | 7.611 | MIDI |
+| telemanngp_telemanngp_canons_sonate1 | Première sonate en duo | Georg Philipp Telemann（没 1767） | PD | 7.604 | MIDI |
 | turpint_turpinhar | THE HARLEM RAG. | Tom Turpin（没 1922） | PD | 7.6 | MIDI |
 | pleyelij_pleyel_menuett | Menuett | Ignaz Joseph Pleyel（没 1831） | PD | 7.597 | MIDI |
 | mercadantes_nelseggioplacido | NEL SEGGIO PLACIDO（From Opera Andronico (1821)） | Saverio MERCADANTE（没 1870） | PD | 7.568 | MIDI |
@@ -36,6 +37,7 @@
 | muellerae_muller_siciliano | Siciliano | August Eberhardt Müller（没 1817） | PD | 7.485 | MIDI |
 | abtf_swallows | When the Swallows Homeward Fly（c. 1846） | Franz Abt（没 1885） | PD | 7.484 | MIDI |
 | claribel_oldsong | I Cannot Sing the Old Songs | Claribel（没 1869） | PD | 7.484 | MIDI |
+| telemanngp_telemanngp_canons_sonate2 | Seconde sonate en duo | Georg Philipp Telemann（没 1767） | PD | 7.481 | MIDI |
 | ellorj_diadem | Diadem | J. Ellor（没 1899） | PD | 7.462 | MIDI |
 | mooret_lrose | The Last Rose of Summer | Thomas Moore（没 1833） | PD | 7.409 | MIDI |
 | bachjs_nun_komm_28 | 28. Nun komm, der Heiden Heiland. | arr. and harm. J.S. Bach（没 1750） | PD | 7.404 | MIDI |
