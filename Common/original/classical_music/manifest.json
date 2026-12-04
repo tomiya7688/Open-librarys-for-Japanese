@@ -4393,32 +4393,32 @@
   ],
   "failed": {
     "emmettdd_bmh": {
-      "reason": "体裁を除いても MIDI 生成に失敗",
+      "reason": "convert-ly に失敗しました:",
       "url": "https://www.mutopiaproject.org/ftp/EmmettDD/bmh/bmh.ly",
       "composer_dir": "EmmettDD"
     },
     "adama_minuit_chretiens": {
-      "reason": "体裁を除いても MIDI 生成に失敗",
+      "reason": "MIDI の生成に失敗しました:",
       "url": "https://www.mutopiaproject.org/ftp/AdamA/minuit_chretiens/minuit_chretiens.ly",
       "composer_dir": "AdamA"
     },
     "weckmannm_mwfan": {
-      "reason": "体裁を除いても MIDI 生成に失敗",
+      "reason": "MIDI の生成に失敗しました:",
       "url": "https://www.mutopiaproject.org/ftp/WeckmannM/MWfan/MWfan.ly",
       "composer_dir": "WeckmannM"
     },
     "telemanngp_telemanngp_canons_sonate1": {
-      "reason": "体裁を除いても MIDI 生成に失敗",
+      "reason": "\\score が複数あり MIDI が 3 件できた（結合規則は未定）: telemanngp_telemanngp_canons_sonate1-2-1.mid, telemanngp_telemanngp_canons_sonate1-2-2.mid, telemanngp_telemanngp_canons_sonate1-2.mid",
       "url": "https://www.mutopiaproject.org/ftp/TelemannGP/TelemannGP-canons-sonate1/TelemannGP-canons-sonate1.ly",
       "composer_dir": "TelemannGP"
     },
     "titelouzej_veni_creator_1er_verset": {
-      "reason": "体裁を除いても MIDI 生成に失敗",
+      "reason": "MIDI の生成に失敗しました:",
       "url": "https://www.mutopiaproject.org/ftp/TitelouzeJ/Veni_Creator-1er_verset/Veni_Creator-1er_verset.ly",
       "composer_dir": "TitelouzeJ"
     },
     "telemanngp_telemanngp_canons_sonate2": {
-      "reason": "体裁を除いても MIDI 生成に失敗",
+      "reason": "\\score が複数あり MIDI が 3 件できた（結合規則は未定）: telemanngp_telemanngp_canons_sonate2-2-1.mid, telemanngp_telemanngp_canons_sonate2-2-2.mid, telemanngp_telemanngp_canons_sonate2-2.mid",
       "url": "https://www.mutopiaproject.org/ftp/TelemannGP/TelemannGP-canons-sonate2/TelemannGP-canons-sonate2.ly",
       "composer_dir": "TelemannGP"
     }

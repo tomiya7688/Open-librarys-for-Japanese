@@ -164,7 +164,7 @@ def strip_layout_blocks(text):
 #  "処理":["lilypond を -dno-print-pages -dmidi-extension=mid で実行する","生成された .mid のパスを返す"],
 #  "引数":{"source":"原典の .ly のパス","out_prefix":"出力のファイル名（拡張子を除く）"},
 #  "戻り値":{"midi_path":"生成された MIDI のパス"},
-#  "エラー":{"RuntimeError":"lilypond の実行に失敗、または MIDI が生成されない"},
+#  "エラー":{"RuntimeError":"lilypond の実行に失敗、MIDI が生成されない、または \\score が複数で MIDI が複数できた（結合規則は未定のため失敗扱い）"},
 #  "副作用":{"out_prefix":"MIDI を作成する（PDF は作らない）"}}
 def render_midi(source, out_prefix):
     # LilyPond がインストールされているか確認する
@@ -179,7 +179,16 @@ def render_midi(source, out_prefix):
         str(source),
     ]
     result = subprocess.run(cmd, capture_output=True, text=True, check=False)
+    prefix = Path(out_prefix)
     midi_path = Path(f"{out_prefix}.mid")
+    # \score が複数あると「<prefix>-2.mid」のように番号付きの MIDI が複数できる。
+    # どれが全曲か決められないため、結合せず失敗として記録する
+    numbered = sorted(
+        p.name for p in prefix.parent.glob(f"{prefix.name}-*.mid")
+        if re.fullmatch(re.escape(prefix.name) + r"-[\d-]+\.mid", p.name)
+    )
+    if numbered:
+        raise RuntimeError(f"\\score が複数あり MIDI が {len(numbered)} 件できた（結合規則は未定）: {', '.join(numbered)}")
     if result.returncode != 0 or not midi_path.exists():
         raise RuntimeError(f"MIDI の生成に失敗しました:\n{result.stderr[-2000:]}")
     return midi_path
@@ -528,6 +537,12 @@ def main():
                 "composer_dir": work.get("source", {}).get("composer_dir", ""),
             }
             print(f"失敗: {work.get('id', '?')}: {error}", file=sys.stderr)
+    # 成果物が無い作品は作品一覧から外し、失敗記録だけに残す（再試行で一覧へ戻った作品の重複を防ぐ）
+    failed_ids = set(data.get("failed", {}))
+    data["works"] = [
+        w for w in data["works"]
+        if not (w.get("id") in failed_ids and not (DATA_DIR / w["output"]["midi"]).exists())
+    ]
     # 生成日を含めて manifest を保存する
     save_manifest_data(data)
     return 1 if failed else 0
