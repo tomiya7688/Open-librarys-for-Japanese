@@ -4389,6 +4389,54 @@
         "segments": 1
       },
       "aesthetics_mean": 5.614
+    },
+    {
+      "id": "telemanngp_telemanngp_canons_sonate1",
+      "title": "Première sonate en duo",
+      "opus": "",
+      "composer": "Georg Philipp Telemann",
+      "composer_death_year": 1767,
+      "source": {
+        "url": "https://www.mutopiaproject.org/ftp/TelemannGP/TelemannGP-canons-sonate1/TelemannGP-canons-sonate1.ly",
+        "composer_dir": "TelemannGP",
+        "sha256": "3ed9a50844764f92b74d4f8717ff585cf63b0880fa84d752f6abf5f613d99367",
+        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
+        "license_code": "PD",
+        "site": "Mutopia Project",
+        "normalized": [
+          "convert-ly で古い記法を変換（LilyPond 2.24 系）",
+          "\\score ごとの MIDI 3 件を番号順に連結（telemanngp_telemanngp_canons_sonate1-2.mid, telemanngp_telemanngp_canons_sonate1-2-1.mid, telemanngp_telemanngp_canons_sonate1-2-2.mid）"
+        ]
+      },
+      "output": {
+        "midi": "telemanngp_telemanngp_canons_sonate1/telemanngp_telemanngp_canons_sonate1.mid",
+        "tool": "LilyPond（MIDI 出力）"
+      },
+      "generated_on": "2026-12-04"
+    },
+    {
+      "id": "telemanngp_telemanngp_canons_sonate2",
+      "title": "Seconde sonate en duo",
+      "opus": "",
+      "composer": "Georg Philipp Telemann",
+      "composer_death_year": 1767,
+      "source": {
+        "url": "https://www.mutopiaproject.org/ftp/TelemannGP/TelemannGP-canons-sonate2/TelemannGP-canons-sonate2.ly",
+        "composer_dir": "TelemannGP",
+        "sha256": "279db9c86c47f22217f318db121b6dcbbd90ca66f0edcd860e3fd20b0e22a14f",
+        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
+        "license_code": "PD",
+        "site": "Mutopia Project",
+        "normalized": [
+          "convert-ly で古い記法を変換（LilyPond 2.24 系）",
+          "\\score ごとの MIDI 3 件を番号順に連結（telemanngp_telemanngp_canons_sonate2-2.mid, telemanngp_telemanngp_canons_sonate2-2-1.mid, telemanngp_telemanngp_canons_sonate2-2-2.mid）"
+        ]
+      },
+      "output": {
+        "midi": "telemanngp_telemanngp_canons_sonate2/telemanngp_telemanngp_canons_sonate2.mid",
+        "tool": "LilyPond（MIDI 出力）"
+      },
+      "generated_on": "2026-12-04"
     }
   ],
   "failed": {
@@ -4407,20 +4455,10 @@
       "url": "https://www.mutopiaproject.org/ftp/WeckmannM/MWfan/MWfan.ly",
       "composer_dir": "WeckmannM"
     },
-    "telemanngp_telemanngp_canons_sonate1": {
-      "reason": "\\score が複数あり MIDI が 3 件できた（結合規則は未定）: telemanngp_telemanngp_canons_sonate1-2-1.mid, telemanngp_telemanngp_canons_sonate1-2-2.mid, telemanngp_telemanngp_canons_sonate1-2.mid",
-      "url": "https://www.mutopiaproject.org/ftp/TelemannGP/TelemannGP-canons-sonate1/TelemannGP-canons-sonate1.ly",
-      "composer_dir": "TelemannGP"
-    },
     "titelouzej_veni_creator_1er_verset": {
       "reason": "MIDI の生成に失敗しました:",
       "url": "https://www.mutopiaproject.org/ftp/TitelouzeJ/Veni_Creator-1er_verset/Veni_Creator-1er_verset.ly",
       "composer_dir": "TitelouzeJ"
-    },
-    "telemanngp_telemanngp_canons_sonate2": {
-      "reason": "\\score が複数あり MIDI が 3 件できた（結合規則は未定）: telemanngp_telemanngp_canons_sonate2-2-1.mid, telemanngp_telemanngp_canons_sonate2-2-2.mid, telemanngp_telemanngp_canons_sonate2-2.mid",
-      "url": "https://www.mutopiaproject.org/ftp/TelemannGP/TelemannGP-canons-sonate2/TelemannGP-canons-sonate2.ly",
-      "composer_dir": "TelemannGP"
     }
   },
   "quality_note": "音声評価モデル（Meta Audiobox Aesthetics, CC-BY-4.0）の推定。60秒ごとの区間を平均。CE・CU・PQ の平均で並べ替え。良し悪しを保証しない。General MIDI 音源で生成"

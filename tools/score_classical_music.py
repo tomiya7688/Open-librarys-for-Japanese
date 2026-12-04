@@ -128,6 +128,12 @@ def main():
         keys = ("CE", "CU", "PC", "PQ")
         work["aesthetics"] = {k: round(sum(r[k] for r in results) / len(results), 3) for k in keys}
         work["aesthetics"]["segments"] = len(results)
+        # 並べ替えに使う平均（CE・CU・PQ の平均。PC は複雑さの指標なので含めない）
+        work["aesthetics_mean"] = round(
+            sum(work["aesthetics"][k] for k in ("CE", "CU", "PQ")) / 3, 3
+        )
+    # 採点の高い順に並べ、採点が無い作品は後ろに回す
+    data["works"].sort(key=lambda w: w.get("aesthetics_mean", -1), reverse=True)
     MANIFEST_PATH.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"採点: {len(segment_scores)} 件（区間 {len(items)} 件）")
     return 0

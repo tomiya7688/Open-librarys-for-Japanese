@@ -160,12 +160,51 @@ def strip_layout_blocks(text):
     return text, count
 
 
+# {"責務":{"merge_midi":"番号順に並んだ複数の MIDI を、時間順に連結して1つの MIDI にする"},
+#  "処理":["各 MIDI の全トラックを絶対時刻のイベントに変換する","前の曲の終わりから次の曲を続けて配置する","トラックごとに時刻順へ並べ直して保存する"],
+#  "引数":{"paths":"連結する MIDI のパスの配列（順番どおりに連結する）","out":"出力する MIDI のパス"},
+#  "戻り値":{"out":"出力した MIDI のパス"},
+#  "エラー":{"RuntimeError":"分解能やトラック数が違い、連結できない"},
+#  "副作用":{"out":"MIDI ファイルを作成する"},
+#  "補足":["LilyPond は同じ分解能・同じトラック構成で出力するため、その前提で連結する","各曲の終わりには余白を入れない"]}
+def merge_midi(paths, out):
+    import mido
+    files = [mido.MidiFile(str(p)) for p in paths]
+    # 分解能とトラック数が揃っていなければ、時刻を正しく連結できない
+    if len({f.ticks_per_beat for f in files}) != 1 or len({len(f.tracks) for f in files}) != 1:
+        raise RuntimeError("MIDI の分解能またはトラック数が揃わず、連結できません")
+    merged = mido.MidiFile(type=1, ticks_per_beat=files[0].ticks_per_beat)
+    # 各曲の長さ（最も長いトラックの合計）を求める
+    lengths = [max(sum(m.time for m in track) for track in f.tracks) for f in files]
+    for index in range(len(files[0].tracks)):
+        events = []
+        offset = 0
+        for f, length in zip(files, lengths):
+            now = 0
+            for msg in f.tracks[index]:
+                now += msg.time
+                # 各曲の終端マーカーは、連結後には不要なので除く
+                if msg.type != "end_of_track":
+                    events.append((offset + now, msg))
+            offset += length
+        # 時刻順に並べ直し、差分の時間に戻す（同時刻は入力の順を保つ）
+        track = mido.MidiTrack()
+        previous = 0
+        for when, msg in sorted(events, key=lambda e: e[0]):
+            track.append(msg.copy(time=when - previous))
+            previous = when
+        track.append(mido.MetaMessage("end_of_track", time=0))
+        merged.tracks.append(track)
+    merged.save(str(out))
+    return out
+
+
 # {"責務":{"render_midi":"LilyPond で原典から MIDI を生成する"},
-#  "処理":["lilypond を -dno-print-pages -dmidi-extension=mid で実行する","生成された .mid のパスを返す"],
+#  "処理":["lilypond を -dno-print-pages -dmidi-extension=mid で実行する","\\score ごとの番号付き MIDI があれば番号順に連結する","生成された .mid のパスを返す"],
 #  "引数":{"source":"原典の .ly のパス","out_prefix":"出力のファイル名（拡張子を除く）"},
-#  "戻り値":{"midi_path":"生成された MIDI のパス"},
-#  "エラー":{"RuntimeError":"lilypond の実行に失敗、MIDI が生成されない、または \\score が複数で MIDI が複数できた（結合規則は未定のため失敗扱い）"},
-#  "副作用":{"out_prefix":"MIDI を作成する（PDF は作らない）"}}
+#  "戻り値":{"midi_path":"生成された MIDI のパス","merged":"連結した番号付き MIDI の名前の配列（連結しなければ空）"},
+#  "エラー":{"RuntimeError":"lilypond の実行に失敗、または MIDI が生成されない"},
+#  "副作用":{"out_prefix":"MIDI を作成する（PDF は作らない）。番号付きの MIDI が複数あれば連結した MIDI を作る"}}
 def render_midi(source, out_prefix):
     # LilyPond がインストールされているか確認する
     if shutil.which("lilypond") is None:
@@ -179,19 +218,25 @@ def render_midi(source, out_prefix):
         str(source),
     ]
     result = subprocess.run(cmd, capture_output=True, text=True, check=False)
+    if result.returncode != 0:
+        raise RuntimeError(f"MIDI の生成に失敗しました:\n{result.stderr[-2000:]}")
     prefix = Path(out_prefix)
     midi_path = Path(f"{out_prefix}.mid")
-    # \score が複数あると「<prefix>-2.mid」のように番号付きの MIDI が複数できる。
-    # どれが全曲か決められないため、結合せず失敗として記録する
-    numbered = sorted(
-        p.name for p in prefix.parent.glob(f"{prefix.name}-*.mid")
-        if re.fullmatch(re.escape(prefix.name) + r"-[\d-]+\.mid", p.name)
-    )
+    # \score ごとに「<prefix>-2.mid」「<prefix>-2-1.mid」のような番号付きの MIDI ができることがある。
+    # 番号を数の並びとして比べ、原典の \score の順（楽章の順）に連結する
+    numbered = [
+        p for p in prefix.parent.glob(f"{prefix.name}-*.mid")
+        if re.fullmatch(re.escape(prefix.name) + r"-\d+(-\d+)*\.mid", p.name)
+    ]
     if numbered:
-        raise RuntimeError(f"\\score が複数あり MIDI が {len(numbered)} 件できた（結合規則は未定）: {', '.join(numbered)}")
-    if result.returncode != 0 or not midi_path.exists():
-        raise RuntimeError(f"MIDI の生成に失敗しました:\n{result.stderr[-2000:]}")
-    return midi_path
+        def order(path):
+            return tuple(int(n) for n in re.findall(r"\d+", path.name[len(prefix.name):]))
+        ordered = sorted(numbered, key=order)
+        merge_midi(ordered, midi_path)
+        return midi_path, [p.name for p in ordered]
+    if not midi_path.exists():
+        raise RuntimeError("MIDI が生成されませんでした")
+    return midi_path, []
 
 
 # {"責務":{"build_work":"作品1件を取得・検査・MIDI生成し、成果物を置く"},
@@ -215,15 +260,19 @@ def build_work(work, work_dir):
     upgrade_lilypond_syntax(render_path)
     work["source"]["normalized"] = ["convert-ly で古い記法を変換（LilyPond 2.24 系）"]
     try:
-        midi_path = render_midi(render_path, work_dir / work["id"])
+        midi_path, merged = render_midi(render_path, work_dir / work["id"])
     except RuntimeError:
         # 体裁（\paper・\layout）の誤りは MIDI に不要なので、除いて再試行する
         stripped, count = strip_layout_blocks(render_path.read_text(encoding="utf-8", errors="replace"))
         if count == 0:
             raise
         render_path.write_text(stripped, encoding="utf-8")
-        midi_path = render_midi(render_path, work_dir / work["id"])
+        midi_path, merged = render_midi(render_path, work_dir / work["id"])
         work["source"]["normalized"].append(f"\\paper と \\layout を {count} 件除去（MIDI には不要）")
+    if merged:
+        work["source"]["normalized"].append(
+            f"\\score ごとの MIDI {len(merged)} 件を番号順に連結（{', '.join(merged)}）"
+        )
     # 成果物を作品フォルダへ置く
     output_dir = DATA_DIR / work["id"]
     output_dir.mkdir(parents=True, exist_ok=True)
