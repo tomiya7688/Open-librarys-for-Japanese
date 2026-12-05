@@ -77,6 +77,7 @@
 | inallsj_fillmore | Fillmore | Jeremiah Inalls（没 1828） | PD | 7.185 | MIDI |
 | tiddemanm_ibstone | Ibstone | Maria Tiddeman (1837-1909), 1875（没 1909） | PD | 7.172 | MIDI |
 | spohrl_daslied | Das Lied | Ludwig Spohr（没 1859） | CC-BY | 7.149 | MIDI |
+| weckmannm_mwfan | Fantasia d moll | Matthias Weckmann（没 1674） | PD | 7.145 | MIDI |
 | behrf_in_may_piano | In May | Franz Behr（没 1898） | PD | 7.141 | MIDI |
 | anonymous_ellacombe | Ellacombe | Anonymous; Gesangbuch der H. W. K. Hofkapelle, 1784; arr. William Henry Monk (1823-1889), 1868（没 1889） | PD | 7.138 | MIDI |
 | wittcf_stuttgart | Stuttgart | Christian Friedrich Witt（没 1716） | PD | 7.136 | MIDI |

@@ -68,6 +68,7 @@
 | inallsj_fillmore | Fillmore | Jeremiah Inalls | PD | https://www.mutopiaproject.org/ftp/InallsJ/fillmore/fillmore.ly |
 | tiddemanm_ibstone | Ibstone | Maria Tiddeman (1837-1909), 1875 | PD | https://www.mutopiaproject.org/ftp/TiddemanM/ibstone/ibstone.ly |
 | spohrl_daslied | Das Lied | Ludwig Spohr | CC-BY | https://www.mutopiaproject.org/ftp/SpohrL/daslied/daslied.ly |
+| weckmannm_mwfan | Fantasia d moll | Matthias Weckmann | PD | https://www.mutopiaproject.org/ftp/WeckmannM/MWfan/MWfan.ly |
 | behrf_in_may_piano | In May | Franz Behr | PD | https://www.mutopiaproject.org/ftp/BehrF/in_may_piano/in_may_piano.ly |
 | anonymous_ellacombe | Ellacombe | Anonymous; Gesangbuch der H. W. K. Hofkapelle, 1784; arr. William Henry Monk (1823-1889), 1868 | PD | https://www.mutopiaproject.org/ftp/Anonymous/ellacombe/ellacombe.ly |
 | wittcf_stuttgart | Stuttgart | Christian Friedrich Witt | PD | https://www.mutopiaproject.org/ftp/WittCF/stuttgart/stuttgart.ly |
