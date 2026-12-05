@@ -26,6 +26,7 @@ import subprocess
 import sys
 import tempfile
 import urllib.error
+import urllib.parse
 import urllib.request
 from pathlib import Path
 
@@ -44,7 +45,11 @@ DISCOVER_LIMIT = 60
 LICENSE_TEXT = {
     "PD": "Mutopia Project の表示では Public Domain（組版者による公開）",
     "CC-BY": "Mutopia Project の表示では Creative Commons Attribution（帰属表示が必要。派生にも同じ表示を残す）",
+    "CC0": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
 }
+# OpenScore Lieder（CC0）の取得元。楽譜は MuseScore の XML（.mscx）で、MuseScore を使わず変換する
+OPENSCORE_RAW = "https://raw.githubusercontent.com/OpenScore/Lieder/main/"
+OPENSCORE_SITE = "OpenScore Lieder（MuseScore 形式の楽譜。CC0）"
 
 
 # {"責務":{"load_manifest":"manifest.json を読み込み、作品の配列を返す"},
@@ -246,6 +251,25 @@ PRINT_BLOCK_STAGES = [
 ]
 
 
+# {"責務":{"build_openscore_work":"OpenScore Lieder の .mscx を取得し、MuseScore を使わず MIDI にして成果物を置く"},
+#  "処理":["原典の .mscx を取得し sha256 を確認する","tools/mscx_to_midi.py で MIDI にする","成果物を作品フォルダへ置く"],
+#  "引数":{"work":"作品情報の辞書","work_dir":"一時ファイルの置き場所"},
+#  "戻り値":{"output":"置いた成果物のパス"},
+#  "エラー":{"RuntimeError":"変換に失敗した","ValueError":"楽譜の構造が読めない"},
+#  "副作用":{"DATA_DIR":"作品フォルダと MIDI ファイルを作成・上書きする"}}
+def build_openscore_work(work, work_dir):
+    import mscx_to_midi
+    source_path = work_dir / f"{work['id']}.mscx"
+    download_source(work["source"]["url"], work["source"]["sha256"], source_path)
+    midi_path = mscx_to_midi.mscx_to_midi(source_path, work_dir / f"{work['id']}.mid")
+    work["source"]["normalized"] = ["MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"]
+    output_dir = DATA_DIR / work["id"]
+    output_dir.mkdir(parents=True, exist_ok=True)
+    output = output_dir / f"{work['id']}.mid"
+    shutil.copyfile(midi_path, output)
+    return output
+
+
 # {"責務":{"build_work":"作品1件を取得・検査・MIDI生成し、成果物を置く"},
 #  "処理":["作品の検査結果を確認する","一時ディレクトリに原典を取得する","MIDI を生成する","成果物を DATA_DIR の作品フォルダへ置く"],
 #  "引数":{"work":"作品情報の辞書","work_dir":"一時ファイルの置き場所"},
@@ -257,6 +281,9 @@ def build_work(work, work_dir):
     errors = validate_work(work)
     if errors:
         raise RuntimeError("; ".join(errors))
+    # OpenScore Lieder の楽譜は MuseScore の XML から直接変換する
+    if work["source"].get("format") == "mscx":
+        return build_openscore_work(work, work_dir)
     # 原典を作業ディレクトリへ取得し、sha256 を確認する
     source_path = work_dir / f"{work['id']}.ly"
     download_source(work["source"]["url"], work["source"]["sha256"], source_path)
@@ -490,6 +517,85 @@ def requeue_failed(data):
     return moved
 
 
+# {"責務":{"openscore_index":"OpenScore Lieder の楽譜一覧と作曲者の没年を取得する"},
+#  "処理":["corpus_conversion.json から楽譜の一覧を読む","composers.yaml から作曲者の没年を読む","作曲者フォルダごとに没年をつける"],
+#  "引数":{"work_dir":"取得したファイルを置く一時フォルダ"},
+#  "戻り値":{"scores":"楽譜の辞書の配列（path・composer_path・stem・died）"},
+#  "エラー":{"urllib.error.URLError":"取得に失敗した"},
+#  "補足":["楽譜の一覧の 'in' は ../scores/ から始まるので、その接頭辞を外して scores/ の下の相対パスにする"]}
+def openscore_index(work_dir):
+    import yaml
+    listing = work_dir / "openscore_corpus.json"
+    composers = work_dir / "openscore_composers.yaml"
+    for url, dest in ((OPENSCORE_RAW + "data/corpus_conversion.json", listing),
+                      (OPENSCORE_RAW + "data/composers.yaml", composers)):
+        if not dest.exists():
+            with urllib.request.urlopen(url, timeout=120) as response:
+                dest.write_bytes(response.read())
+    entries = json.loads(listing.read_text(encoding="utf-8"))
+    by_path = {}
+    for key, value in yaml.safe_load(composers.read_text(encoding="utf-8")).items():
+        if isinstance(value, dict) and value.get("path"):
+            by_path[value["path"]] = value.get("died")
+    scores = []
+    for entry in entries:
+        # 楽譜の相対パス（scores/ の下）を取り出す
+        path = entry["in"].removeprefix("../scores/")
+        if not path.endswith(".mscx"):
+            continue
+        composer_path = path.split("/")[0]
+        scores.append({
+            "path": path,
+            "composer_path": composer_path,
+            "stem": Path(path).stem,
+            "died": by_path.get(composer_path),
+        })
+    return scores
+
+
+# {"責務":{"discover_openscore":"OpenScore Lieder から没年が基準以下の楽譜を選び、作品として取り込む"},
+#  "処理":["楽譜の一覧と没年を読む","没年が基準以下で、まだ manifest に無い楽譜を選ぶ","楽譜を取得して sha256 と作品名を記録する"],
+#  "引数":{"limit":"取り込む上限","existing":"既存の作品ID（重複を避ける）","failed":"失敗記録の作品ID","work_dir":"一時ファイルの置き場所"},
+#  "戻り値":{"found":"作品の辞書の配列"},
+#  "エラー":{"urllib.error.URLError":"取得に失敗した楽譜は飛ばす"}}
+def discover_openscore(limit, existing, failed, work_dir):
+    found = []
+    for score in openscore_index(work_dir):
+        if len(found) >= limit:
+            break
+        if score["died"] is None or score["died"] > DEATH_YEAR_CUTOFF:
+            continue
+        work_id = "os_" + re.sub(r"[^a-z0-9]+", "_", score["composer_path"].lower()).strip("_") + "_" + score["stem"].lower()
+        if work_id in existing or work_id in failed:
+            continue
+        url = OPENSCORE_RAW + "scores/" + urllib.parse.quote(score["path"])
+        try:
+            with urllib.request.urlopen(url, timeout=120) as response:
+                body = response.read()
+        except urllib.error.URLError:
+            continue
+        title = Path(score["path"]).parent.name.replace("_", " ") or score["stem"]
+        found.append({
+            "id": work_id,
+            "title": title,
+            "opus": "",
+            "composer": score["composer_path"].replace(",_", ", ").replace("_", " "),
+            "composer_death_year": score["died"],
+            "source": {
+                "url": url,
+                "sha256": hashlib.sha256(body).hexdigest(),
+                "format": "mscx",
+                "license": LICENSE_TEXT["CC0"],
+                "license_code": "CC0",
+                "site": OPENSCORE_SITE,
+                "composer_dir": score["composer_path"],
+            },
+            "output": {"midi": f"{work_id}/{work_id}.mid", "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"},
+            "generated_on": "",
+        })
+    return found
+
+
 # {"責務":{"write_attribution":"manifest の作品から、作品ごとの帰属表示（ATTRIBUTION.md）を生成する"},
 #  "処理":["生成済みの作品だけを対象にする","権利区分ごとに作品ID・作品名・作曲者・取得元を書く","CC-BY の作品には帰属表示の必要を明記する"],
 #  "引数":{"data":"manifest 全体の辞書"},
@@ -568,6 +674,7 @@ def main():
     parser.add_argument("--discover", type=int, default=0, help="Mutopia から作品を探して manifest に追加する件数")
     parser.add_argument("--attribution", action="store_true", help="帰属表示（ATTRIBUTION.md）だけを生成する")
     parser.add_argument("--readme", action="store_true", help="一覧 README の表だけを作り直す")
+    parser.add_argument("--openscore", type=int, default=0, help="OpenScore Lieder から没年が基準以下の楽譜を取り込む件数")
     parser.add_argument("--retry-failed", action="store_true", help="失敗記録の作品を取り直して、体裁を除いて再ビルドする")
     args = parser.parse_args()
 
@@ -587,6 +694,17 @@ def main():
     if args.readme:
         path = write_readme(data)
         print(f"生成: {path.relative_to(REPO_ROOT)}")
+        return 0
+
+    # OpenScore Lieder の楽譜を manifest に追加して保存する
+    if args.openscore:
+        work_dir = Path(args.work_dir) if args.work_dir else Path(tempfile.mkdtemp(prefix="openscore_"))
+        work_dir.mkdir(parents=True, exist_ok=True)
+        existing = {w["id"] for w in works}
+        found = discover_openscore(args.openscore, existing, set(data.get("failed", {})), work_dir)
+        works.extend(found)
+        save_manifest_data(data)
+        print(f"追加: {len(found)} 件（manifest の合計: {len(works)} 件）")
         return 0
 
     # 発見モード: 新しい作品を manifest に追加して保存する
