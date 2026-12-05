@@ -4453,6 +4453,30 @@
         "segments": 1
       },
       "aesthetics_mean": 5.614
+    },
+    {
+      "id": "weckmannm_mwfan",
+      "title": "Fantasia d moll",
+      "opus": "",
+      "composer": "Matthias Weckmann",
+      "composer_death_year": 1674,
+      "source": {
+        "url": "https://www.mutopiaproject.org/ftp/WeckmannM/MWfan/MWfan.ly",
+        "composer_dir": "WeckmannM",
+        "sha256": "74e725d3f9d9924b3d0a1dcce715f8b8fb2b2c600b624d57e014f3432841c9bb",
+        "license": "Mutopia Project の表示では Public Domain（組版者による公開）",
+        "license_code": "PD",
+        "site": "Mutopia Project",
+        "normalized": [
+          "convert-ly で古い記法を変換（LilyPond 2.24 系）",
+          "\\header・\\paper・\\layout を 1 件除去（MIDI には不要）"
+        ]
+      },
+      "output": {
+        "midi": "weckmannm_mwfan/weckmannm_mwfan.mid",
+        "tool": "LilyPond（MIDI 出力）"
+      },
+      "generated_on": "2026-12-05"
     }
   ],
   "failed": {
@@ -4465,11 +4489,6 @@
       "reason": "MIDI の生成に失敗しました:",
       "url": "https://www.mutopiaproject.org/ftp/AdamA/minuit_chretiens/minuit_chretiens.ly",
       "composer_dir": "AdamA"
-    },
-    "weckmannm_mwfan": {
-      "reason": "MIDI の生成に失敗しました:",
-      "url": "https://www.mutopiaproject.org/ftp/WeckmannM/MWfan/MWfan.ly",
-      "composer_dir": "WeckmannM"
     },
     "titelouzej_veni_creator_1er_verset": {
       "reason": "MIDI の生成に失敗しました:",

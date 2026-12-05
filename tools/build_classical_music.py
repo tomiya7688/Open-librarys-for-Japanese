@@ -126,13 +126,13 @@ def upgrade_lilypond_syntax(source):
 
 # {"責務":{"strip_layout_blocks":"\\paper と \\layout のブロックを取り除く（MIDI の生成に体裁の定義は不要）"},
 #  "処理":["\\paper または \\layout の直後の波括弧を探す","対応する閉じ括弧までを数えて範囲を決める","その範囲を削除する"],
-#  "引数":{"text":"LilyPond ソースの全文"},
+#  "引数":{"text":"LilyPond ソースの全文","names":"除くブロック名の配列（paper・layout・header など）"},
 #  "戻り値":{"text":"ブロックを除いたソース","count":"除いたブロックの数"},
-#  "補足":["\\midi ブロックと音楽の記述は残す","文字列リテラル内の括弧は数えない"]}
-def strip_layout_blocks(text):
+#  "補足":["\\midi ブロックと音楽の記述は残す","文字列リテラル内の括弧は数えない","既定は \\paper と \\layout のみ"]}
+def strip_layout_blocks(text, names=("paper", "layout")):
     # 除く対象のブロックを左から順に探して削除する
     count = 0
-    pattern = re.compile(r"\\(paper|layout)\s*\{")
+    pattern = re.compile(r"\\(" + "|".join(names) + r")\s*\{")
     while True:
         match = pattern.search(text)
         if not match:
@@ -239,6 +239,13 @@ def render_midi(source, out_prefix):
     return midi_path, []
 
 
+# 印刷用ブロックを除く再試行の段階（順に試す）
+PRINT_BLOCK_STAGES = [
+    ("\\paper と \\layout", ("paper", "layout")),
+    ("\\header・\\paper・\\layout", ("header", "paper", "layout")),
+]
+
+
 # {"責務":{"build_work":"作品1件を取得・検査・MIDI生成し、成果物を置く"},
 #  "処理":["作品の検査結果を確認する","一時ディレクトリに原典を取得する","MIDI を生成する","成果物を DATA_DIR の作品フォルダへ置く"],
 #  "引数":{"work":"作品情報の辞書","work_dir":"一時ファイルの置き場所"},
@@ -261,14 +268,23 @@ def build_work(work, work_dir):
     work["source"]["normalized"] = ["convert-ly で古い記法を変換（LilyPond 2.24 系）"]
     try:
         midi_path, merged = render_midi(render_path, work_dir / work["id"])
-    except RuntimeError:
-        # 体裁（\paper・\layout）の誤りは MIDI に不要なので、除いて再試行する
-        stripped, count = strip_layout_blocks(render_path.read_text(encoding="utf-8", errors="replace"))
-        if count == 0:
-            raise
-        render_path.write_text(stripped, encoding="utf-8")
-        midi_path, merged = render_midi(render_path, work_dir / work["id"])
-        work["source"]["normalized"].append(f"\\paper と \\layout を {count} 件除去（MIDI には不要）")
+    except RuntimeError as first_error:
+        # 印刷用のブロックの誤りは MIDI に不要なので、段階的に除いて再試行する
+        # 1段目は \paper と \layout、2段目は \header も除く
+        midi_path, merged = None, []
+        for label, names in PRINT_BLOCK_STAGES:
+            stripped, count = strip_layout_blocks(render_path.read_text(encoding="utf-8", errors="replace"), names)
+            if count == 0:
+                continue
+            render_path.write_text(stripped, encoding="utf-8")
+            try:
+                midi_path, merged = render_midi(render_path, work_dir / work["id"])
+            except RuntimeError:
+                continue
+            work["source"]["normalized"].append(f"{label} を {count} 件除去（MIDI には不要）")
+            break
+        if midi_path is None:
+            raise first_error
     if merged:
         work["source"]["normalized"].append(
             f"\\score ごとの MIDI {len(merged)} 件を番号順に連結（{', '.join(merged)}）"
