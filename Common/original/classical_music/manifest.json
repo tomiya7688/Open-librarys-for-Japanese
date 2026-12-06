@@ -756,6 +756,38 @@
       "aesthetics_mean": 7.771
     },
     {
+      "id": "os_boulanger_lili_lc5861338",
+      "title": "05 Au pied de mon lit",
+      "opus": "",
+      "composer": "Boulanger, Lili",
+      "composer_death_year": 1918,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Boulanger%2C_Lili/Clairi%C3%A8res_dans_le_ciel/05_Au_pied_de_mon_lit/lc5861338.mscx",
+        "sha256": "5ecd5f8828fde444c2017748c8c61c201ef901066593c312ca661f95a844ff55",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Boulanger,_Lili",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
+        ]
+      },
+      "output": {
+        "midi": "os_boulanger_lili_lc5861338/os_boulanger_lili_lc5861338.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-05",
+      "aesthetics": {
+        "CE": 7.182,
+        "CU": 7.953,
+        "PC": 3.008,
+        "PQ": 8.168,
+        "segments": 2
+      },
+      "aesthetics_mean": 7.768
+    },
+    {
       "id": "bwv846_prelude1",
       "title": "平均律クラヴィーア曲集 第1巻 第1番 ハ長調 前奏曲",
       "opus": "BWV 846",
@@ -785,38 +817,6 @@
         "PC": 3.071,
         "PQ": 8.261,
         "segments": 3
-      },
-      "aesthetics_mean": 7.767
-    },
-    {
-      "id": "os_boulanger_lili_lc5861338",
-      "title": "05 Au pied de mon lit",
-      "opus": "",
-      "composer": "Boulanger, Lili",
-      "composer_death_year": 1918,
-      "source": {
-        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Boulanger%2C_Lili/Clairi%C3%A8res_dans_le_ciel/05_Au_pied_de_mon_lit/lc5861338.mscx",
-        "sha256": "5ecd5f8828fde444c2017748c8c61c201ef901066593c312ca661f95a844ff55",
-        "format": "mscx",
-        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
-        "license_code": "CC0",
-        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
-        "composer_dir": "Boulanger,_Lili",
-        "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
-        ]
-      },
-      "output": {
-        "midi": "os_boulanger_lili_lc5861338/os_boulanger_lili_lc5861338.mid",
-        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
-      },
-      "generated_on": "2026-12-05",
-      "aesthetics": {
-        "CE": 7.179,
-        "CU": 7.955,
-        "PC": 3.03,
-        "PQ": 8.166,
-        "segments": 2
       },
       "aesthetics_mean": 7.767
     },
@@ -1115,6 +1115,38 @@
       "aesthetics_mean": 7.742
     },
     {
+      "id": "os_beach_amy_lc6245973",
+      "title": "3 Juni",
+      "opus": "",
+      "composer": "Beach, Amy",
+      "composer_death_year": 1944,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Beach%2C_Amy/4_Songs%2C_Op.51/3_Juni/lc6245973.mscx",
+        "sha256": "78ac4375e7bfd28ebe1fad9238b12d20b76c6bf924bbda3b6eb195a48580e9ad",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Beach,_Amy",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
+        ]
+      },
+      "output": {
+        "midi": "os_beach_amy_lc6245973/os_beach_amy_lc6245973.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-05",
+      "aesthetics": {
+        "CE": 7.154,
+        "CU": 7.918,
+        "PC": 3.295,
+        "PQ": 8.154,
+        "segments": 2
+      },
+      "aesthetics_mean": 7.742
+    },
+    {
       "id": "os_brahms_johannes_lc6320420",
       "title": "2 Geistliches Wiegenlied",
       "opus": "",
@@ -1145,38 +1177,6 @@
         "segments": 6
       },
       "aesthetics_mean": 7.736
-    },
-    {
-      "id": "os_beach_amy_lc6245973",
-      "title": "3 Juni",
-      "opus": "",
-      "composer": "Beach, Amy",
-      "composer_death_year": 1944,
-      "source": {
-        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Beach%2C_Amy/4_Songs%2C_Op.51/3_Juni/lc6245973.mscx",
-        "sha256": "78ac4375e7bfd28ebe1fad9238b12d20b76c6bf924bbda3b6eb195a48580e9ad",
-        "format": "mscx",
-        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
-        "license_code": "CC0",
-        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
-        "composer_dir": "Beach,_Amy",
-        "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
-        ]
-      },
-      "output": {
-        "midi": "os_beach_amy_lc6245973/os_beach_amy_lc6245973.mid",
-        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
-      },
-      "generated_on": "2026-12-05",
-      "aesthetics": {
-        "CE": 7.125,
-        "CU": 7.905,
-        "PC": 3.293,
-        "PQ": 8.157,
-        "segments": 2
-      },
-      "aesthetics_mean": 7.729
     },
     {
       "id": "os_bizet_georges_lc6895220",
@@ -2086,38 +2086,6 @@
       "aesthetics_mean": 7.671
     },
     {
-      "id": "os_bizet_georges_lc6906944",
-      "title": "19 L’esprit saint",
-      "opus": "",
-      "composer": "Bizet, Georges",
-      "composer_death_year": 1875,
-      "source": {
-        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Bizet%2C_Georges/20_M%C3%A9lodies%2C_Op.21/19_L%E2%80%99esprit_saint/lc6906944.mscx",
-        "sha256": "1f77286aa42b4519f771c3820aa116f9ec71b8fa592240dce0e667d7272a0161",
-        "format": "mscx",
-        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
-        "license_code": "CC0",
-        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
-        "composer_dir": "Bizet,_Georges",
-        "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
-        ]
-      },
-      "output": {
-        "midi": "os_bizet_georges_lc6906944/os_bizet_georges_lc6906944.mid",
-        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
-      },
-      "generated_on": "2026-12-05",
-      "aesthetics": {
-        "CE": 6.905,
-        "CU": 7.912,
-        "PC": 3.335,
-        "PQ": 8.187,
-        "segments": 6
-      },
-      "aesthetics_mean": 7.668
-    },
-    {
       "id": "os_bizet_georges_lc6903757",
       "title": "16 La coccinelle",
       "opus": "",
@@ -2621,13 +2589,13 @@
       },
       "generated_on": "2026-12-05",
       "aesthetics": {
-        "CE": 6.994,
-        "CU": 7.773,
-        "PC": 3.33,
+        "CE": 7.001,
+        "CU": 7.774,
+        "PC": 3.328,
         "PQ": 8.092,
         "segments": 4
       },
-      "aesthetics_mean": 7.62
+      "aesthetics_mean": 7.622
     },
     {
       "id": "os_bizet_georges_lc6908450",
@@ -2653,13 +2621,13 @@
       },
       "generated_on": "2026-12-05",
       "aesthetics": {
-        "CE": 6.862,
-        "CU": 7.875,
-        "PC": 3.127,
-        "PQ": 8.12,
+        "CE": 6.864,
+        "CU": 7.877,
+        "PC": 3.125,
+        "PQ": 8.119,
         "segments": 4
       },
-      "aesthetics_mean": 7.619
+      "aesthetics_mean": 7.62
     },
     {
       "id": "os_bizet_georges_lc5079521",
@@ -2931,6 +2899,38 @@
       "aesthetics_mean": 7.608
     },
     {
+      "id": "os_bizet_georges_lc6906944",
+      "title": "19 L’esprit saint",
+      "opus": "",
+      "composer": "Bizet, Georges",
+      "composer_death_year": 1875,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Bizet%2C_Georges/20_M%C3%A9lodies%2C_Op.21/19_L%E2%80%99esprit_saint/lc6906944.mscx",
+        "sha256": "1f77286aa42b4519f771c3820aa116f9ec71b8fa592240dce0e667d7272a0161",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Bizet,_Georges",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
+        ]
+      },
+      "output": {
+        "midi": "os_bizet_georges_lc6906944/os_bizet_georges_lc6906944.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-05",
+      "aesthetics": {
+        "CE": 6.788,
+        "CU": 7.859,
+        "PC": 3.317,
+        "PQ": 8.174,
+        "segments": 6
+      },
+      "aesthetics_mean": 7.607
+    },
+    {
       "id": "telemanngp_telemanngp_canons_sonate1",
       "title": "Première sonate en duo",
       "opus": "",
@@ -2959,6 +2959,38 @@
         "PC": 3.606,
         "PQ": 7.724,
         "segments": 4
+      },
+      "aesthetics_mean": 7.604
+    },
+    {
+      "id": "os_brahms_johannes_lc5004701",
+      "title": "3 Liebe und Frühling II",
+      "opus": "",
+      "composer": "Brahms, Johannes",
+      "composer_death_year": 1897,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Brahms%2C_Johannes/6_Songs%2C_Op.3/3_Liebe_und_Fr%C3%BChling_II/lc5004701.mscx",
+        "sha256": "931dd67e2f9d47119d035de5400c0bdba42751a552486f01ec81d95fd34e6ddc",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Brahms,_Johannes",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
+        ]
+      },
+      "output": {
+        "midi": "os_brahms_johannes_lc5004701/os_brahms_johannes_lc5004701.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-05",
+      "aesthetics": {
+        "CE": 6.588,
+        "CU": 8.022,
+        "PC": 2.908,
+        "PQ": 8.202,
+        "segments": 2
       },
       "aesthetics_mean": 7.604
     },
@@ -3317,38 +3349,6 @@
       "aesthetics_mean": 7.581
     },
     {
-      "id": "os_brahms_johannes_lc5004701",
-      "title": "3 Liebe und Frühling II",
-      "opus": "",
-      "composer": "Brahms, Johannes",
-      "composer_death_year": 1897,
-      "source": {
-        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Brahms%2C_Johannes/6_Songs%2C_Op.3/3_Liebe_und_Fr%C3%BChling_II/lc5004701.mscx",
-        "sha256": "931dd67e2f9d47119d035de5400c0bdba42751a552486f01ec81d95fd34e6ddc",
-        "format": "mscx",
-        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
-        "license_code": "CC0",
-        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
-        "composer_dir": "Brahms,_Johannes",
-        "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
-        ]
-      },
-      "output": {
-        "midi": "os_brahms_johannes_lc5004701/os_brahms_johannes_lc5004701.mid",
-        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
-      },
-      "generated_on": "2026-12-05",
-      "aesthetics": {
-        "CE": 6.558,
-        "CU": 8.003,
-        "PC": 2.849,
-        "PQ": 8.18,
-        "segments": 2
-      },
-      "aesthetics_mean": 7.58
-    },
-    {
       "id": "os_brahms_johannes_lc5695716",
       "title": "1 Vor dem Fenster",
       "opus": "",
@@ -3411,6 +3411,38 @@
         "segments": 3
       },
       "aesthetics_mean": 7.576
+    },
+    {
+      "id": "os_bizet_georges_lc6901197",
+      "title": "12 La chanson du fou",
+      "opus": "",
+      "composer": "Bizet, Georges",
+      "composer_death_year": 1875,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Bizet%2C_Georges/20_M%C3%A9lodies%2C_Op.21/12_La_chanson_du_fou/lc6901197.mscx",
+        "sha256": "409d27cc5c3c3f91724c5fd43fa0e6ae94ddf7ca9fdd23575f056dc8bcaa2447",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Bizet,_Georges",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
+        ]
+      },
+      "output": {
+        "midi": "os_bizet_georges_lc6901197/os_bizet_georges_lc6901197.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-05",
+      "aesthetics": {
+        "CE": 6.8,
+        "CU": 7.836,
+        "PC": 2.97,
+        "PQ": 8.088,
+        "segments": 2
+      },
+      "aesthetics_mean": 7.575
     },
     {
       "id": "os_beethoven_ludwig_van_lc6488630",
@@ -3902,38 +3934,6 @@
       "aesthetics_mean": 7.536
     },
     {
-      "id": "os_bizet_georges_lc6901197",
-      "title": "12 La chanson du fou",
-      "opus": "",
-      "composer": "Bizet, Georges",
-      "composer_death_year": 1875,
-      "source": {
-        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Bizet%2C_Georges/20_M%C3%A9lodies%2C_Op.21/12_La_chanson_du_fou/lc6901197.mscx",
-        "sha256": "409d27cc5c3c3f91724c5fd43fa0e6ae94ddf7ca9fdd23575f056dc8bcaa2447",
-        "format": "mscx",
-        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
-        "license_code": "CC0",
-        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
-        "composer_dir": "Bizet,_Georges",
-        "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
-        ]
-      },
-      "output": {
-        "midi": "os_bizet_georges_lc6901197/os_bizet_georges_lc6901197.mid",
-        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
-      },
-      "generated_on": "2026-12-05",
-      "aesthetics": {
-        "CE": 6.711,
-        "CU": 7.82,
-        "PC": 2.929,
-        "PQ": 8.07,
-        "segments": 2
-      },
-      "aesthetics_mean": 7.534
-    },
-    {
       "id": "gauntletthj_irby",
       "title": "Irby",
       "opus": "",
@@ -4094,6 +4094,38 @@
       "aesthetics_mean": 7.507
     },
     {
+      "id": "os_bantock_granville_lc6211559",
+      "title": "4 The Celestial Weaver",
+      "opus": "",
+      "composer": "Bantock, Granville",
+      "composer_death_year": 1946,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Bantock%2C_Granville/5_Songs_from_the_Chinese_Poets%2C_1st_Series/4_The_Celestial_Weaver/lc6211559.mscx",
+        "sha256": "7fdec74a460d2af061dc8c27c8d79cb374440d38d6e05bed0110457e4245bd92",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Bantock,_Granville",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
+        ]
+      },
+      "output": {
+        "midi": "os_bantock_granville_lc6211559/os_bantock_granville_lc6211559.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-05",
+      "aesthetics": {
+        "CE": 6.674,
+        "CU": 7.718,
+        "PC": 2.434,
+        "PQ": 8.129,
+        "segments": 6
+      },
+      "aesthetics_mean": 7.507
+    },
+    {
       "id": "os_beethoven_ludwig_van_lc5121692",
       "title": "5 Gottes Macht und Vorsehung",
       "opus": "",
@@ -4124,38 +4156,6 @@
         "segments": 1
       },
       "aesthetics_mean": 7.504
-    },
-    {
-      "id": "os_bantock_granville_lc6211559",
-      "title": "4 The Celestial Weaver",
-      "opus": "",
-      "composer": "Bantock, Granville",
-      "composer_death_year": 1946,
-      "source": {
-        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Bantock%2C_Granville/5_Songs_from_the_Chinese_Poets%2C_1st_Series/4_The_Celestial_Weaver/lc6211559.mscx",
-        "sha256": "7fdec74a460d2af061dc8c27c8d79cb374440d38d6e05bed0110457e4245bd92",
-        "format": "mscx",
-        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
-        "license_code": "CC0",
-        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
-        "composer_dir": "Bantock,_Granville",
-        "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
-        ]
-      },
-      "output": {
-        "midi": "os_bantock_granville_lc6211559/os_bantock_granville_lc6211559.mid",
-        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
-      },
-      "generated_on": "2026-12-05",
-      "aesthetics": {
-        "CE": 6.657,
-        "CU": 7.713,
-        "PC": 2.426,
-        "PQ": 8.123,
-        "segments": 6
-      },
-      "aesthetics_mean": 7.498
     },
     {
       "id": "os_beethoven_ludwig_van_lc6491461",
@@ -4448,13 +4448,13 @@
       },
       "generated_on": "2026-12-05",
       "aesthetics": {
-        "CE": 6.603,
-        "CU": 7.732,
-        "PC": 3.0,
+        "CE": 6.608,
+        "CU": 7.735,
+        "PC": 3.003,
         "PQ": 8.081,
         "segments": 6
       },
-      "aesthetics_mean": 7.472
+      "aesthetics_mean": 7.475
     },
     {
       "id": "os_brahms_johannes_lc5098700",
