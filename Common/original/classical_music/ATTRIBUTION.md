@@ -8,129 +8,130 @@
 | rootgf_musicinair | There's Music in the Air | Geo. F. Root | PD | https://www.mutopiaproject.org/ftp/RootGF/musicinair/musicinair.ly |
 | os_brahms_johannes_lc5071644 | 5 Die Liebende schreibt | Brahms, Johannes | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Brahms%2C_Johannes/5_Lieder%2C_Op.47/5_Die_Liebende_schreibt/lc5071644.mscx |
 | os_brahms_johannes_lc5656522 | 1 Botschaft | Brahms, Johannes | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Brahms%2C_Johannes/5_Lieder%2C_Op.47/1_Botschaft/lc5656522.mscx |
-| os_beach_amy_lc6564424 | 1 O Mistress Mine | Beach, Amy | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Beach%2C_Amy/3_Shakespeare_Songs%2C_Op.37/1_O_Mistress_Mine/lc6564424.mscx |
 | rootgf_musairch | There's Music in the Air | Geo. F. Root | PD | https://www.mutopiaproject.org/ftp/RootGF/MusAirCh/MusAirCh.ly |
+| os_beach_amy_lc6564424 | 1 O Mistress Mine | Beach, Amy | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Beach%2C_Amy/3_Shakespeare_Songs%2C_Op.37/1_O_Mistress_Mine/lc6564424.mscx |
 | os_boulanger_lili_lc5854283 | 02 Elle est gravement gaie | Boulanger, Lili | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Boulanger%2C_Lili/Clairi%C3%A8res_dans_le_ciel/02_Elle_est_gravement_gaie/lc5854283.mscx |
 | os_brahms_johannes_lc5098732 | 5 Wie die Wolke nach der Sonne | Brahms, Johannes | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Brahms%2C_Johannes/6_Songs%2C_Op.6/5_Wie_die_Wolke_nach_der_Sonne/lc5098732.mscx |
 | mertzjk_mertz_etude | Etude in A minor | Johann Kaspar Mertz | PD | https://www.mutopiaproject.org/ftp/MertzJK/mertz_etude/mertz_etude.ly |
-| os_boulton_harold_lc6412767 | 09 A Pretty Maid | Boulton, Harold | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Boulton%2C_Harold/12_New_Songs/09_A_Pretty_Maid/lc6412767.mscx |
-| os_brahms_johannes_lc5652206 | 2 Parole | Brahms, Johannes | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Brahms%2C_Johannes/6_Songs%2C_Op.7/2_Parole/lc5652206.mscx |
-| os_bantock_granville_lc6211555 | 3 Under the Moon | Bantock, Granville | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Bantock%2C_Granville/5_Songs_from_the_Chinese_Poets%2C_1st_Series/3_Under_the_Moon/lc6211555.mscx |
 | os_bishop_henry_lc6446003 | Sappho at her Loom | Bishop, Henry | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Bishop%2C_Henry/_/Sappho_at_her_Loom/lc6446003.mscx |
-| os_abbott_jane_bingham_lc6583512 | Think of Today | Abbott, Jane Bingham | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Abbott%2C_Jane_Bingham/_/Think_of_Today/lc6583512.mscx |
+| os_bantock_granville_lc6211555 | 3 Under the Moon | Bantock, Granville | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Bantock%2C_Granville/5_Songs_from_the_Chinese_Poets%2C_1st_Series/3_Under_the_Moon/lc6211555.mscx |
+| os_brahms_johannes_lc5652206 | 2 Parole | Brahms, Johannes | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Brahms%2C_Johannes/6_Songs%2C_Op.7/2_Parole/lc5652206.mscx |
+| os_boulton_harold_lc6412767 | 09 A Pretty Maid | Boulton, Harold | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Boulton%2C_Harold/12_New_Songs/09_A_Pretty_Maid/lc6412767.mscx |
 | os_bizet_georges_lc6902355 | 14 Douce mer | Bizet, Georges | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Bizet%2C_Georges/20_M%C3%A9lodies%2C_Op.21/14_Douce_mer/lc6902355.mscx |
+| os_abbott_jane_bingham_lc6583512 | Think of Today | Abbott, Jane Bingham | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Abbott%2C_Jane_Bingham/_/Think_of_Today/lc6583512.mscx |
 | speerd_sonata_speer | Sonata in a for 2 cornets and 3 sackbuts and basso continuo | Daniel Speer | PD | https://www.mutopiaproject.org/ftp/SpeerD/sonata-speer/sonata-speer.ly |
 | turpint_turpin | THE ST. LOUIS RAG.（1903） | Tom Turpin | PD | https://www.mutopiaproject.org/ftp/TurpinT/turpin/turpin.ly |
 | os_bianchi_lacy_jane_lc6592481 | Helen | Bianchi Lacy, Jane | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Bianchi_Lacy%2C_Jane/_/Helen/lc6592481.mscx |
-| os_brahms_johannes_lc5652250 | 3 Anklänge | Brahms, Johannes | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Brahms%2C_Johannes/6_Songs%2C_Op.7/3_Ankl%C3%A4nge/lc5652250.mscx |
 | os_boulanger_lili_lc5857981 | 04 Un poète disait | Boulanger, Lili | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Boulanger%2C_Lili/Clairi%C3%A8res_dans_le_ciel/04_Un_po%C3%A8te_disait/lc5857981.mscx |
-| os_bizet_georges_lc6905092 | 18 Je n’en dirai rien! | Bizet, Georges | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Bizet%2C_Georges/20_M%C3%A9lodies%2C_Op.21/18_Je_n%E2%80%99en_dirai_rien%21/lc6905092.mscx |
 | os_boulanger_lili_lc5887314 | 10 Deux ancolies | Boulanger, Lili | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Boulanger%2C_Lili/Clairi%C3%A8res_dans_le_ciel/10_Deux_ancolies/lc5887314.mscx |
+| os_bizet_georges_lc6905092 | 18 Je n’en dirai rien! | Bizet, Georges | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Bizet%2C_Georges/20_M%C3%A9lodies%2C_Op.21/18_Je_n%E2%80%99en_dirai_rien%21/lc6905092.mscx |
 | os_bizet_georges_lc6894036 | 06 J’aime l’amour | Bizet, Georges | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Bizet%2C_Georges/20_M%C3%A9lodies%2C_Op.21/06_J%E2%80%99aime_l%E2%80%99amour/lc6894036.mscx |
 | os_boulanger_lili_lc5861338 | 05 Au pied de mon lit | Boulanger, Lili | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Boulanger%2C_Lili/Clairi%C3%A8res_dans_le_ciel/05_Au_pied_de_mon_lit/lc5861338.mscx |
 | bwv846_prelude1 | 平均律クラヴィーア曲集 第1巻 第1番 ハ長調 前奏曲（BWV 846） | Johann Sebastian Bach | PD | https://www.mutopiaproject.org/ftp/BachJS/BWV846/wtk1-prelude1/wtk1-prelude1.ly |
 | os_beach_amy_lc6564816 | 3 Fairy Lullaby | Beach, Amy | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Beach%2C_Amy/3_Shakespeare_Songs%2C_Op.37/3_Fairy_Lullaby/lc6564816.mscx |
 | os_boulanger_lili_lc5983679 | Reflets | Boulanger, Lili | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Boulanger%2C_Lili/_/Reflets/lc5983679.mscx |
-| os_brahms_johannes_lc5701612 | 4 Wiegenlied | Brahms, Johannes | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Brahms%2C_Johannes/5_Lieder%2C_Op.49/4_Wiegenlied/lc5701612.mscx |
 | os_brahms_johannes_lc5705564 | 4 Gold überwiegt die Liebe | Brahms, Johannes | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Brahms%2C_Johannes/7_Lieder%2C_Op.48/4_Gold_%C3%BCberwiegt_die_Liebe/lc5705564.mscx |
-| os_beach_amy_lc6212196 | 3 I Send My Heart up to Thee! | Beach, Amy | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Beach%2C_Amy/3_Browning_Songs%2C_Op.44/3_I_Send_My_Heart_up_to_Thee%21/lc6212196.mscx |
-| os_brahms_johannes_lc4946239 | 3 Liebesklage des Mädchens | Brahms, Johannes | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Brahms%2C_Johannes/7_Lieder%2C_Op.48/3_Liebesklage_des_M%C3%A4dchens/lc4946239.mscx |
-| ascherj_alice | Alice, Where Art Thou? | Joseph Ascher | PD | https://www.mutopiaproject.org/ftp/AscherJ/alice/alice.ly |
-| os_bizet_georges_lc5079494 | 1 À une Fleur | Bizet, Georges | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Bizet%2C_Georges/Feuilles_d%E2%80%99album/1_%C3%80_une_Fleur/lc5079494.mscx |
-| os_bishop_henry_lc6486038 | Home, Sweet Home | Bishop, Henry | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Bishop%2C_Henry/_/Home%2C_Sweet_Home/lc6486038.mscx |
 | os_beach_amy_lc6245973 | 3 Juni | Beach, Amy | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Beach%2C_Amy/4_Songs%2C_Op.51/3_Juni/lc6245973.mscx |
+| os_bizet_georges_lc5079494 | 1 À une Fleur | Bizet, Georges | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Bizet%2C_Georges/Feuilles_d%E2%80%99album/1_%C3%80_une_Fleur/lc5079494.mscx |
+| os_brahms_johannes_lc4946239 | 3 Liebesklage des Mädchens | Brahms, Johannes | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Brahms%2C_Johannes/7_Lieder%2C_Op.48/3_Liebesklage_des_M%C3%A4dchens/lc4946239.mscx |
+| os_brahms_johannes_lc5701612 | 4 Wiegenlied | Brahms, Johannes | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Brahms%2C_Johannes/5_Lieder%2C_Op.49/4_Wiegenlied/lc5701612.mscx |
+| ascherj_alice | Alice, Where Art Thou? | Joseph Ascher | PD | https://www.mutopiaproject.org/ftp/AscherJ/alice/alice.ly |
+| os_beach_amy_lc6212196 | 3 I Send My Heart up to Thee! | Beach, Amy | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Beach%2C_Amy/3_Browning_Songs%2C_Op.44/3_I_Send_My_Heart_up_to_Thee%21/lc6212196.mscx |
+| os_bishop_henry_lc6486038 | Home, Sweet Home | Bishop, Henry | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Bishop%2C_Henry/_/Home%2C_Sweet_Home/lc6486038.mscx |
+| os_brahms_johannes_lc5652250 | 3 Anklänge | Brahms, Johannes | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Brahms%2C_Johannes/6_Songs%2C_Op.7/3_Ankl%C3%A4nge/lc5652250.mscx |
 | os_brahms_johannes_lc6320420 | 2 Geistliches Wiegenlied | Brahms, Johannes | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Brahms%2C_Johannes/2_Ges%C3%A4nge%2C_Op.91/2_Geistliches_Wiegenlied/lc6320420.mscx |
 | os_bizet_georges_lc6895220 | 07 Vous ne priez pas | Bizet, Georges | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Bizet%2C_Georges/20_M%C3%A9lodies%2C_Op.21/07_Vous_ne_priez_pas/lc6895220.mscx |
 | os_brahms_johannes_lc5069033 | 3 In der Ferne | Brahms, Johannes | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Brahms%2C_Johannes/5_Poems%2C_Op.19/3_In_der_Ferne/lc5069033.mscx |
-| os_boulton_harold_lc6416290 | 12 The Windflower | Boulton, Harold | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Boulton%2C_Harold/12_New_Songs/12_The_Windflower/lc6416290.mscx |
 | glovercw_thinkhome | Do They Think of Me At Home?（circ. 1851） | Charles W. Glover | PD | https://www.mutopiaproject.org/ftp/GloverCW/thinkhome/thinkhome.ly |
-| os_bantock_granville_lc6211561 | 5 Return of Spring | Bantock, Granville | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Bantock%2C_Granville/5_Songs_from_the_Chinese_Poets%2C_1st_Series/5_Return_of_Spring/lc6211561.mscx |
 | os_bizet_georges_lc5079539 | 6 Le grillon | Bizet, Georges | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Bizet%2C_Georges/Feuilles_d%E2%80%99album/6_Le_grillon/lc5079539.mscx |
+| os_bantock_granville_lc6211561 | 5 Return of Spring | Bantock, Granville | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Bantock%2C_Granville/5_Songs_from_the_Chinese_Poets%2C_1st_Series/5_Return_of_Spring/lc6211561.mscx |
+| os_boulton_harold_lc6416290 | 12 The Windflower | Boulton, Harold | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Boulton%2C_Harold/12_New_Songs/12_The_Windflower/lc6416290.mscx |
 | silcherf_loreley | The Loreley（circ. 1837） | F. Silcher | PD | https://www.mutopiaproject.org/ftp/SilcherF/loreley/loreley.ly |
 | os_brahms_johannes_lc5725144 | 4 Ein Sonett | Brahms, Johannes | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Brahms%2C_Johannes/8_Lieder_and_Romances%2C_Op.14/4_Ein_Sonett/lc5725144.mscx |
+| os_boulanger_lili_lc5852737 | 01 Elle était descendue au bas de la prairie | Boulanger, Lili | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Boulanger%2C_Lili/Clairi%C3%A8res_dans_le_ciel/01_Elle_%C3%A9tait_descendue_au_bas_de_la_prairie/lc5852737.mscx |
 | os_beach_amy_lc6245971 | 1 Ich sagte nicht | Beach, Amy | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Beach%2C_Amy/4_Songs%2C_Op.51/1_Ich_sagte_nicht/lc6245971.mscx |
 | os_brahms_johannes_lc5084966 | 4 An die Nachtigall | Brahms, Johannes | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Brahms%2C_Johannes/4_Ges%C3%A4nge%2C_Op.46/4_An_die_Nachtigall/lc5084966.mscx |
-| os_boulanger_lili_lc5852737 | 01 Elle était descendue au bas de la prairie | Boulanger, Lili | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Boulanger%2C_Lili/Clairi%C3%A8res_dans_le_ciel/01_Elle_%C3%A9tait_descendue_au_bas_de_la_prairie/lc5852737.mscx |
 | os_brahms_johannes_lc4946175 | 2 Liebesglut | Brahms, Johannes | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Brahms%2C_Johannes/5_Lieder%2C_Op.47/2_Liebesglut/lc4946175.mscx |
 | os_brahms_johannes_lc5649214 | 1 Treue Liebe | Brahms, Johannes | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Brahms%2C_Johannes/6_Songs%2C_Op.7/1_Treue_Liebe/lc5649214.mscx |
 | bartokb_rom_folk_dance_1_bartok | Romanian Folk Dance No.2 | Bela Bartok | PD | https://www.mutopiaproject.org/ftp/BartokB/rom_folk_dance_1_bartok/rom_folk_dance_1_bartok.ly |
-| os_boulanger_lili_lc5855622 | 03 Parfois, je suis triste | Boulanger, Lili | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Boulanger%2C_Lili/Clairi%C3%A8res_dans_le_ciel/03_Parfois%2C_je_suis_triste/lc5855622.mscx |
 | os_boulton_harold_lc6409323 | 08 The Maid of Elsinore | Boulton, Harold | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Boulton%2C_Harold/12_New_Songs/08_The_Maid_of_Elsinore/lc6409323.mscx |
 | os_brahms_johannes_lc6302395 | 1 Gestillte Sehnsucht | Brahms, Johannes | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Brahms%2C_Johannes/2_Ges%C3%A4nge%2C_Op.91/1_Gestillte_Sehnsucht/lc6302395.mscx |
 | os_boulton_harold_lc6416048 | 10 For Ever Mine | Boulton, Harold | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Boulton%2C_Harold/12_New_Songs/10_For_Ever_Mine/lc6416048.mscx |
 | os_brahms_johannes_lc5667849 | 4 Lied aus dem Gedicht „Ivan“ | Brahms, Johannes | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Brahms%2C_Johannes/6_Songs%2C_Op.3/4_Lied_aus_dem_Gedicht_%E2%80%9EIvan%E2%80%9C/lc5667849.mscx |
-| os_bantock_granville_lc6211549 | 2 The Ghost Road | Bantock, Granville | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Bantock%2C_Granville/5_Songs_from_the_Chinese_Poets%2C_1st_Series/2_The_Ghost_Road/lc6211549.mscx |
-| os_boulanger_lili_lc5884544 | 09 Les lilas qui avaient fleuri | Boulanger, Lili | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Boulanger%2C_Lili/Clairi%C3%A8res_dans_le_ciel/09_Les_lilas_qui_avaient_fleuri/lc5884544.mscx |
 | os_brahms_johannes_lc5659823 | 4 O liebliche Wangen | Brahms, Johannes | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Brahms%2C_Johannes/5_Lieder%2C_Op.47/4_O_liebliche_Wangen/lc5659823.mscx |
+| os_bantock_granville_lc6211549 | 2 The Ghost Road | Bantock, Granville | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Bantock%2C_Granville/5_Songs_from_the_Chinese_Poets%2C_1st_Series/2_The_Ghost_Road/lc6211549.mscx |
+| os_boulanger_lili_lc5855622 | 03 Parfois, je suis triste | Boulanger, Lili | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Boulanger%2C_Lili/Clairi%C3%A8res_dans_le_ciel/03_Parfois%2C_je_suis_triste/lc5855622.mscx |
 | os_bizet_georges_lc5079512 | 3 Sonnet | Bizet, Georges | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Bizet%2C_Georges/Feuilles_d%E2%80%99album/3_Sonnet/lc5079512.mscx |
 | os_brahms_johannes_lc5654485 | 4 Der Schmied | Brahms, Johannes | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Brahms%2C_Johannes/5_Poems%2C_Op.19/4_Der_Schmied/lc5654485.mscx |
+| os_boulanger_lili_lc5884544 | 09 Les lilas qui avaient fleuri | Boulanger, Lili | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Boulanger%2C_Lili/Clairi%C3%A8res_dans_le_ciel/09_Les_lilas_qui_avaient_fleuri/lc5884544.mscx |
 | os_brahms_johannes_lc5098632 | 4 Volkslied | Brahms, Johannes | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Brahms%2C_Johannes/6_Songs%2C_Op.7/4_Volkslied/lc5098632.mscx |
-| os_beach_amy_lc6245972 | 2 Wir drei | Beach, Amy | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Beach%2C_Amy/4_Songs%2C_Op.51/2_Wir_drei/lc6245972.mscx |
 | os_brahms_johannes_lc5071654 | 3 Die Schale der Vergessenheit | Brahms, Johannes | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Brahms%2C_Johannes/4_Ges%C3%A4nge%2C_Op.46/3_Die_Schale_der_Vergessenheit/lc5071654.mscx |
+| os_beach_amy_lc6245972 | 2 Wir drei | Beach, Amy | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Beach%2C_Amy/4_Songs%2C_Op.51/2_Wir_drei/lc6245972.mscx |
 | os_boulton_harold_lc6403758 | 02 Cradle Song | Boulton, Harold | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Boulton%2C_Harold/12_New_Songs/02_Cradle_Song/lc6403758.mscx |
 | os_bizet_georges_lc6903757 | 16 La coccinelle | Bizet, Georges | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Bizet%2C_Georges/20_M%C3%A9lodies%2C_Op.21/16_La_coccinelle/lc6903757.mscx |
-| os_beethoven_ludwig_van_lc5125008 | 6 Busslied | Beethoven, Ludwig van | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Beethoven%2C_Ludwig_van/6_Lieder%2C_Op.48/6_Busslied/lc5125008.mscx |
 | os_brahms_johannes_lc5098690 | 4 Juchhe! | Brahms, Johannes | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Brahms%2C_Johannes/6_Songs%2C_Op.6/4_Juchhe%21/lc5098690.mscx |
 | os_brahms_johannes_lc5098678 | 6 Lied | Brahms, Johannes | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Brahms%2C_Johannes/6_Songs%2C_Op.3/6_Lied/lc5098678.mscx |
+| os_beethoven_ludwig_van_lc5125008 | 6 Busslied | Beethoven, Ludwig van | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Beethoven%2C_Ludwig_van/6_Lieder%2C_Op.48/6_Busslied/lc5125008.mscx |
 | os_abrams_harriett_lc6583966 | The Orphan’s Prayer | Abrams, Harriett | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Abrams%2C_Harriett/_/The_Orphan%E2%80%99s_Prayer/lc6583966.mscx |
 | os_bonis_mel_lc6635391 | Le chat sur le toit, Op.93 | Bonis, Mel | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Bonis%2C_Mel/_/Le_chat_sur_le_toit%2C_Op.93/lc6635391.mscx |
 | os_brahms_johannes_lc5067672 | 4 Das Lied vom Herrn von Falkenstein | Brahms, Johannes | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Brahms%2C_Johannes/4_Songs%2C_Op.43/4_Das_Lied_vom_Herrn_von_Falkenstein/lc5067672.mscx |
 | os_beethoven_ludwig_van_lc6491431 | 6 Lied | Beethoven, Ludwig van | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Beethoven%2C_Ludwig_van/8_Lieder%2C_Op.52/6_Lied/lc6491431.mscx |
 | os_boulanger_lili_lc5861752 | 06 Si tout ceci n’est qu’un pauvre rêve | Boulanger, Lili | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Boulanger%2C_Lili/Clairi%C3%A8res_dans_le_ciel/06_Si_tout_ceci_n%E2%80%99est_qu%E2%80%99un_pauvre_r%C3%AAve/lc5861752.mscx |
 | os_brahms_johannes_lc5639135 | 6 Nachtigallen schwingen lustig | Brahms, Johannes | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Brahms%2C_Johannes/6_Songs%2C_Op.6/6_Nachtigallen_schwingen_lustig/lc5639135.mscx |
-| os_boulton_harold_lc6405467 | 05 In Summer Weather | Boulton, Harold | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Boulton%2C_Harold/12_New_Songs/05_In_Summer_Weather/lc6405467.mscx |
 | os_brahms_johannes_lc5700433 | 1 Am Sonntag Morgen | Brahms, Johannes | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Brahms%2C_Johannes/5_Lieder%2C_Op.49/1_Am_Sonntag_Morgen/lc5700433.mscx |
 | os_brahms_johannes_lc5153813 | 1 Von ewiger Liebe | Brahms, Johannes | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Brahms%2C_Johannes/4_Songs%2C_Op.43/1_Von_ewiger_Liebe/lc5153813.mscx |
+| os_boulton_harold_lc6405467 | 05 In Summer Weather | Boulton, Harold | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Boulton%2C_Harold/12_New_Songs/05_In_Summer_Weather/lc6405467.mscx |
 | os_beethoven_ludwig_van_lc6491353 | 3 Das Liedchen von der Ruhe | Beethoven, Ludwig van | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Beethoven%2C_Ludwig_van/8_Lieder%2C_Op.52/3_Das_Liedchen_von_der_Ruhe/lc6491353.mscx |
 | os_brahms_johannes_lc4978492 | 5 Abenddämmerung | Brahms, Johannes | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Brahms%2C_Johannes/5_Lieder%2C_Op.49/5_Abendd%C3%A4mmerung/lc4978492.mscx |
 | os_bizet_georges_lc6888209 | 05 Rêve de la bien-aimée | Bizet, Georges | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Bizet%2C_Georges/20_M%C3%A9lodies%2C_Op.21/05_R%C3%AAve_de_la_bien-aim%C3%A9e/lc6888209.mscx |
-| os_bizet_georges_lc6908450 | 20 Tarentelle | Bizet, Georges | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Bizet%2C_Georges/20_M%C3%A9lodies%2C_Op.21/20_Tarentelle/lc6908450.mscx |
 | os_bizet_georges_lc5079521 | 4 Guitare | Bizet, Georges | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Bizet%2C_Georges/Feuilles_d%E2%80%99album/4_Guitare/lc5079521.mscx |
 | bishophr_homeshome | Home, Sweet Home | Sir Henry Rowley Bishop | PD | https://www.mutopiaproject.org/ftp/BishopHR/homeshome/homeshome.ly |
+| os_boulton_harold_lc6403636 | 01 Constancy | Boulton, Harold | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Boulton%2C_Harold/12_New_Songs/01_Constancy/lc6403636.mscx |
 | kiallmarkgf_oakbucket | The Old Oaken Bucket（1826） | George F. Kiallmark | PD | https://www.mutopiaproject.org/ftp/KiallmarkGF/oakbucket/oakbucket.ly |
 | galileiv_saltarello | Saltarello | Vincenzo Galilei | PD | https://www.mutopiaproject.org/ftp/GalileiV/saltarello/saltarello.ly |
-| os_brahms_johannes_lc5098672 | 5 In der Fremde | Brahms, Johannes | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Brahms%2C_Johannes/6_Songs%2C_Op.3/5_In_der_Fremde/lc5098672.mscx |
-| os_boulton_harold_lc6403636 | 01 Constancy | Boulton, Harold | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Boulton%2C_Harold/12_New_Songs/01_Constancy/lc6403636.mscx |
 | os_brahms_johannes_lc5098713 | 3 Sehnsucht | Brahms, Johannes | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Brahms%2C_Johannes/5_Lieder%2C_Op.49/3_Sehnsucht/lc5098713.mscx |
-| os_bizet_georges_lc6901078 | 11 Berceuse | Bizet, Georges | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Bizet%2C_Georges/20_M%C3%A9lodies%2C_Op.21/11_Berceuse/lc6901078.mscx |
 | os_bizet_georges_lc6906944 | 19 L’esprit saint | Bizet, Georges | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Bizet%2C_Georges/20_M%C3%A9lodies%2C_Op.21/19_L%E2%80%99esprit_saint/lc6906944.mscx |
+| os_brahms_johannes_lc5098672 | 5 In der Fremde | Brahms, Johannes | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Brahms%2C_Johannes/6_Songs%2C_Op.3/5_In_der_Fremde/lc5098672.mscx |
 | telemanngp_telemanngp_canons_sonate1 | Première sonate en duo | Georg Philipp Telemann | PD | https://www.mutopiaproject.org/ftp/TelemannGP/TelemannGP-canons-sonate1/TelemannGP-canons-sonate1.ly |
-| os_brahms_johannes_lc5004701 | 3 Liebe und Frühling II | Brahms, Johannes | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Brahms%2C_Johannes/6_Songs%2C_Op.3/3_Liebe_und_Fr%C3%BChling_II/lc5004701.mscx |
+| os_bizet_georges_lc6908450 | 20 Tarentelle | Bizet, Georges | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Bizet%2C_Georges/20_M%C3%A9lodies%2C_Op.21/20_Tarentelle/lc6908450.mscx |
 | os_bizet_georges_lc6877589 | 03 Vieille chanson | Bizet, Georges | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Bizet%2C_Georges/20_M%C3%A9lodies%2C_Op.21/03_Vieille_chanson/lc6877589.mscx |
 | turpint_turpinhar | THE HARLEM RAG. | Tom Turpin | PD | https://www.mutopiaproject.org/ftp/TurpinT/turpinhar/turpinhar.ly |
 | os_boulton_harold_lc6404150 | 03 Love’s Journey | Boulton, Harold | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Boulton%2C_Harold/12_New_Songs/03_Love%E2%80%99s_Journey/lc6404150.mscx |
 | pleyelij_pleyel_menuett | Menuett | Ignaz Joseph Pleyel | PD | https://www.mutopiaproject.org/ftp/PleyelIJ/pleyel-menuett/pleyel-menuett.ly |
 | os_bizet_georges_lc6898041 | 09 Pastorale | Bizet, Georges | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Bizet%2C_Georges/20_M%C3%A9lodies%2C_Op.21/09_Pastorale/lc6898041.mscx |
 | os_barns_ethel_lc6586696 | Sleep, Weary Heart | Barns, Ethel | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Barns%2C_Ethel/_/Sleep%2C_Weary_Heart/lc6586696.mscx |
+| os_brahms_johannes_lc5004701 | 3 Liebe und Frühling II | Brahms, Johannes | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Brahms%2C_Johannes/6_Songs%2C_Op.3/3_Liebe_und_Fr%C3%BChling_II/lc5004701.mscx |
 | os_barnby_joseph_lc6479829 | To England | Barnby, Joseph | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Barnby%2C_Joseph/_/To_England/lc6479829.mscx |
+| os_bizet_georges_lc6901078 | 11 Berceuse | Bizet, Georges | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Bizet%2C_Georges/20_M%C3%A9lodies%2C_Op.21/11_Berceuse/lc6901078.mscx |
 | os_brahms_johannes_lc5636215 | 1 Spanisches Lied | Brahms, Johannes | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Brahms%2C_Johannes/6_Songs%2C_Op.6/1_Spanisches_Lied/lc5636215.mscx |
 | os_beethoven_ludwig_van_lc6491478 | 8 Das Blümchen Wunderhold | Beethoven, Ludwig van | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Beethoven%2C_Ludwig_van/8_Lieder%2C_Op.52/8_Das_Bl%C3%BCmchen_Wunderhold/lc6491478.mscx |
-| os_brahms_johannes_lc5084888 | 1 Die Kränze | Brahms, Johannes | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Brahms%2C_Johannes/4_Ges%C3%A4nge%2C_Op.46/1_Die_Kr%C3%A4nze/lc5084888.mscx |
 | os_boulton_harold_lc6404394 | 04 Truant Wings | Boulton, Harold | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Boulton%2C_Harold/12_New_Songs/04_Truant_Wings/lc6404394.mscx |
+| os_boulanger_lili_lc5864781 | 07 Nous nous aimerons tant | Boulanger, Lili | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Boulanger%2C_Lili/Clairi%C3%A8res_dans_le_ciel/07_Nous_nous_aimerons_tant/lc5864781.mscx |
+| os_brahms_johannes_lc5084888 | 1 Die Kränze | Brahms, Johannes | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Brahms%2C_Johannes/4_Ges%C3%A4nge%2C_Op.46/1_Die_Kr%C3%A4nze/lc5084888.mscx |
 | os_brahms_johannes_lc5695716 | 1 Vor dem Fenster | Brahms, Johannes | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Brahms%2C_Johannes/8_Lieder_and_Romances%2C_Op.14/1_Vor_dem_Fenster/lc5695716.mscx |
 | os_brahms_johannes_lc6686901 | 2 Ich wandte mich und sahe | Brahms, Johannes | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Brahms%2C_Johannes/4_Serious_Songs%2C_Op.121/2_Ich_wandte_mich_und_sahe/lc6686901.mscx |
 | os_bizet_georges_lc6901197 | 12 La chanson du fou | Bizet, Georges | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Bizet%2C_Georges/20_M%C3%A9lodies%2C_Op.21/12_La_chanson_du_fou/lc6901197.mscx |
 | os_beethoven_ludwig_van_lc6488630 | 1 Urians Reise um die Welt | Beethoven, Ludwig van | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Beethoven%2C_Ludwig_van/8_Lieder%2C_Op.52/1_Urians_Reise_um_die_Welt/lc6488630.mscx |
-| os_brahms_johannes_lc5667745 | 5 An eine Äolsharfe | Brahms, Johannes | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Brahms%2C_Johannes/5_Poems%2C_Op.19/5_An_eine_%C3%84olsharfe/lc5667745.mscx |
 | mercadantes_nelseggioplacido | NEL SEGGIO PLACIDO（From Opera Andronico (1821)） | Saverio MERCADANTE | PD | https://www.mutopiaproject.org/ftp/MercadanteS/NelSeggioPlacido/NelSeggioPlacido.ly |
 | os_brahms_johannes_lc5153947 | 2 Die Mainacht | Brahms, Johannes | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Brahms%2C_Johannes/4_Songs%2C_Op.43/2_Die_Mainacht/lc5153947.mscx |
 | os_brahms_johannes_lc4904021 | 2 Liebe und Frühling I | Brahms, Johannes | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Brahms%2C_Johannes/6_Songs%2C_Op.3/2_Liebe_und_Fr%C3%BChling_I/lc4904021.mscx |
-| os_bizet_georges_lc5079502 | 2 Adieux à Suzon | Bizet, Georges | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Bizet%2C_Georges/Feuilles_d%E2%80%99album/2_Adieux_%C3%A0_Suzon/lc5079502.mscx |
-| os_boulanger_lili_lc5864781 | 07 Nous nous aimerons tant | Boulanger, Lili | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Boulanger%2C_Lili/Clairi%C3%A8res_dans_le_ciel/07_Nous_nous_aimerons_tant/lc5864781.mscx |
 | os_boulton_harold_lc6414608 | 11 To Welcome You | Boulton, Harold | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Boulton%2C_Harold/12_New_Songs/11_To_Welcome_You/lc6414608.mscx |
+| os_bizet_georges_lc5079502 | 2 Adieux à Suzon | Bizet, Georges | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Bizet%2C_Georges/Feuilles_d%E2%80%99album/2_Adieux_%C3%A0_Suzon/lc5079502.mscx |
 | weckmannm_mwp5v | Praeambulum A. 5. Vocum（ ） | Matthias Weckmann | PD | https://www.mutopiaproject.org/ftp/WeckmannM/MWP5V/MWP5V.ly |
 | brahmsj_lullabybrahms_c | Cancion de Cuna | Johannes Brahms | PD | https://www.mutopiaproject.org/ftp/BrahmsJ/LullabyBrahms-C/LullabyBrahms-C.ly |
 | os_brahms_johannes_lc5071629 | 5 Trost in Tränen | Brahms, Johannes | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Brahms%2C_Johannes/7_Lieder%2C_Op.48/5_Trost_in_Tr%C3%A4nen/lc5071629.mscx |
+| os_brahms_johannes_lc5667745 | 5 An eine Äolsharfe | Brahms, Johannes | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Brahms%2C_Johannes/5_Poems%2C_Op.19/5_An_eine_%C3%84olsharfe/lc5667745.mscx |
 | os_bonis_mel_lc6635424 | Allons prier! | Bonis, Mel | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Bonis%2C_Mel/_/Allons_prier%21/lc6635424.mscx |
 | os_abbott_jane_bingham_lc6583477 | Just for Today | Abbott, Jane Bingham | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Abbott%2C_Jane_Bingham/_/Just_for_Today/lc6583477.mscx |
 | os_beach_amy_lc6212193 | 2 Ah, Love, but a Day! | Beach, Amy | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Beach%2C_Amy/3_Browning_Songs%2C_Op.44/2_Ah%2C_Love%2C_but_a_Day%21/lc6212193.mscx |
 | smallwoodw_the_harebell | The Harebell | William Smallwood | PD | https://www.mutopiaproject.org/ftp/SmallwoodW/the_harebell/the_harebell.ly |
 | gauntletthj_irby | Irby | Henry J. Gauntlett (1805-1876), 1858 | PD | https://www.mutopiaproject.org/ftp/GauntlettHJ/irby/irby.ly |
 | os_bantock_granville_lc6211535 | 1 The Old Fisherman of the Mists and Waters | Bantock, Granville | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Bantock%2C_Granville/5_Songs_from_the_Chinese_Poets%2C_1st_Series/1_The_Old_Fisherman_of_the_Mists_and_Waters/lc6211535.mscx |
+| os_bantock_granville_lc6211559 | 4 The Celestial Weaver | Bantock, Granville | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Bantock%2C_Granville/5_Songs_from_the_Chinese_Poets%2C_1st_Series/4_The_Celestial_Weaver/lc6211559.mscx |
 | os_brahms_johannes_lc5069028 | 2 Scheiden und Meiden | Brahms, Johannes | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Brahms%2C_Johannes/5_Poems%2C_Op.19/2_Scheiden_und_Meiden/lc5069028.mscx |
+| os_brahms_johannes_lc5695728 | 2 Vom verwundeten Knaben | Brahms, Johannes | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Brahms%2C_Johannes/8_Lieder_and_Romances%2C_Op.14/2_Vom_verwundeten_Knaben/lc5695728.mscx |
 | os_beach_amy_lc6245974 | 4 Je demande à l’oiseau | Beach, Amy | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Beach%2C_Amy/4_Songs%2C_Op.51/4_Je_demande_%C3%A0_l%E2%80%99oiseau/lc6245974.mscx |
 | os_brahms_johannes_lc5071668 | 2 Magyarisch | Brahms, Johannes | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Brahms%2C_Johannes/4_Ges%C3%A4nge%2C_Op.46/2_Magyarisch/lc5071668.mscx |
-| os_bantock_granville_lc6211559 | 4 The Celestial Weaver | Bantock, Granville | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Bantock%2C_Granville/5_Songs_from_the_Chinese_Poets%2C_1st_Series/4_The_Celestial_Weaver/lc6211559.mscx |
 | os_beethoven_ludwig_van_lc5121692 | 5 Gottes Macht und Vorsehung | Beethoven, Ludwig van | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Beethoven%2C_Ludwig_van/6_Lieder%2C_Op.48/5_Gottes_Macht_und_Vorsehung/lc5121692.mscx |
 | os_beethoven_ludwig_van_lc6491461 | 7 Marmotte | Beethoven, Ludwig van | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Beethoven%2C_Ludwig_van/8_Lieder%2C_Op.52/7_Marmotte/lc6491461.mscx |
 | os_abrams_harriett_lc6583907 | Crazy Jane | Abrams, Harriett | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Abrams%2C_Harriett/_/Crazy_Jane/lc6583907.mscx |
@@ -139,19 +140,18 @@
 | abtf_swallows | When the Swallows Homeward Fly（c. 1846） | Franz Abt | PD | https://www.mutopiaproject.org/ftp/AbtF/swallows/swallows.ly |
 | claribel_oldsong | I Cannot Sing the Old Songs | Claribel | PD | https://www.mutopiaproject.org/ftp/Claribel/oldsong/oldsong.ly |
 | telemanngp_telemanngp_canons_sonate2 | Seconde sonate en duo | Georg Philipp Telemann | PD | https://www.mutopiaproject.org/ftp/TelemannGP/TelemannGP-canons-sonate2/TelemannGP-canons-sonate2.ly |
-| os_brahms_johannes_lc5695728 | 2 Vom verwundeten Knaben | Brahms, Johannes | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Brahms%2C_Johannes/8_Lieder_and_Romances%2C_Op.14/2_Vom_verwundeten_Knaben/lc5695728.mscx |
+| os_bizet_georges_lc6877413 | 01 Chanson d’avril | Bizet, Georges | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Bizet%2C_Georges/20_M%C3%A9lodies%2C_Op.21/01_Chanson_d%E2%80%99avril/lc6877413.mscx |
 | os_bizet_georges_lc5079527 | 5 Rose d’Amour | Bizet, Georges | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Bizet%2C_Georges/Feuilles_d%E2%80%99album/5_Rose_d%E2%80%99Amour/lc5079527.mscx |
 | os_brahms_johannes_lc5098700 | 3 Nachwirkung | Brahms, Johannes | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Brahms%2C_Johannes/6_Songs%2C_Op.6/3_Nachwirkung/lc5098700.mscx |
-| os_beach_amy_lc6212179 | 1 The Year’s at the Spring | Beach, Amy | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Beach%2C_Amy/3_Browning_Songs%2C_Op.44/1_The_Year%E2%80%99s_at_the_Spring/lc6212179.mscx |
 | ellorj_diadem | Diadem | J. Ellor | PD | https://www.mutopiaproject.org/ftp/EllorJ/diadem/diadem.ly |
+| os_beach_amy_lc6212179 | 1 The Year’s at the Spring | Beach, Amy | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Beach%2C_Amy/3_Browning_Songs%2C_Op.44/1_The_Year%E2%80%99s_at_the_Spring/lc6212179.mscx |
 | os_beethoven_ludwig_van_lc6491411 | 5 Mollys Abschied | Beethoven, Ludwig van | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Beethoven%2C_Ludwig_van/8_Lieder%2C_Op.52/5_Mollys_Abschied/lc6491411.mscx |
-| os_brahms_johannes_lc5098625 | 5 Die Trauernde | Brahms, Johannes | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Brahms%2C_Johannes/6_Songs%2C_Op.7/5_Die_Trauernde/lc5098625.mscx |
-| os_boulanger_lili_lc5901729 | 11 Par ce que j’ai souffert | Boulanger, Lili | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Boulanger%2C_Lili/Clairi%C3%A8res_dans_le_ciel/11_Par_ce_que_j%E2%80%99ai_souffert/lc5901729.mscx |
-| os_bizet_georges_lc6877413 | 01 Chanson d’avril | Bizet, Georges | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Bizet%2C_Georges/20_M%C3%A9lodies%2C_Op.21/01_Chanson_d%E2%80%99avril/lc6877413.mscx |
-| os_boulanger_lili_lc5902873 | 13 Demain fera un an | Boulanger, Lili | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Boulanger%2C_Lili/Clairi%C3%A8res_dans_le_ciel/13_Demain_fera_un_an/lc5902873.mscx |
 | os_beethoven_ludwig_van_lc5115311 | 1 Bitten | Beethoven, Ludwig van | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Beethoven%2C_Ludwig_van/6_Lieder%2C_Op.48/1_Bitten/lc5115311.mscx |
+| os_boulanger_lili_lc5901729 | 11 Par ce que j’ai souffert | Boulanger, Lili | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Boulanger%2C_Lili/Clairi%C3%A8res_dans_le_ciel/11_Par_ce_que_j%E2%80%99ai_souffert/lc5901729.mscx |
+| os_boulanger_lili_lc5902873 | 13 Demain fera un an | Boulanger, Lili | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Boulanger%2C_Lili/Clairi%C3%A8res_dans_le_ciel/13_Demain_fera_un_an/lc5902873.mscx |
 | os_boulanger_lili_lc5901950 | 12 Je garde une médaille d’elle | Boulanger, Lili | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Boulanger%2C_Lili/Clairi%C3%A8res_dans_le_ciel/12_Je_garde_une_m%C3%A9daille_d%E2%80%99elle/lc5901950.mscx |
 | mooret_lrose | The Last Rose of Summer | Thomas Moore | PD | https://www.mutopiaproject.org/ftp/MooreT/lrose/lrose.ly |
+| os_brahms_johannes_lc5098625 | 5 Die Trauernde | Brahms, Johannes | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Brahms%2C_Johannes/6_Songs%2C_Op.7/5_Die_Trauernde/lc5098625.mscx |
 | bachjs_nun_komm_28 | 28. Nun komm, der Heiden Heiland. | arr. and harm. J.S. Bach | PD | https://www.mutopiaproject.org/ftp/BachJS/Nun_komm.28/Nun_komm.28.ly |
 | os_brahms_johannes_lc5069022 | 1 Der Kuss | Brahms, Johannes | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Brahms%2C_Johannes/5_Poems%2C_Op.19/1_Der_Kuss/lc5069022.mscx |
 | woo59_fur_elise | エリーゼのために（Für Elise）（WoO 59） | Ludwig van Beethoven | PD | https://www.mutopiaproject.org/ftp/BeethovenLv/WoO59/fur_Elise_WoO59/fur_Elise_WoO59.ly |
@@ -163,8 +163,8 @@
 | os_brahms_johannes_lc5705502 | 6 Vergangen ist mir Glück und Heil | Brahms, Johannes | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Brahms%2C_Johannes/7_Lieder%2C_Op.48/6_Vergangen_ist_mir_Gl%C3%BCck_und_Heil/lc5705502.mscx |
 | ecclesh_sonata | Sonata | Henri Eccles | PD | https://www.mutopiaproject.org/ftp/EcclesH/sonata/sonata.ly |
 | gruberfx_stille_nacht | Stille  Nacht | Franz Gruber | PD | https://www.mutopiaproject.org/ftp/GruberFX/stille_nacht/stille_nacht.ly |
-| willisrs_carol | Carol | Richard Storrs Willis (1819-1900), 1850 | PD | https://www.mutopiaproject.org/ftp/WillisRS/carol/carol.ly |
 | os_bizet_georges_lc6895581 | 08 Ma vie a son secret | Bizet, Georges | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Bizet%2C_Georges/20_M%C3%A9lodies%2C_Op.21/08_Ma_vie_a_son_secret/lc6895581.mscx |
+| willisrs_carol | Carol | Richard Storrs Willis (1819-1900), 1850 | PD | https://www.mutopiaproject.org/ftp/WillisRS/carol/carol.ly |
 | os_boulton_harold_lc6407509 | 07 A Song of the South | Boulton, Harold | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Boulton%2C_Harold/12_New_Songs/07_A_Song_of_the_South/lc6407509.mscx |
 | doanewh_togodbetheglory | To God be the Glory | W. H. Doane | PD | https://www.mutopiaproject.org/ftp/DoaneWH/ToGodBeTheGlory/ToGodBeTheGlory.ly |
 | os_boulton_harold_lc6405594 | 06 Robin Sly | Boulton, Harold | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Boulton%2C_Harold/12_New_Songs/06_Robin_Sly/lc6405594.mscx |
@@ -186,13 +186,13 @@
 | os_brahms_johannes_lc5695734 | 3 Murrays Ermordung | Brahms, Johannes | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Brahms%2C_Johannes/8_Lieder_and_Romances%2C_Op.14/3_Murrays_Ermordung/lc5695734.mscx |
 | os_bizet_georges_lc6877530 | 02 Le matin | Bizet, Georges | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Bizet%2C_Georges/20_M%C3%A9lodies%2C_Op.21/02_Le_matin/lc6877530.mscx |
 | lutherm_ein_feste_burg | Ein' Feste Burg | Martin Luther (1483-1546), ca. 1529 | PD | https://www.mutopiaproject.org/ftp/LutherM/ein_feste_burg/ein_feste_burg.ly |
-| os_brahms_johannes_lc5071622 | 2 Der Überläufer | Brahms, Johannes | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Brahms%2C_Johannes/7_Lieder%2C_Op.48/2_Der_%C3%9Cberl%C3%A4ufer/lc5071622.mscx |
-| os_brahms_johannes_lc6686592 | 1 Denn es gehet dem Menschen wie dem Vieh | Brahms, Johannes | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Brahms%2C_Johannes/4_Serious_Songs%2C_Op.121/1_Denn_es_gehet_dem_Menschen_wie_dem_Vieh/lc6686592.mscx |
+| os_boulanger_lili_lc5983777 | Dans l’immense tristesse | Boulanger, Lili | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Boulanger%2C_Lili/_/Dans_l%E2%80%99immense_tristesse/lc5983777.mscx |
 | traditional_terra_beata | Terra Beata | Traditional; English melody arr. Franklin Lawrence Shepphard | PD | https://www.mutopiaproject.org/ftp/Traditional/terra_beata/terra_beata.ly |
 | os_beethoven_ludwig_van_lc6491377 | 4 Mailied | Beethoven, Ludwig van | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Beethoven%2C_Ludwig_van/8_Lieder%2C_Op.52/4_Mailied/lc6491377.mscx |
-| os_boulanger_lili_lc5983777 | Dans l’immense tristesse | Boulanger, Lili | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Boulanger%2C_Lili/_/Dans_l%E2%80%99immense_tristesse/lc5983777.mscx |
 | mendelssohn_bartholdyf_mendelssohn | Mendelssohn | Felix Mendelssohn-Bartholdy | PD | https://www.mutopiaproject.org/ftp/Mendelssohn-BartholdyF/mendelssohn/mendelssohn.ly |
+| os_brahms_johannes_lc6686592 | 1 Denn es gehet dem Menschen wie dem Vieh | Brahms, Johannes | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Brahms%2C_Johannes/4_Serious_Songs%2C_Op.121/1_Denn_es_gehet_dem_Menschen_wie_dem_Vieh/lc6686592.mscx |
 | traditional_st_denio | St. Denio | Traditional; Welsh melody arr. John Roberts (1822-1877), 1839 | PD | https://www.mutopiaproject.org/ftp/Traditional/st_denio/st_denio.ly |
+| os_brahms_johannes_lc5071636 | 7 Herbstgefühl | Brahms, Johannes | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Brahms%2C_Johannes/7_Lieder%2C_Op.48/7_Herbstgef%C3%BChl/lc5071636.mscx |
 | os_beethoven_ludwig_van_lc5121134 | 4 Die Ehre Gottes aus der Natur | Beethoven, Ludwig van | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Beethoven%2C_Ludwig_van/6_Lieder%2C_Op.48/4_Die_Ehre_Gottes_aus_der_Natur/lc5121134.mscx |
 | judewh_galilee_jude | Galilee | William H. Jude (1851-1922), 1874 | PD | https://www.mutopiaproject.org/ftp/JudeWH/galilee_jude/galilee_jude.ly |
 | williamsr_llanfair | Llanfair | Robert Williams (1782-1818), 1817 | PD | https://www.mutopiaproject.org/ftp/WilliamsR/llanfair/llanfair.ly |
@@ -203,8 +203,8 @@
 | dykesjb_melita | Melita | John Bacchus Dykes (1823-1876), 1861 | PD | https://www.mutopiaproject.org/ftp/DykesJB/melita/melita.ly |
 | wyethj_nettleton | Netteton | John Wyeth (1770-1858), 1813 | PD | https://www.mutopiaproject.org/ftp/WyethJ/nettleton/nettleton.ly |
 | teschnerm_st_theodulph | St. Theodulph | Melchior Teschner (1584-1635), 1615 | PD | https://www.mutopiaproject.org/ftp/TeschnerM/st_theodulph/st_theodulph.ly |
-| os_brahms_johannes_lc5071636 | 7 Herbstgefühl | Brahms, Johannes | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Brahms%2C_Johannes/7_Lieder%2C_Op.48/7_Herbstgef%C3%BChl/lc5071636.mscx |
 | haydnjm_lyons | Lyons | Johann Michael Haydn (1737-1806) (possibly spurious); arr. William Gardiner (1770-1853), 1815 | PD | https://www.mutopiaproject.org/ftp/HaydnJM/lyons/lyons.ly |
+| os_brahms_johannes_lc5071622 | 2 Der Überläufer | Brahms, Johannes | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Brahms%2C_Johannes/7_Lieder%2C_Op.48/2_Der_%C3%9Cberl%C3%A4ufer/lc5071622.mscx |
 | doanewh_i_am_thine_o_lord | I Am Thine | William Howard Doane (1832-1915), 1875 | PD | https://www.mutopiaproject.org/ftp/DoaneWH/i_am_Thine_o_Lord/i_am_Thine_o_Lord.ly |
 | mannah_angels_story | Angel's Story | Arthur Henry Mann (1850-1929), 1881 | PD | https://www.mutopiaproject.org/ftp/MannAH/angels_story/angels_story.ly |
 | inallsj_fillmore | Fillmore | Jeremiah Inalls | PD | https://www.mutopiaproject.org/ftp/InallsJ/fillmore/fillmore.ly |
@@ -262,12 +262,12 @@
 | mendelssohn_bartholdyf_consolation_mendelssohn | Consolation (Mendelssohn) | Felix Mendelssohn-Bartholdy | PD | https://www.mutopiaproject.org/ftp/Mendelssohn-BartholdyF/consolation_mendelssohn/consolation_mendelssohn.ly |
 | dykesjb_nicaea | Nicaea | John Bacchus Dykes (1823-1876), 1861 | PD | https://www.mutopiaproject.org/ftp/DykesJB/nicaea/nicaea.ly |
 | monkwh_eventide | Eventide | William H. Monk (1823-1889), 1861 | PD | https://www.mutopiaproject.org/ftp/MonkWH/eventide/eventide.ly |
-| os_brahms_johannes_lc5654342 | 3 Sonntag | Brahms, Johannes | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Brahms%2C_Johannes/5_Lieder%2C_Op.47/3_Sonntag/lc5654342.mscx |
+| os_brahms_johannes_lc5067692 | 2 Der Frühling | Brahms, Johannes | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Brahms%2C_Johannes/6_Songs%2C_Op.6/2_Der_Fr%C3%BChling/lc5067692.mscx |
 | os_brahms_johannes_lc5667843 | 1 Liebestreu | Brahms, Johannes | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Brahms%2C_Johannes/6_Songs%2C_Op.3/1_Liebestreu/lc5667843.mscx |
+| os_brahms_johannes_lc5654342 | 3 Sonntag | Brahms, Johannes | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Brahms%2C_Johannes/5_Lieder%2C_Op.47/3_Sonntag/lc5654342.mscx |
 | methfessela_weihelied | Deutsches Weihelied | Albert Methfessel (1785–1869), 1811 | CC-BY | https://www.mutopiaproject.org/ftp/MethfesselA/Weihelied/Weihelied.ly |
 | os_beethoven_ludwig_van_lc6491340 | 2 Feuerfarb | Beethoven, Ludwig van | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Beethoven%2C_Ludwig_van/8_Lieder%2C_Op.52/2_Feuerfarb/lc6491340.mscx |
 | greiterm_old_113th | Old 113th | Matthaus Greiter (1500-1552), 1525 | PD | https://www.mutopiaproject.org/ftp/GreiterM/old_113th/old_113th.ly |
-| os_brahms_johannes_lc5067692 | 2 Der Frühling | Brahms, Johannes | CC0 | https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Brahms%2C_Johannes/6_Songs%2C_Op.6/2_Der_Fr%C3%BChling/lc5067692.mscx |
 | haydnfj_deutschlandlied | Das Lied der Deutschen | Joseph Haydn (1732–1809), 1797 | CC-BY | https://www.mutopiaproject.org/ftp/HaydnFJ/Deutschlandlied/Deutschlandlied.ly |
 | milanl_milan_pavan2 | Pavan 2 | Luis Milan | PD | https://www.mutopiaproject.org/ftp/MilanL/milan-pavan2/milan-pavan2.ly |
 | muellerw_abschied | Abschied von der Heimat | Wenzel Müller (1767–1835), 1828 | CC-BY | https://www.mutopiaproject.org/ftp/MuellerW/Abschied/Abschied.ly |
