@@ -11,7 +11,7 @@
   3. 生成した MIDI を Common/original/classical_music/ へ置く。
 
 注意:
-  - LilyPond（lilypond コマンド）が必要。標準ライブラリのみを使う。
+  - LilyPond（lilypond コマンド）が必要。Python は PyYAML（yaml）・mido・defusedxml を使う。
   - 原典の sha256 が一致しない場合は処理を止める（原典が変わったまま成果物を更新しないため）。
   - 外部通信は原典の取得だけに使う。
 """
@@ -107,7 +107,7 @@ def download_source(url, expected_sha256, dest):
         dest.write_bytes(response.read())
     # 取得したファイルの sha256 を検査する
     actual = hashlib.sha256(dest.read_bytes()).hexdigest()
-    if actual != expected_sha256:
+    if actual != expected_sha256.lower():
         raise ValueError(f"sha256 が一致しません: 期待={expected_sha256} 実際={actual}")
     return dest
 
@@ -349,10 +349,13 @@ def list_directory(url):
 #  "補足":["SA（継承）・NC（非営利）・ND（改変禁止）の付いたものは、配布と派生の条件が合わないため除外する"]}
 def license_code(header):
     text = header.lower()
+    restricted = any(word in text for word in ("sharealike", "share-alike", "noncommercial", "noderivative", "by-sa", "by-nc", "by-nd"))
+    # 制限付きの CC 表記と PD の表記が両方あれば、権利が曖昧なので採らない
+    if restricted and ("creative commons" in text or "licenses/" in text):
+        return ""
     if "public domain" in text:
         return "PD"
     # CC-BY の表記があり、制限（SA・NC・ND）が無いものだけを採る
-    restricted = any(word in text for word in ("sharealike", "share-alike", "noncommercial", "noderivative", "by-sa", "by-nc", "by-nd"))
     if ("creative commons attribution" in text or "licenses/by/" in text) and not restricted:
         return "CC-BY"
     return ""
@@ -755,7 +758,7 @@ def main():
             work["generated_on"] = datetime.date.today().isoformat()
             data.get("failed", {}).pop(work["id"], None)
             print(f"生成: {output.relative_to(REPO_ROOT)}")
-        except (RuntimeError, ValueError, OSError) as error:
+        except Exception as error:  # 壊れた原典（XML の欠け等）でも、他の作品の処理を止めない
             failed += 1
             # 失敗理由の先頭行を manifest の failed に残す（次回の発見で除外する）
             reason = str(error).strip().splitlines()[0][:200] if str(error).strip() else "不明"

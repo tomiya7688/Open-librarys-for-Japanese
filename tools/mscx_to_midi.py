@@ -197,7 +197,8 @@ def read_staff_notes(staff):
                             notes.append(entry)
                             tied = entry
                         # この音がタイの始まりなら、次の音へ延ばせるように覚えておく
-                        if note.find("Spanner[@type='Tie']") is not None or any(
+                        # タイの始まり（next を持つ）だけを覚える。タイの終わり（prev のみ）は覚えない
+                        if any(
                             s.get("type") == "Tie" and s.find("next") is not None
                             for s in note.findall("Spanner")
                         ):
@@ -248,6 +249,10 @@ def mscx_to_midi(source, out):
     return out
 
 
+# {"責務":{"main":"コマンドラインの引数から、MuseScore の .mscx を MIDI に変換する"},
+#  "処理":["引数の数を確かめる","mscx_to_midi で変換する","結果を標準出力に表示する"],
+#  "引数":{"argv":"コマンドラインの引数（プログラム名・入力・出力）"},
+#  "戻り値":{"exit_code":"0 は成功、1 は引数の誤り"}}
 def main(argv):
     if len(argv) != 3:
         print("使い方: python3 tools/mscx_to_midi.py 入力.mscx 出力.mid", file=sys.stderr)

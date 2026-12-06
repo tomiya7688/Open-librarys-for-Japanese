@@ -89,6 +89,9 @@ def score_wavs(items, work_dir):
     # 1件ずつ推論して、メモリの使用量を抑える
     outputs = main_predict(str(jsonl), ckpt=None, batch_size=1)
     # 同じ作品の区間は同じキーにまとめて、リストとして返す
+    # 件数が合わなければ、位置による対応がずれるため止める
+    if len(outputs) != len(items):
+        raise RuntimeError(f"採点の件数が一致しません: 入力 {len(items)} 件、出力 {len(outputs)} 件")
     scores = {}
     for (work_id, _), line in zip(items, outputs):
         scores.setdefault(work_id, []).append(json.loads(line))
