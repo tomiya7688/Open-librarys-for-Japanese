@@ -51,7 +51,7 @@ def is_grace(element):
 
 
 # {"責務":{"duration_of":"音符・休符の要素から、全音符を1とした長さを求める"},
-#  "処理":["durationType の音価を読む","付点の数だけ長さを足す","音符に連符の id があればその比、無ければ現在の連符の比を掛ける"],
+#  "処理":["duration 要素（実際の長さ）があれば、それを使う（2音符トレモロの各和音など）","無ければ durationType の音価を読み、付点の数だけ長さを足す","音符に連符の id があればその比、無ければ現在の連符の比を掛ける"],
 #  "引数":{"element":"Chord または Rest の要素","tuplets":"連符の id から比（Fraction）へのマップ","active":"現在の連符の比（Tuplet から endTuplet まで有効）"},
 #  "戻り値":{"length":"全音符を1とした長さ（分数）"},
 #  "エラー":{"ValueError":"未知の音価がある"},
@@ -60,6 +60,10 @@ def duration_of(element, tuplets, active=Fraction(1)):
     kind = element.findtext("durationType", default="quarter")
     if kind == "measure":
         return None
+    # 実際の長さ（duration）が書かれていれば、音価より優先する（2音符トレモロの各和音など）
+    actual = element.findtext("duration")
+    if actual:
+        return Fraction(actual)
     if kind not in DURATION_FRACTIONS:
         raise ValueError(f"未知の音価: {kind}")
     length = DURATION_FRACTIONS[kind]
