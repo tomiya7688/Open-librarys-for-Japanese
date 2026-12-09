@@ -162,6 +162,25 @@ class RepeatTests(unittest.TestCase):
         )
         self.assertEqual(m.playback_order(staff_of(body)), [0, 1, 0, 1, 2, 3, 0, 1, 0, 1, 2, 3])
 
+    # {"責務":{"test_track_splits_voices":"小節の直下の音符が track の番号で声部に分かれ、同じ声部の時刻は小節の先頭から進むことを確かめる"}}
+    def test_track_splits_voices(self):
+        body = (
+            '<Measure>'
+            '<Chord><durationType>half</durationType><Note><pitch>60</pitch></Note></Chord>'
+            '<tick>960</tick>'
+            '<Chord><track>5</track><durationType>half</durationType><Note><pitch>48</pitch></Note></Chord>'
+            '</Measure>'
+        )
+        measure = staff_of(body).find("Measure")
+        voices = m.measure_voices(measure)
+        self.assertEqual(len(voices), 2)
+        self.assertEqual([c.tag for c in voices[0]], ["Chord"])
+        self.assertEqual([c.tag for c in voices[1]], ["tick", "Chord"])
+        # 第2声部は小節の先頭から始まる（tick は、その音符の位置を指定する）
+        plan = ([0], True)
+        notes = m.read_staff_notes(staff_of(body), plan)
+        self.assertEqual(sorted(notes), sorted([[0, 960, 60], [960, 960, 48]]))
+
 
 if __name__ == "__main__":
     unittest.main()

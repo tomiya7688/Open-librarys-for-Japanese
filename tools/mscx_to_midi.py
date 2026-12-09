@@ -38,6 +38,8 @@ DURATION_FRACTIONS = {
     "128th": Fraction(1, 128),
 }
 DEFAULT_VELOCITY = 80
+# 1段に入る声部の数（MuseScore の track = 段の番号 × 4 + 声部の番号）
+VOICES_PER_STAFF = 4
 # 反復記号（endRepeat）の回数が無いときの既定値（2回＝1回くり返す）
 DEFAULT_REPEAT_COUNT = 2
 # 演奏する小節の数の上限（反復の回数が大きすぎる譜面を止めるため）
@@ -99,15 +101,29 @@ def measure_length(measure, time_sig):
 
 
 # {"責務":{"measure_voices":"小節の中の全声部について、要素の一覧を返す"},
-#  "処理":["第1声部は小節の直下の要素として置かれるため、それを1つ目の声部にする","第2声部以降は voice 要素で包まれているため、その中身を順に加える"],
+#  "処理":["小節の直下の音符を、track の番号（段の番号 × 4 + 声部の番号）で声部に分ける","音符の前の tick や連符などの要素は、次の音符の声部に渡す","第2声部以降で voice 要素に包まれたものは、その中身を後ろに加える"],
 #  "引数":{"measure":"小節の要素"},
 #  "戻り値":{"voices":"声部ごとの要素の配列（第1声部が先頭）"},
-#  "補足":["MuseScore は第1声部を voice で包まない。これを読み落とすと、音符が丸ごと欠ける"]}
+#  "補足":["MuseScore は第1声部を voice で包まない。これを読み落とすと、音符が丸ごと欠ける","第2声部が小節の直下に置かれる譜面があり、分けずに読むと声部の音が重なって拍子を超える"]}
 def measure_voices(measure):
-    # 第1声部: 小節の直下にある要素（voice 以外）
-    first = [child for child in measure if child.tag != "voice"]
-    # 第2声部以降: voice 要素の中身
-    others = [list(voice) for voice in measure.findall("voice")]
+    # 小節の直下にある要素（voice 以外）を、音符の track（段の中の声部の番号）で声部に分ける
+    by_track = {}
+    # 音符の前に来た、時刻や連符などの要素（次の音符の声部へ渡す）
+    pending = []
+    for child in measure:
+        if child.tag == "voice":
+            continue
+        if child.tag in ("Chord", "Rest"):
+            track = int(child.findtext("track") or 0) % VOICES_PER_STAFF
+            by_track.setdefault(track, []).extend(pending + [child])
+            pending = []
+        else:
+            pending.append(child)
+    # 音符の無い末尾の要素は、第1声部へ置く
+    first = by_track.pop(0, []) + pending
+    # 第2声部以降（小節の直下の分）と、voice 要素の中身
+    others = [by_track[k] for k in sorted(by_track)]
+    others += [list(voice) for voice in measure.findall("voice")]
     return [first] + others
 
 
@@ -117,9 +133,12 @@ def measure_voices(measure):
 #  "戻り値":{"start":"この小節の開始時刻（全音符の分数）"},
 #  "補足":["原譜の並びから計算した時刻は、拍の長さの読み違いで後の小節とずれることがある。MuseScore が tick を書いた小節では、その位置を正とする"]}
 def measure_start(measure, start):
-    ticks = measure.find("tick")
-    if ticks is not None and ticks.text:
-        return Fraction(int(ticks.text), TICKS_PER_BEAT * 4)
+    # 音符より前にある tick だけを、小節の開始時刻とみなす（途中の tick は声部の位置）
+    for child in measure:
+        if child.tag in ("Chord", "Rest", "voice"):
+            break
+        if child.tag == "tick" and child.text:
+            return Fraction(int(child.text), TICKS_PER_BEAT * 4)
     return start
 
 
