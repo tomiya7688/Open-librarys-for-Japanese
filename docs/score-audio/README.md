@@ -66,3 +66,101 @@
 - 段階1の音は、General MIDI の音源の音色です。録音の音色とは違います。
 - 段階2は、和音・拍子の推定・調の推定をしていません。
 - 段階3の精度は、音源ごとに確かめる必要があります。和音の表記・拍子の推定は、段階2と同じく未対応です。
+
+## 日本語名の対応
+
+英語名の公開関数に、日本語名の別名を付けたモジュールを `tools/日本語/` に置いています。英語名が正で、動作は同じです。英語モジュールとファイル名・関数名は変えていません。
+
+- 使い方: `tools/` を `sys.path` に入れたうえで、`from 日本語 import 楽譜MIDI変換` のように読み込み、`楽譜MIDI変換.楽譜をMIDIに変換(source, out)` のように呼びます。
+- 別名は def で包まず、代入で付けています（英語名と同じ関数オブジェクト）。対応は `tools/tests/test_japanese_wrappers.py` で確かめます。
+- 公開関数（`_` で始まらないもの）は、対応する日本語名を一つずつ持ちます。`build_classical_music` は、呼び出しに使う公開関数だけを別名にしています。
+
+### 楽譜MIDI変換.py（tools/mscx_to_midi.py）
+
+| 英語名 | 日本語名 |
+| --- | --- |
+| `is_grace` | `装飾音符か判定` |
+| `duration_of` | `音符の長さを求める` |
+| `measure_length` | `小節の長さを求める` |
+| `measure_voices` | `小節の声部を分ける` |
+| `measure_start` | `小節の開始時刻を求める` |
+| `measure_time_sig` | `小節の拍子を求める` |
+| `playback_order` | `演奏順を求める` |
+| `build_plan` | `演奏計画を作る` |
+| `played_measures` | `演奏する小節を順に返す` |
+| `read_score_tempo` | `テンポを読み取る` |
+| `read_staff_notes` | `段の音符を読み取る` |
+| `mscx_to_midi` | `楽譜をMIDIに変換` |
+| `main` | `実行` |
+
+### MIDI楽譜変換.py（tools/midi_to_score.py）
+
+| 英語名 | 日本語名 |
+| --- | --- |
+| `read_notes` | `MIDIの音符を読み取る` |
+| `fix_lane` | `声部の音を整える` |
+| `assign_voices` | `音を声部に振り分ける` |
+| `split_units` | `小節の線で区切る` |
+| `note_element` | `音符要素を作る` |
+| `timeline_pieces` | `音を小節ごとの音価に分ける` |
+| `voice_bars` | `声部を小節ごとに分ける` |
+| `part_element` | `楽器パートを作る` |
+| `midi_to_musicxml` | `MIDIを楽譜に変換` |
+| `main` | `実行` |
+
+### 楽譜音声変換.py（tools/score_to_audio.py）
+
+| 英語名 | 日本語名 |
+| --- | --- |
+| `to_midi` | `MIDIを用意する` |
+| `render_wav` | `WAVに書き出す` |
+| `main` | `実行` |
+
+### 音声MIDI変換.py（tools/audio_to_midi.py）
+
+| 英語名 | 日本語名 |
+| --- | --- |
+| `audio_to_midi` | `音源をMIDIに採譜` |
+| `main` | `実行` |
+
+### 設計書検査.py（tools/check_docs.py）
+
+| 英語名 | 日本語名 |
+| --- | --- |
+| `strip_code` | `コードを除く` |
+| `collect` | `文書を集める` |
+| `links_of` | `リンクを取り出す` |
+| `check_summary` | `冒頭の要約を検査する` |
+| `check_dir` | `設計書フォルダを検査する` |
+| `main` | `実行` |
+
+### リンク検査.py（tools/check_links.py）
+
+| 英語名 | 日本語名 |
+| --- | --- |
+| `check_document` | `文書のリンクを検査` |
+| `main` | `実行` |
+
+### クラシック音楽構築.py（tools/build_classical_music.py）
+
+| 英語名 | 日本語名 |
+| --- | --- |
+| `load_manifest_data` | `目録を読み込む` |
+| `save_manifest_data` | `目録を書き戻す` |
+| `validate_work` | `作品を検査する` |
+| `download_source` | `原典を取得する` |
+| `build_work` | `作品を構築する` |
+| `build_openscore_work` | `OpenScore作品を構築する` |
+| `discover_works` | `作品を探す` |
+| `discover_openscore` | `OpenScoreから作品を探す` |
+| `main` | `実行` |
+
+### クラシック音楽採点.py（tools/score_classical_music.py）
+
+| 英語名 | 日本語名 |
+| --- | --- |
+| `render_wav` | `WAVに変換する` |
+| `split_wav` | `WAVを区間に分割する` |
+| `score_wavs` | `WAVを採点する` |
+| `summarize_aesthetics` | `採点を集計する` |
+| `main` | `実行` |
