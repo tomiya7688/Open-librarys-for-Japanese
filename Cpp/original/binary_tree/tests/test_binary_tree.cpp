@@ -3,9 +3,25 @@
 #include <cassert>
 #include <vector>
 
+/*
+{
+  "責務": { "main": "BinarySearchTree の挿入・検索・走査・削除・コピー・clear を assert で検証するテスト" },
+  "処理": [
+    "空の木と挿入（重複含む）の結果を検証する",
+    "contains、size、各走査順の結果を検証する",
+    "erase の成功・失敗と走査結果を検証する",
+    "コピーの独立性と clear の結果を検証する"
+  ],
+  "引数": {},
+  "戻り値": { "int": "常に 0 を返す（失敗時は assert により異常終了する）" },
+  "副作用": {},
+  "エラー": { "assert 失敗": "期待値と異なる結果があった場合に異常終了する" }
+}
+*/
 int main() {
     olj::BinarySearchTree<int> tree;
 
+    // 初期状態は空であること
     assert(tree.empty());
 
     assert(tree.insert(8));
