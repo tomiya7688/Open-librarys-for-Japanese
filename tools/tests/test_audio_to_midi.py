@@ -23,6 +23,7 @@ ROUND_TRIP_READY = (
 )
 
 
+# {"責務":{"AudioToMidiTests":"音源→MIDI（採譜）の入力チェックと、往復の採譜試験を行う"}}
 class AudioToMidiTests(unittest.TestCase):
     # {"責務":{"test_missing_audio_raises":"入力の音源が無ければ FileNotFoundError になることを確かめる"}}
     def test_missing_audio_raises(self):
