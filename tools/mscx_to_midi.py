@@ -4,17 +4,19 @@
   MuseScore を使わずに、楽譜の XML を直接読んで MIDI を作ります。
 
 流れ:
-  1. 段（Staff）ごとに、小節・声部（voice）の順に音符と休符を読む。
-  2. 音価（durationType・付点・連符）から、各音の長さを拍で求める。
-  3. タイでつながる音は、1つの音にまとめる。
-  4. テンポ指定（Tempo）を MIDI のテンポにする。
-  5. 段ごとに1トラックの MIDI を書き出す。
+  1. 反復記号（くり返し・かっこ）から、演奏する小節の順を決める。
+  2. 段（Staff）ごとに、演奏する小節・声部（voice）の順に音符と休符を読む。
+  3. 音価（durationType・付点・連符）から、各音の長さを拍で求める。
+  4. タイでつながる音は、1つの音にまとめる。
+  5. テンポ指定（Tempo）を MIDI のテンポにする。
+  6. 段ごとに1トラックの MIDI を書き出す。
 
 注意:
-  - 反復記号（くり返し・かっこ）は展開しない（既知の制約）。
   - 装飾音符・装飾（アーティキュレーション）・歌詞は MIDI に入れない。
+  - 反復記号は、くり返し（startRepeat・endRepeat）と、かっこ（Volta）を展開する。入れ子の反復と D.C.・D.S.・Coda などの飛び先は展開しない（既知の制約）。
 """
 
+import re
 import sys
 
 import defusedxml.ElementTree as ET
@@ -36,6 +38,8 @@ DURATION_FRACTIONS = {
     "128th": Fraction(1, 128),
 }
 DEFAULT_VELOCITY = 80
+# 反復記号（endRepeat）の回数が無いときの既定値（2回＝1回くり返す）
+DEFAULT_REPEAT_COUNT = 2
 
 
 # {"責務":{"is_grace":"装飾音符（グレースノート）かどうかを判定する"},
@@ -105,6 +109,18 @@ def measure_voices(measure):
     return [first] + others
 
 
+# {"責務":{"measure_start":"小節の開始時刻を、tick 要素があればその絶対位置から求める"},
+#  "処理":["小節に tick 要素があれば、その値（480 ticks/四分音符 = 1920 ticks/全音符）を全音符の分数にする","無ければ、前の小節までの計算値をそのまま返す"],
+#  "引数":{"measure":"小節の要素","start":"計算上の開始時刻（全音符の分数）"},
+#  "戻り値":{"start":"この小節の開始時刻（全音符の分数）"},
+#  "補足":["原譜の並びから計算した時刻は、拍の長さの読み違いで後の小節とずれることがある。MuseScore が tick を書いた小節では、その位置を正とする"]}
+def measure_start(measure, start):
+    ticks = measure.find("tick")
+    if ticks is not None and ticks.text:
+        return Fraction(int(ticks.text), TICKS_PER_BEAT * 4)
+    return start
+
+
 # {"責務":{"measure_time_sig":"小節の中の拍子記号を先に読み、その小節の拍子を求める"},
 #  "処理":["小節の全声部から TimeSig 要素を探す","見つかれば拍子を更新する","見つからなければ前の拍子をそのまま返す"],
 #  "引数":{"measure":"小節の要素","time_sig":"前の小節までの拍子（全音符の分数）"},
@@ -118,42 +134,107 @@ def measure_time_sig(measure, time_sig):
     return time_sig
 
 
-# {"責務":{"read_score_tempo":"段の全小節から、テンポ指定を時刻つきで集める"},
-#  "処理":["小節ごとに、声部の Tempo 要素を探す","小節の開始時刻に、その拍あたりの BPM を記録する"],
+# {"責務":{"playback_order":"段の小節を、反復記号に従って演奏する順（小節番号の並び）にする"},
+#  "処理":["各小節のかっこ（Volta）の範囲と、対象の回を読む","小節を順にたどり、endRepeat のたびに開始の小節へ戻る（回数の既定は2）","対象でない回のかっこの小節は飛ばす"],
+#  "引数":{"staff":"段の要素"},
+#  "戻り値":{"order":"演奏する小節番号（0始まり）の配列"},
+#  "エラー":{"ValueError":"反復記号が終わらない（循環している）"},
+#  "補足":["かっこは Spanner（type=Volta）の開始側（next を持つもの）だけを使う","範囲は開始の小節から next/location/measures の小節数ぶん"]}
+def playback_order(staff):
+    measures = staff.findall("Measure")
+    count = len(measures)
+    # 各小節で有効なかっこの回（None は全回で演奏する）
+    endings = [None] * count
+    for index, measure in enumerate(measures):
+        for spanner in measure.iter("Spanner"):
+            if spanner.get("type") != "Volta" or spanner.find("next") is None:
+                continue
+            span = int(spanner.findtext("next/location/measures", default="1"))
+            allowed = {int(n) for n in re.findall(r"\d+", spanner.findtext("Volta/endings", default=""))}
+            for k in range(index, min(count, index + span)):
+                endings[k] = allowed or None
+    order = []
+    block_start = 0
+    # 開始の小節ごとに、戻った回数
+    jumps = {}
+    i = 0
+    while i < count:
+        if measures[i].find("startRepeat") is not None:
+            block_start = i
+        pass_no = jumps.get(block_start, 0) + 1
+        if endings[i] is None or pass_no in endings[i]:
+            order.append(i)
+        end = measures[i].find("endRepeat")
+        if end is not None:
+            times = int(end.text) if end.text else DEFAULT_REPEAT_COUNT
+            if pass_no < times:
+                jumps[block_start] = jumps.get(block_start, 0) + 1
+                i = block_start
+                if len(order) > 100000:
+                    raise ValueError("反復記号が終わらない（循環している）")
+                continue
+        i += 1
+    return order
+
+
+# {"責務":{"build_plan":"段の列から、演奏する小節の順と、tick で時刻を合わせるかどうかを決める"},
+#  "処理":["先頭の段から演奏順を求める","演奏順が元の順と同じなら、tick で時刻を合わせる","反復で順が変わるなら、tick を使わず演奏の時刻を積み上げる"],
 #  "引数":{"staves":"段の要素の配列"},
+#  "戻り値":{"plan":"(演奏する小節番号の配列, tick で時刻を合わせるか) の組"},
+#  "補足":["反復で位置が戻ると、tick（原譜の絶対位置）で合わせると時刻が逆戻りするため、使わない"]}
+def build_plan(staves):
+    order = playback_order(staves[0])
+    use_tick = order == list(range(len(staves[0].findall("Measure"))))
+    return order, use_tick
+
+
+# {"責務":{"played_measures":"段の演奏する小節を順に、開始時刻・拍子・長さつきで返す"},
+#  "処理":["演奏順に小節を取り出す","tick で合わせる場合は、小節の開始時刻を tick から求める","拍子と長さを求め、次の小節の開始時刻を積み上げる"],
+#  "引数":{"staff":"段の要素","order":"演奏する小節番号の配列","use_tick":"tick で時刻を合わせるか"},
+#  "戻り値":{"items":"(小節の要素, 開始時刻, 拍子, 長さ) を順に返す生成器（全音符の分数）"}}
+def played_measures(staff, order, use_tick):
+    measures = staff.findall("Measure")
+    time_sig = Fraction(1)
+    clock = Fraction(0)
+    for index in order:
+        measure = measures[index]
+        if use_tick:
+            clock = measure_start(measure, clock)
+        time_sig = measure_time_sig(measure, time_sig)
+        length = measure_length(measure, time_sig)
+        yield measure, clock, time_sig, length
+        clock += length
+
+
+# {"責務":{"read_score_tempo":"段の演奏する小節から、テンポ指定を時刻つきで集める"},
+#  "処理":["各段の演奏する小節を順にたどる","小節の声部から Tempo 要素を探す","小節の開始時刻に、その拍あたりの BPM を記録する"],
+#  "引数":{"staves":"段の要素の配列","plan":"build_plan の結果"},
 #  "戻り値":{"tempos":"(開始の tick, BPM) の配列（時刻順）"}}
-def read_score_tempo(staves):
+def read_score_tempo(staves, plan):
     found = {}
+    order, use_tick = plan
     for staff in staves:
-        start = Fraction(0)
-        time_sig = Fraction(1)
-        for measure in staff.findall("Measure"):
-            time_sig = measure_time_sig(measure, time_sig)
+        for measure, start, _, _ in played_measures(staff, order, use_tick):
             for voice in measure_voices(measure):
                 for element in voice:
                     if element.tag == "Tempo":
                         # MuseScore の tempo は拍（4分音符）あたりの秒数
                         bpm = float(element.findtext("tempo")) * 60
                         found[int(start * 4 * TICKS_PER_BEAT)] = round(bpm)
-            start += measure_length(measure, time_sig)
     return sorted(found.items())
 
 
-# {"責務":{"read_staff_notes":"1段の音符を、絶対時刻つきの音の一覧として読む"},
-#  "処理":["小節ごとに声部を順に読み、各声部の時刻を進める","音符は (開始, 長さ, 高さ) にして記録する","タイでつながる音は前の音を延ばす"],
-#  "引数":{"staff":"段の要素"},
+# {"責務":{"read_staff_notes":"1段の演奏する音符を、絶対時刻つきの音の一覧として読む"},
+#  "処理":["演奏する小節を順にたどり、各声部の時刻を小節の開始から進める","音符は (開始, 長さ, 高さ) にして記録する","タイでつながる音は前の音を延ばす"],
+#  "引数":{"staff":"段の要素","plan":"build_plan の結果"},
 #  "戻り値":{"notes":"(開始の tick, 長さの tick, 高さ) の配列"},
 #  "エラー":{"ValueError":"未知の音価がある"},
-#  "補足":["連符の比は Tuplet 要素（normalNotes / actualNotes）から求める"]}
-def read_staff_notes(staff):
+#  "補足":["連符の比は Tuplet 要素（normalNotes / actualNotes）から求める","同じ小節を反復で2回演奏すると、音も2回分になる"]}
+def read_staff_notes(staff, plan):
     notes = []
     open_ties = {}
-    start = Fraction(0)
-    time_sig = Fraction(1)
-    for measure in staff.findall("Measure"):
-        # 拍子を先に読み、その拍子で小節の長さを決める
-        time_sig = measure_time_sig(measure, time_sig)
-        length = measure_length(measure, time_sig)
+    order, use_tick = plan
+    for measure, start, time_sig, length in played_measures(staff, order, use_tick):
         # 声部ごとに、小節の先頭から時刻を進める（第1声部は小節の直下にある）
         for voice in measure_voices(measure):
             cursor = start
@@ -171,6 +252,9 @@ def read_staff_notes(staff):
                     active = Fraction(normal, actual)
                 elif element.tag == "endTuplet":
                     active = Fraction(1)
+                elif element.tag == "tick" and element.text:
+                    # 途中の tick は、後続の要素の絶対位置（480 ticks/四分音符）
+                    cursor = Fraction(int(element.text), TICKS_PER_BEAT * 4)
                 elif element.tag == "Rest":
                     dur = duration_of(element, tuplets, active)
                     if dur is None:
@@ -196,7 +280,6 @@ def read_staff_notes(staff):
                             entry = [tick_start, tick_len, pitch]
                             notes.append(entry)
                             tied = entry
-                        # この音がタイの始まりなら、次の音へ延ばせるように覚えておく
                         # タイの始まり（next を持つ）だけを覚える。タイの終わり（prev のみ）は覚えない
                         if any(
                             s.get("type") == "Tie" and s.find("next") is not None
@@ -204,13 +287,11 @@ def read_staff_notes(staff):
                         ):
                             open_ties[(pitch,)] = tied
                     cursor += dur
-            # 次の小節の先頭は、最も長い声部の終わりではなく、小節の長さで決める
-        start += length
     return notes
 
 
 # {"責務":{"mscx_to_midi":"MuseScore の .mscx を読み、MIDI を書き出す"},
-#  "処理":["XML を読む","段ごとに音符を集める","テンポを集める","段ごとのトラックを作って保存する"],
+#  "処理":["XML を読む","反復の演奏順を決める","段ごとに音符を集める","テンポを集める","段ごとのトラックを作って保存する"],
 #  "引数":{"source":"入力の .mscx のパス","out":"出力の .mid のパス"},
 #  "戻り値":{"out":"出力した MIDI のパス"},
 #  "エラー":{"ValueError":"音価や拍子が読めない","FileNotFoundError":"入力が無い"},
@@ -219,18 +300,19 @@ def mscx_to_midi(source, out):
     import mido
     root = ET.parse(str(source)).getroot()
     staves = root.find("Score").findall("Staff")
+    plan = build_plan(staves)
     midi = mido.MidiFile(type=1, ticks_per_beat=TICKS_PER_BEAT)
     # 1トラック目にテンポを置く
     meta = mido.MidiTrack()
     midi.tracks.append(meta)
     previous = 0
-    for tick, bpm in read_score_tempo(staves):
+    for tick, bpm in read_score_tempo(staves, plan):
         meta.append(mido.MetaMessage("set_tempo", tempo=mido.bpm2tempo(bpm), time=tick - previous))
         previous = tick
     meta.append(mido.MetaMessage("end_of_track", time=0))
     for staff in staves:
         events = []
-        for tick, length, pitch in read_staff_notes(staff):
+        for tick, length, pitch in read_staff_notes(staff, plan):
             events.append((tick, 1, pitch))
             events.append((tick + length, 0, pitch))
         # 同じ時刻では、音を止めてから鳴らす
