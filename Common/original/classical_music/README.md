@@ -55,9 +55,9 @@
 | os_bizet_georges_lc6895220 | 07 Vous ne priez pas | Bizet, Georges（没 1875） | CC0 | 7.73 | MIDI |
 | os_brahms_johannes_lc5069033 | 3 In der Ferne | Brahms, Johannes（没 1897） | CC0 | 7.727 | MIDI |
 | os_brahms_johannes_lc5098732 | 5 Wie die Wolke nach der Sonne | Brahms, Johannes（没 1897） | CC0 | 7.719 | MIDI |
-| os_bizet_georges_lc5079539 | 6 Le grillon | Bizet, Georges（没 1875） | CC0 | 7.713 | MIDI |
 | glovercw_thinkhome | Do They Think of Me At Home?（circ. 1851） | Charles W. Glover（没 1868） | PD | 7.712 | MIDI |
 | os_bantock_granville_lc6211561 | 5 Return of Spring | Bantock, Granville（没 1946） | CC0 | 7.711 | MIDI |
+| os_bizet_georges_lc5079539 | 6 Le grillon | Bizet, Georges（没 1875） | CC0 | 7.709 | MIDI |
 | os_boulton_harold_lc6416290 | 12 The Windflower | Boulton, Harold（没 1935） | CC0 | 7.706 | MIDI |
 | silcherf_loreley | The Loreley（circ. 1837） | F. Silcher（没 1860） | PD | 7.703 | MIDI |
 | os_brahms_johannes_lc5725144 | 4 Ein Sonett | Brahms, Johannes（没 1897） | CC0 | 7.701 | MIDI |
@@ -68,71 +68,71 @@
 | os_brahms_johannes_lc6302395 | 1 Gestillte Sehnsucht | Brahms, Johannes（没 1897） | CC0 | 7.69 | MIDI |
 | os_boulton_harold_lc6416048 | 10 For Ever Mine | Boulton, Harold（没 1935） | CC0 | 7.689 | MIDI |
 | os_brahms_johannes_lc5667849 | 4 Lied aus dem Gedicht „Ivan“ | Brahms, Johannes（没 1897） | CC0 | 7.689 | MIDI |
+| os_brahms_johannes_lc5084966 | 4 An die Nachtigall | Brahms, Johannes（没 1897） | CC0 | 7.687 | MIDI |
 | os_bantock_granville_lc6211549 | 2 The Ghost Road | Bantock, Granville（没 1946） | CC0 | 7.684 | MIDI |
 | os_boulanger_lili_lc5855622 | 03 Parfois, je suis triste | Boulanger, Lili（没 1918） | CC0 | 7.683 | MIDI |
 | os_brahms_johannes_lc5098690 | 4 Juchhe! | Brahms, Johannes（没 1897） | CC0 | 7.682 | MIDI |
-| os_brahms_johannes_lc5084966 | 4 An die Nachtigall | Brahms, Johannes（没 1897） | CC0 | 7.679 | MIDI |
 | os_boulanger_lili_lc5884544 | 09 Les lilas qui avaient fleuri | Boulanger, Lili（没 1918） | CC0 | 7.678 | MIDI |
 | os_beach_amy_lc6245972 | 2 Wir drei | Beach, Amy（没 1944） | CC0 | 7.673 | MIDI |
 | os_boulton_harold_lc6403758 | 02 Cradle Song | Boulton, Harold（没 1935） | CC0 | 7.671 | MIDI |
 | os_bizet_georges_lc6903757 | 16 La coccinelle | Bizet, Georges（没 1875） | CC0 | 7.669 | MIDI |
-| os_brahms_johannes_lc5153947 | 2 Die Mainacht | Brahms, Johannes（没 1897） | CC0 | 7.669 | MIDI |
+| os_brahms_johannes_lc5067672 | 4 Das Lied vom Herrn von Falkenstein | Brahms, Johannes（没 1897） | CC0 | 7.668 | MIDI |
 | os_brahms_johannes_lc5098678 | 6 Lied | Brahms, Johannes（没 1897） | CC0 | 7.666 | MIDI |
-| os_brahms_johannes_lc5067672 | 4 Das Lied vom Herrn von Falkenstein | Brahms, Johannes（没 1897） | CC0 | 7.665 | MIDI |
 | os_beethoven_ludwig_van_lc5125008 | 6 Busslied | Beethoven, Ludwig van（没 1827） | CC0 | 7.663 | MIDI |
+| os_brahms_johannes_lc5071654 | 3 Die Schale der Vergessenheit | Brahms, Johannes（没 1897） | CC0 | 7.662 | MIDI |
 | os_abrams_harriett_lc6583966 | The Orphan’s Prayer | Abrams, Harriett（没 1821） | CC0 | 7.659 | MIDI |
+| os_bizet_georges_lc5079512 | 3 Sonnet | Bizet, Georges（没 1875） | CC0 | 7.654 | MIDI |
 | os_bonis_mel_lc6635391 | Le chat sur le toit, Op.93 | Bonis, Mel（没 1937） | CC0 | 7.652 | MIDI |
-| os_brahms_johannes_lc5071654 | 3 Die Schale der Vergessenheit | Brahms, Johannes（没 1897） | CC0 | 7.646 | MIDI |
+| os_brahms_johannes_lc5153947 | 2 Die Mainacht | Brahms, Johannes（没 1897） | CC0 | 7.651 | MIDI |
 | os_boulanger_lili_lc5861752 | 06 Si tout ceci n’est qu’un pauvre rêve | Boulanger, Lili（没 1918） | CC0 | 7.644 | MIDI |
 | os_brahms_johannes_lc4978492 | 5 Abenddämmerung | Brahms, Johannes（没 1897） | CC0 | 7.644 | MIDI |
-| os_bizet_georges_lc5079512 | 3 Sonnet | Bizet, Georges（没 1875） | CC0 | 7.642 | MIDI |
 | os_brahms_johannes_lc5654485 | 4 Der Schmied | Brahms, Johannes（没 1897） | CC0 | 7.631 | MIDI |
 | os_brahms_johannes_lc5639135 | 6 Nachtigallen schwingen lustig | Brahms, Johannes（没 1897） | CC0 | 7.628 | MIDI |
 | os_brahms_johannes_lc5700433 | 1 Am Sonntag Morgen | Brahms, Johannes（没 1897） | CC0 | 7.627 | MIDI |
 | os_brahms_johannes_lc5153813 | 1 Von ewiger Liebe | Brahms, Johannes（没 1897） | CC0 | 7.625 | MIDI |
 | os_boulton_harold_lc6405467 | 05 In Summer Weather | Boulton, Harold（没 1935） | CC0 | 7.624 | MIDI |
 | os_beethoven_ludwig_van_lc6488630 | 1 Urians Reise um die Welt | Beethoven, Ludwig van（没 1827） | CC0 | 7.624 | MIDI |
+| os_brahms_johannes_lc4946175 | 2 Liebesglut | Brahms, Johannes（没 1897） | CC0 | 7.624 | MIDI |
 | os_beethoven_ludwig_van_lc6491431 | 6 Lied | Beethoven, Ludwig van（没 1827） | CC0 | 7.623 | MIDI |
 | os_bizet_georges_lc6888209 | 05 Rêve de la bien-aimée | Bizet, Georges（没 1875） | CC0 | 7.623 | MIDI |
-| os_brahms_johannes_lc4946175 | 2 Liebesglut | Brahms, Johannes（没 1897） | CC0 | 7.622 | MIDI |
-| os_brahms_johannes_lc5098713 | 3 Sehnsucht | Brahms, Johannes（没 1897） | CC0 | 7.621 | MIDI |
+| os_brahms_johannes_lc5084888 | 1 Die Kränze | Brahms, Johannes（没 1897） | CC0 | 7.621 | MIDI |
 | bishophr_homeshome | Home, Sweet Home | Sir Henry Rowley Bishop（没 1855） | PD | 7.615 | MIDI |
 | os_boulton_harold_lc6403636 | 01 Constancy | Boulton, Harold（没 1935） | CC0 | 7.615 | MIDI |
+| os_brahms_johannes_lc5098713 | 3 Sehnsucht | Brahms, Johannes（没 1897） | CC0 | 7.613 | MIDI |
 | kiallmarkgf_oakbucket | The Old Oaken Bucket（1826） | George F. Kiallmark（没 1887） | PD | 7.612 | MIDI |
 | galileiv_saltarello | Saltarello | Vincenzo Galilei（没 1591） | PD | 7.611 | MIDI |
 | os_brahms_johannes_lc5695734 | 3 Murrays Ermordung | Brahms, Johannes（没 1897） | CC0 | 7.61 | MIDI |
 | os_bizet_georges_lc6906944 | 19 L’esprit saint | Bizet, Georges（没 1875） | CC0 | 7.607 | MIDI |
 | os_brahms_johannes_lc5098672 | 5 In der Fremde | Brahms, Johannes（没 1897） | CC0 | 7.605 | MIDI |
 | telemanngp_telemanngp_canons_sonate1 | Première sonate en duo | Georg Philipp Telemann（没 1767） | PD | 7.604 | MIDI |
+| os_bizet_georges_lc5079521 | 4 Guitare | Bizet, Georges（没 1875） | CC0 | 7.604 | MIDI |
 | os_brahms_johannes_lc5695728 | 2 Vom verwundeten Knaben | Brahms, Johannes（没 1897） | CC0 | 7.602 | MIDI |
 | os_bizet_georges_lc6908450 | 20 Tarentelle | Bizet, Georges（没 1875） | CC0 | 7.601 | MIDI |
 | os_bizet_georges_lc6877589 | 03 Vieille chanson | Bizet, Georges（没 1875） | CC0 | 7.601 | MIDI |
 | turpint_turpinhar | THE HARLEM RAG. | Tom Turpin（没 1922） | PD | 7.6 | MIDI |
 | os_boulton_harold_lc6404150 | 03 Love’s Journey | Boulton, Harold（没 1935） | CC0 | 7.597 | MIDI |
 | pleyelij_pleyel_menuett | Menuett | Ignaz Joseph Pleyel（没 1831） | PD | 7.597 | MIDI |
-| os_brahms_johannes_lc5084888 | 1 Die Kränze | Brahms, Johannes（没 1897） | CC0 | 7.597 | MIDI |
 | os_bizet_georges_lc6898041 | 09 Pastorale | Bizet, Georges（没 1875） | CC0 | 7.596 | MIDI |
 | os_barns_ethel_lc6586696 | Sleep, Weary Heart | Barns, Ethel（没 1948） | CC0 | 7.595 | MIDI |
 | os_brahms_johannes_lc5004701 | 3 Liebe und Frühling II | Brahms, Johannes（没 1897） | CC0 | 7.592 | MIDI |
-| os_bizet_georges_lc5079502 | 2 Adieux à Suzon | Bizet, Georges（没 1875） | CC0 | 7.588 | MIDI |
 | os_barnby_joseph_lc6479829 | To England | Barnby, Joseph（没 1896） | CC0 | 7.586 | MIDI |
 | os_bizet_georges_lc6901078 | 11 Berceuse | Bizet, Georges（没 1875） | CC0 | 7.585 | MIDI |
 | os_brahms_johannes_lc5636215 | 1 Spanisches Lied | Brahms, Johannes（没 1897） | CC0 | 7.585 | MIDI |
 | os_boulton_harold_lc6404394 | 04 Truant Wings | Boulton, Harold（没 1935） | CC0 | 7.584 | MIDI |
 | os_boulanger_lili_lc5864781 | 07 Nous nous aimerons tant | Boulanger, Lili（没 1918） | CC0 | 7.583 | MIDI |
-| os_bizet_georges_lc5079521 | 4 Guitare | Bizet, Georges（没 1875） | CC0 | 7.581 | MIDI |
 | os_brahms_johannes_lc6686901 | 2 Ich wandte mich und sahe | Brahms, Johannes（没 1897） | CC0 | 7.577 | MIDI |
 | os_beethoven_ludwig_van_lc6491353 | 3 Das Liedchen von der Ruhe | Beethoven, Ludwig van（没 1827） | CC0 | 7.576 | MIDI |
 | os_brahms_johannes_lc5695716 | 1 Vor dem Fenster | Brahms, Johannes（没 1897） | CC0 | 7.576 | MIDI |
 | os_bizet_georges_lc6901197 | 12 La chanson du fou | Bizet, Georges（没 1875） | CC0 | 7.575 | MIDI |
 | os_beethoven_ludwig_van_lc6491478 | 8 Das Blümchen Wunderhold | Beethoven, Ludwig van（没 1827） | CC0 | 7.574 | MIDI |
 | os_brahms_johannes_lc5071629 | 5 Trost in Tränen | Brahms, Johannes（没 1897） | CC0 | 7.574 | MIDI |
-| os_brahms_johannes_lc5069028 | 2 Scheiden und Meiden | Brahms, Johannes（没 1897） | CC0 | 7.57 | MIDI |
+| os_bizet_georges_lc5079502 | 2 Adieux à Suzon | Bizet, Georges（没 1875） | CC0 | 7.571 | MIDI |
 | mercadantes_nelseggioplacido | NEL SEGGIO PLACIDO（From Opera Andronico (1821)） | Saverio MERCADANTE（没 1870） | PD | 7.568 | MIDI |
 | os_brahms_johannes_lc4904021 | 2 Liebe und Frühling I | Brahms, Johannes（没 1897） | CC0 | 7.567 | MIDI |
 | os_boulton_harold_lc6414608 | 11 To Welcome You | Boulton, Harold（没 1935） | CC0 | 7.567 | MIDI |
 | weckmannm_mwp5v | Praeambulum A. 5. Vocum（ ） | Matthias Weckmann（没 1674） | PD | 7.563 | MIDI |
 | brahmsj_lullabybrahms_c | Cancion de Cuna | Johannes Brahms（没 1897） | PD | 7.562 | MIDI |
+| os_brahms_johannes_lc5069028 | 2 Scheiden und Meiden | Brahms, Johannes（没 1897） | CC0 | 7.559 | MIDI |
 | os_brahms_johannes_lc5667745 | 5 An eine Äolsharfe | Brahms, Johannes（没 1897） | CC0 | 7.559 | MIDI |
 | os_bonis_mel_lc6635424 | Allons prier! | Bonis, Mel（没 1937） | CC0 | 7.558 | MIDI |
 | os_abbott_jane_bingham_lc6583477 | Just for Today | Abbott, Jane Bingham（没 1934） | CC0 | 7.553 | MIDI |
@@ -154,7 +154,7 @@
 | telemanngp_telemanngp_canons_sonate2 | Seconde sonate en duo | Georg Philipp Telemann（没 1767） | PD | 7.481 | MIDI |
 | os_bizet_georges_lc6877413 | 01 Chanson d’avril | Bizet, Georges（没 1875） | CC0 | 7.477 | MIDI |
 | os_bizet_georges_lc5079527 | 5 Rose d’Amour | Bizet, Georges（没 1875） | CC0 | 7.476 | MIDI |
-| os_brahms_johannes_lc5071668 | 2 Magyarisch | Brahms, Johannes（没 1897） | CC0 | 7.467 | MIDI |
+| os_brahms_johannes_lc5071668 | 2 Magyarisch | Brahms, Johannes（没 1897） | CC0 | 7.462 | MIDI |
 | ellorj_diadem | Diadem | J. Ellor（没 1899） | PD | 7.462 | MIDI |
 | os_beach_amy_lc6212179 | 1 The Year’s at the Spring | Beach, Amy（没 1944） | CC0 | 7.459 | MIDI |
 | os_beethoven_ludwig_van_lc6491411 | 5 Mollys Abschied | Beethoven, Ludwig van（没 1827） | CC0 | 7.452 | MIDI |
@@ -254,7 +254,6 @@
 | titelouzej_istec2 | Iste Confessor | Jean Titelouze（没 1633） | PD | 7.029 | MIDI |
 | dandrieuj_fugue_sur_l_ave_maris_stella | Fugue sur l'hymne de la Vierge, Ave Maris Stella | Jean-François Dandrieu（没 1738） | PD | 7.023 | MIDI |
 | titelouzej_ave_maris_stella_1er_verset | Ave Maris Stella | Jean Titelouze（没 1633） | PD | 7.017 | MIDI |
-| os_beethoven_ludwig_van_lc5115550 | 3 Vom Tode | Beethoven, Ludwig van（没 1827） | CC0 | 7.016 | MIDI |
 | glasercg_azmon | Azmon | Carl Gotthelf Glaser（没 1829） | PD | 7.004 | MIDI |
 | bradburywb_bradbury | Bradbury | William B. Bradbury (1816-1868), 1859（没 1868） | PD | 7.002 | MIDI |
 | bachjs_o_haupt_voll_blut | Choral \ | J.S. Bach（没 1750） | PD | 6.996 | MIDI |
@@ -264,6 +263,7 @@
 | anonymous_lobe_den_herren | Lobe den Herren | Anonymous; Stralsund Gesangbuch, 1665, arr. William S. Bennett (1816-1875), 1864（没 1875） | PD | 6.986 | MIDI |
 | marshsb_martyn | Martyn | Simeon B. Marsh (1798-1875), 1834（没 1875） | PD | 6.981 | MIDI |
 | holstgt_cranham | Cranham | Gustav Theodore Holst (1874-1934), 1906（没 1934） | PD | 6.958 | MIDI |
+| os_beethoven_ludwig_van_lc5115550 | 3 Vom Tode | Beethoven, Ludwig van（没 1827） | CC0 | 6.957 | MIDI |
 | doanewh_more_love_to_thee_o_christ | More Love to Thee | William H. Doane (1832-1915), 1870（没 1915） | PD | 6.957 | MIDI |
 | titelouzej_cae3 | Ad Cœnam | Jean Titelouze（没 1633） | PD | 6.918 | MIDI |
 | titelouzej_cae2 | Ad Cœnam | Jean Titelouze（没 1633） | PD | 6.914 | MIDI |
