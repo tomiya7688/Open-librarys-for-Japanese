@@ -52,10 +52,10 @@ OPENSCORE_RAW = "https://raw.githubusercontent.com/OpenScore/Lieder/main/"
 OPENSCORE_SITE = "OpenScore Lieder（MuseScore 形式の楽譜。CC0）"
 
 
-# {"責務":{"load_manifest":"manifest.json を読み込み、作品の配列を返す"},
-#  "処理":["manifest を UTF-8 で開く","JSON として解析する","works 配列を返す"],
+# {"責務":{"load_manifest_data":"manifest.json を読み込み、manifest 全体の辞書を返す"},
+#  "処理":["manifest を UTF-8 で開く","JSON として解析する","manifest 全体の辞書を返す"],
 #  "引数":{},
-#  "戻り値":{"works":"作品情報の辞書の配列"},
+#  "戻り値":{"data":"manifest 全体の辞書（works・failed などを含む）"},
 #  "エラー":{"FileNotFoundError":"manifest.json が無い","json.JSONDecodeError":"JSON として不正"}}
 def load_manifest_data():
     # manifest 全体を UTF-8 で読む
@@ -234,7 +234,12 @@ def render_midi(source, out_prefix):
         if re.fullmatch(re.escape(prefix.name) + r"-\d+(-\d+)*\.mid", p.name)
     ]
     if numbered:
+        # {"責務":{"order":"番号付き MIDI の名前から数の並びを取り出し、並べ替えの鍵にする"},
+        #  "処理":["接頭辞より後ろの部分を取り出す","その中の数字をすべて整数にする","整数の組を返す"],
+        #  "引数":{"path":"番号付き MIDI のパス"},
+        #  "戻り値":{"key":"数の並びの組（例: (2, 1) ）"}}
         def order(path):
+            # 接頭辞より後ろの数字列を順に整数にして組にする
             return tuple(int(n) for n in re.findall(r"\d+", path.name[len(prefix.name):]))
         ordered = sorted(numbered, key=order)
         merge_midi(ordered, midi_path)
@@ -256,7 +261,7 @@ PRINT_BLOCK_STAGES = [
 #  "引数":{"work":"作品情報の辞書","work_dir":"一時ファイルの置き場所"},
 #  "戻り値":{"output":"置いた成果物のパス"},
 #  "エラー":{"RuntimeError":"変換に失敗した","ValueError":"楽譜の構造が読めない"},
-#  "副作用":{"DATA_DIR":"作品フォルダと MIDI ファイルを作成・上書きする"}}
+#  "副作用":{"DATA_DIR":"作品フォルダと MIDI ファイルを作成・上書きする","work":"source.normalized を設定する"}}
 def build_openscore_work(work, work_dir):
     import mscx_to_midi
     source_path = work_dir / f"{work['id']}.mscx"
@@ -275,7 +280,7 @@ def build_openscore_work(work, work_dir):
 #  "引数":{"work":"作品情報の辞書","work_dir":"一時ファイルの置き場所"},
 #  "戻り値":{"output":"置いた成果物のパス"},
 #  "エラー":{"RuntimeError":"検査や生成に失敗した"},
-#  "副作用":{"DATA_DIR":"作品フォルダと MIDI ファイルを作成・上書きする"}}
+#  "副作用":{"DATA_DIR":"作品フォルダと MIDI ファイルを作成・上書きする","work":"source.normalized（と変換の記録）を追記する"}}
 def build_work(work, work_dir):
     # 検査で問題があれば生成しない
     errors = validate_work(work)
@@ -374,8 +379,12 @@ def parse_header(text):
             cut = min(cut, index)
     header = text[:cut]
 
+    # {"責務":{"field":"ヘッダー内で name = 引用符付きの値 の形の項目を探し、値を取り出す"},
+    #  "処理":["name を含む代入行を正規表現で探す","最初の引用符の中の文字列を返す","見つからなければ空文字を返す"],
+    #  "引数":{"name":"取り出す項目名（title・opus・composer など）"},
+    #  "戻り値":{"value":"項目の値（無ければ空文字）"}}
     def field(name):
-        # name = "値" の最初の値を返す
+        # name の代入行から最初の値を返す
         match = re.search(rf'^\s*{name}\s*=\s*"([^"]*)"', header, re.M)
         return match.group(1) if match else ""
 
@@ -419,13 +428,18 @@ def discover_works(limit, existing_ids, work_dir, success_composers, failed_comp
         except urllib.error.URLError:
             continue
         counted.append((len(works), composer, works))
-    # 実績のある作曲者を先に、次に未試行、最後に失敗のみの作曲者を調べる（同じ階層内は作品数の少ない順）
+    # {"責務":{"tier":"作曲者を調べる優先度（0が最優先）を返す"},
+    #  "処理":["実績のある作曲者なら0を返す","失敗のみの作曲者なら2を返す","それ以外は1を返す"],
+    #  "引数":{"composer":"作曲者フォルダ名"},
+    #  "戻り値":{"tier":"優先度の整数（0・1・2のいずれか）"}}
     def tier(composer):
+        # 実績・失敗の記録から優先度を決める
         if composer in success_composers:
             return 0
         if composer in failed_composers:
             return 2
         return 1
+    # 実績のある作曲者を先に、次に未試行、最後に失敗のみの作曲者を調べる（同じ階層内は作品数の少ない順）
     counted.sort(key=lambda item: (tier(item[1]), item[0], item[1]))
 
     found = []

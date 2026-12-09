@@ -15,8 +15,15 @@ INLINE_CODE = re.compile(r"(`+)(.*?)(\1)")
 WINDOWS_PATH = re.compile(r"^[a-zA-Z]:[/\\]")
 
 
+# {"責務":{"check_document":"1つの Markdown の相対リンクを検査し、切れたリンクと検査しなかったリンクを記録する"},
+#  "処理":["本文を UTF-8 で読み、読めなければ error を記録する","コードフェンスとインラインコードを飛ばす","リンクごとに外部・ネットワーク・ドライブ相対・動的パスを分類する","ローカルのパスは存在を確かめ、無ければ missing に記録する"],
+#  "引数":{"path":"検査する Markdown ファイルのパス"},
+#  "戻り値":{"result":"document・missing・skipped・checked を含む辞書（読み取り失敗時は error を含む）"},
+#  "副作用":{"ファイル":"読み取りのみ（リンク先は開かない）"},
+#  "補足":["存在の確認は stat だけで行い、リンク先の中身は読まない"]}
 def check_document(path: Path) -> dict:
     """Check link target existence only; never open the linked files."""
+    # 検査結果の器を作る（checked は存在を確かめたリンクの数）
     result = {"document": str(path), "missing": [], "skipped": [], "checked": 0}
     try:
         lines = path.read_text(encoding="utf-8-sig").splitlines()
@@ -94,7 +101,14 @@ def check_document(path: Path) -> dict:
     return result
 
 
+# {"責務":{"main":"指定された Markdown のリンクを検査し、結果を JSON で表示して終了コードを返す"},
+#  "処理":["引数の documents を argparse で受け取る","各文書を check_document で検査する","結果を JSON として表示する","切れたリンク・読み取り失敗・検査できなかったリンクがあれば 1 を返す"],
+#  "引数":{},
+#  "戻り値":{"code":"0は問題なし、1は指摘あり"},
+#  "副作用":{"stdout":"検査結果の JSON を表示する"},
+#  "補足":["検査するファイルはコマンドラインで明示したものだけ"]}
 def main() -> int:
+    # コマンドライン引数を解析する
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument(
         "documents", nargs="+", type=Path, help="Explicit Markdown files to inspect"
