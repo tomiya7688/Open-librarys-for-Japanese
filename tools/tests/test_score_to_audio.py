@@ -32,6 +32,7 @@ def write_test_midi(path):
     return path
 
 
+# {"責務":{"ToMidiTests":"楽譜・MIDI から MIDI への変換（入力の判定と失敗時の例外）を確かめる"}}
 class ToMidiTests(unittest.TestCase):
     # {"責務":{"test_midi_passes_through":"MIDI の入力は、そのパスのまま使われることを確かめる"}}
     def test_midi_passes_through(self):
@@ -54,6 +55,7 @@ class ToMidiTests(unittest.TestCase):
                 s.to_midi(Path(work) / "none.mid", Path(work))
 
 
+# {"責務":{"RenderTests":"fluidsynth で WAV を作る処理と、音源の指定を確かめる"}}
 class RenderTests(unittest.TestCase):
     # {"責務":{"test_missing_soundfont_raises":"SoundFont が無ければ FileNotFoundError になることを確かめる"}}
     def test_missing_soundfont_raises(self):

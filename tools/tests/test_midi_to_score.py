@@ -51,6 +51,7 @@ def convert(notes, beats=4):
         return ET.parse(out).getroot()
 
 
+# {"責務":{"QuantizeTests":"MIDI の音符を16分音符の格子に丸め、小節が埋まることを確かめる"}}
 class QuantizeTests(unittest.TestCase):
     # {"責務":{"test_sequential_quarters":"4分音符が続く音は、4分音符の列になることを確かめる"}}
     def test_sequential_quarters(self):
@@ -66,6 +67,7 @@ class QuantizeTests(unittest.TestCase):
             self.assertEqual(total, 16)
 
 
+# {"責務":{"VoiceAndTieTests":"同時に鳴る音を別の声部に分け、小節をまたぐ音をタイでつなぐことを確かめる"}}
 class VoiceAndTieTests(unittest.TestCase):
     # {"責務":{"test_simultaneous_notes_use_two_voices":"同時に鳴る2つの音が、別の声部に分かれることを確かめる"}}
     def test_simultaneous_notes_use_two_voices(self):
@@ -85,6 +87,7 @@ class VoiceAndTieTests(unittest.TestCase):
         self.assertGreater(len(starts), 0)
 
 
+# {"責務":{"RoundingTests":"開始と終わりの別々の丸めと、声部の重なりの解消を確かめる"}}
 class RoundingTests(unittest.TestCase):
     # {"責務":{"test_legato_notes_stay_in_one_voice":"前の音の終わりと次の音の始まりが同じ位置なら、同じ声部に入ることを確かめる"}}
     def test_legato_notes_stay_in_one_voice(self):
@@ -115,6 +118,7 @@ class RoundingTests(unittest.TestCase):
             self.assertEqual(len(tracks), 1)
             self.assertEqual(tracks[0][0][2], 60)
 
+# {"責務":{"SpellingTests":"黒鍵の音を、井桁の記号（alter）つきの綴りで書くことを確かめる"}}
 class SpellingTests(unittest.TestCase):
     # {"責務":{"test_black_key_uses_sharp":"黒鍵は嬰記号（シャープ）で書かれることを確かめる"}}
     def test_black_key_uses_sharp(self):
