@@ -262,7 +262,7 @@ def build_openscore_work(work, work_dir):
     source_path = work_dir / f"{work['id']}.mscx"
     download_source(work["source"]["url"], work["source"]["sha256"], source_path)
     midi_path = mscx_to_midi.mscx_to_midi(source_path, work_dir / f"{work['id']}.mid")
-    work["source"]["normalized"] = ["MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"]
+    work["source"]["normalized"] = ["MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"]
     output_dir = DATA_DIR / work["id"]
     output_dir.mkdir(parents=True, exist_ok=True)
     output = output_dir / f"{work['id']}.mid"

@@ -13,7 +13,7 @@
 
 注意:
   - 装飾音符・装飾（アーティキュレーション）・歌詞は MIDI に入れない。
-  - 反復記号は、くり返し（startRepeat・endRepeat）と、かっこ（Volta）を展開する。入れ子の反復と D.C.・D.S.・Coda などの飛び先は展開しない（既知の制約）。
+  - 反復記号は、くり返し（startRepeat・endRepeat）と、かっこ（Volta）を展開する。入れ子を含む反復は展開する。D.C.・D.S.・Coda などの飛び先は展開しない（既知の制約）。
 """
 
 import re
@@ -40,6 +40,8 @@ DURATION_FRACTIONS = {
 DEFAULT_VELOCITY = 80
 # 反復記号（endRepeat）の回数が無いときの既定値（2回＝1回くり返す）
 DEFAULT_REPEAT_COUNT = 2
+# 演奏する小節の数の上限（反復の回数が大きすぎる譜面を止めるため）
+MAX_PLAYED_MEASURES = 100000
 
 
 # {"責務":{"is_grace":"装飾音符（グレースノート）かどうかを判定する"},
@@ -138,11 +140,14 @@ def measure_time_sig(measure, time_sig):
 #  "処理":["各小節のかっこ（Volta）の範囲と、対象の回を読む","小節を順にたどり、endRepeat のたびに開始の小節へ戻る（回数の既定は2）","対象でない回のかっこの小節は飛ばす"],
 #  "引数":{"staff":"段の要素"},
 #  "戻り値":{"order":"演奏する小節番号（0始まり）の配列"},
-#  "エラー":{"ValueError":"反復記号が終わらない（循環している）"},
+#  "エラー":{"ValueError":"演奏する小節が多すぎる（反復の回数を確かめる）"},
 #  "補足":["かっこは Spanner（type=Volta）の開始側（next を持つもの）だけを使う","範囲は開始の小節から next/location/measures の小節数ぶん"]}
 def playback_order(staff):
     measures = staff.findall("Measure")
     count = len(measures)
+    # 反復記号が無い譜面では、かっこも反復の一部ではないので、全部を順に演奏する
+    if not any(measure.find("endRepeat") is not None for measure in measures):
+        return list(range(count))
     # 各小節で有効なかっこの回（None は全回で演奏する）
     endings = [None] * count
     for index, measure in enumerate(measures):
@@ -154,25 +159,38 @@ def playback_order(staff):
             for k in range(index, min(count, index + span)):
                 endings[k] = allowed or None
     order = []
-    block_start = 0
-    # 開始の小節ごとに、戻った回数
+    # 開いている反復の開始（入れ子は積み重ねる）
+    stack = []
+    # 各開始の小節が、今まで何回くり返したか（かっこの番号を決めるため）
+    passes = {}
+    # 各反復記号（endRepeat の小節）が、今まで何回戻ったか
     jumps = {}
     i = 0
     while i < count:
-        if measures[i].find("startRepeat") is not None:
-            block_start = i
-        pass_no = jumps.get(block_start, 0) + 1
+        if measures[i].find("startRepeat") is not None and i not in stack:
+            stack.append(i)
+            passes[i] = 0
+        # 開始が無い endRepeat は、曲の先頭へ戻る
+        block = stack[-1] if stack else 0
+        pass_no = passes.get(block, 0) + 1
         if endings[i] is None or pass_no in endings[i]:
             order.append(i)
         end = measures[i].find("endRepeat")
         if end is not None:
             times = int(end.text) if end.text else DEFAULT_REPEAT_COUNT
-            if pass_no < times:
-                jumps[block_start] = jumps.get(block_start, 0) + 1
-                i = block_start
-                if len(order) > 100000:
-                    raise ValueError("反復記号が終わらない（循環している）")
+            runs = jumps.get(i, 0) + 1
+            if runs < times:
+                # 回数が残るので、開始へ戻る（この開始より内側の反復は閉じる）
+                jumps[i] = runs
+                passes[block] = pass_no
+                i = block
+                if len(order) > MAX_PLAYED_MEASURES:
+                    raise ValueError("演奏する小節が多すぎる（反復の回数を確かめる）")
                 continue
+            # 回数を終えたら、次に通りかかった時に数え直せるように戻す
+            jumps[i] = 0
+            if stack and stack[-1] == block:
+                stack.pop()
         i += 1
     return order
 
@@ -183,6 +201,8 @@ def playback_order(staff):
 #  "戻り値":{"plan":"(演奏する小節番号の配列, tick で時刻を合わせるか) の組"},
 #  "補足":["反復で位置が戻ると、tick（原譜の絶対位置）で合わせると時刻が逆戻りするため、使わない"]}
 def build_plan(staves):
+    if not staves:
+        return [], True
     order = playback_order(staves[0])
     use_tick = order == list(range(len(staves[0].findall("Measure"))))
     return order, use_tick
@@ -252,8 +272,8 @@ def read_staff_notes(staff, plan):
                     active = Fraction(normal, actual)
                 elif element.tag == "endTuplet":
                     active = Fraction(1)
-                elif element.tag == "tick" and element.text:
-                    # 途中の tick は、後続の要素の絶対位置（480 ticks/四分音符）
+                elif element.tag == "tick" and element.text and use_tick:
+                    # 途中の tick は、後続の要素の絶対位置（480 ticks/四分音符）。反復で位置が戻る曲では使わない
                     cursor = Fraction(int(element.text), TICKS_PER_BEAT * 4)
                 elif element.tag == "Rest":
                     dur = duration_of(element, tuplets, active)

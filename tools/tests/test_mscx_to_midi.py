@@ -6,6 +6,7 @@
 
 import sys
 import unittest
+import unittest.mock
 from pathlib import Path
 
 import defusedxml.ElementTree as ET
@@ -30,6 +31,7 @@ def chord(kind, pitch):
     return f"<Chord><durationType>{kind}</durationType><Note><pitch>{pitch}</pitch></Note></Chord>"
 
 
+# {"責務":{"DurationTests":"音価・付点・duration 要素の長さを確かめる単体テスト"}}
 class DurationTests(unittest.TestCase):
     # {"責務":{"test_dotted":"付点の音価が、元の長さに付点分を足した長さになることを確かめる"}}
     def test_dotted(self):
@@ -42,6 +44,7 @@ class DurationTests(unittest.TestCase):
         self.assertEqual(m.duration_of(element, {}), m.Fraction(3, 8))
 
 
+# {"責務":{"TieAndTupletTests":"タイ・連符の音価と時刻を確かめる単体テスト"}}
 class TieAndTupletTests(unittest.TestCase):
     # {"責務":{"test_tie_merges_and_next_note_kept":"タイで続く音は1つにまとまり、タイの後の同じ高さの音は消えないことを確かめる"}}
     def test_tie_merges_and_next_note_kept(self):
@@ -73,6 +76,7 @@ class TieAndTupletTests(unittest.TestCase):
         self.assertEqual(notes[-1][0] + notes[-1][1], 480)
 
 
+# {"責務":{"RepeatTests":"反復・かっこ・tick の扱いを確かめる単体テスト"}}
 class RepeatTests(unittest.TestCase):
     # {"責務":{"test_repeat_order":"endRepeat（回数2）で、開始から2回演奏されることを確かめる"}}
     def test_repeat_order(self):
@@ -85,6 +89,7 @@ class RepeatTests(unittest.TestCase):
 
     # {"責務":{"test_volta_order":"かっこ（1番・2番）が、対応する回だけ演奏されることを確かめる"}}
     def test_volta_order(self):
+        # {"責務":{"volta":"かっこ（Volta）の記号の XML を作る"},"引数":{"number":"かっこの番号"},"戻り値":{"xml":"Volta の Spanner の XML 文字列"}}
         def volta(number):
             return (
                 f'<Spanner type="Volta"><Volta><endings>{number}</endings></Volta>'
@@ -106,6 +111,56 @@ class RepeatTests(unittest.TestCase):
         order, use_tick = m.build_plan([staff_of(repeated)])
         self.assertEqual(order, [0, 1, 0, 1])
         self.assertFalse(use_tick)
+
+    # {"責務":{"test_nested_repeat_order":"入れ子の反復で、内側が先に閉じ、外側の回数で全体がくり返されることを確かめる"}}
+    def test_nested_repeat_order(self):
+        body = (
+            '<Measure><startRepeat/><voice>' + chord("whole", 60) + '</voice></Measure>'
+            '<Measure><startRepeat/><voice>' + chord("whole", 62) + '</voice></Measure>'
+            '<Measure><voice>' + chord("whole", 64) + '</voice></Measure>'
+            '<Measure><endRepeat>2</endRepeat><voice>' + chord("whole", 66) + '</voice></Measure>'
+            '<Measure><voice>' + chord("whole", 68) + '</voice></Measure>'
+            '<Measure><endRepeat>2</endRepeat><voice>' + chord("whole", 70) + '</voice></Measure>'
+        )
+        self.assertEqual(
+            m.playback_order(staff_of(body)),
+            [0, 1, 2, 3, 1, 2, 3, 4, 5, 0, 1, 2, 3, 1, 2, 3, 4, 5],
+        )
+
+    # {"責務":{"test_tick_ignored_when_order_changes":"演奏順が変わる譜面では tick を使わず、小節の長さで時刻を進めることを確かめる"}}
+    def test_tick_ignored_when_order_changes(self):
+        body = '<Measure><voice><tick>960</tick>' + chord("whole", 60) + '</voice></Measure>'
+        self.assertEqual(m.read_staff_notes(staff_of(body), ([0], True)), [[960, 1920, 60]])
+        self.assertEqual(m.read_staff_notes(staff_of(body), ([0], False)), [[0, 1920, 60]])
+
+    # {"責務":{"test_repeat_cap_raises":"演奏する小節の上限を超えると ValueError になることを確かめる"}}
+    def test_repeat_cap_raises(self):
+        body = '<Measure><startRepeat/><voice>' + chord("whole", 60) + '</voice></Measure><Measure><endRepeat>1000</endRepeat><voice>' + chord("whole", 62) + '</voice></Measure>'
+        with unittest.mock.patch.object(m, "MAX_PLAYED_MEASURES", 50):
+            with self.assertRaises(ValueError):
+                m.playback_order(staff_of(body))
+
+    # {"責務":{"test_volta_without_repeat":"反復記号の無い譜面では、かっこを全部順に演奏することを確かめる"}}
+    def test_volta_without_repeat(self):
+        body = (
+            '<Measure><voice><Spanner type="Volta"><Volta><endings>1</endings></Volta><next><location><measures>1</measures></location></next></Spanner>' + chord("whole", 60) + '</voice></Measure>'
+            '<Measure><voice><Spanner type="Volta"><Volta><endings>2</endings></Volta><next><location><measures>1</measures></location></next></Spanner>' + chord("whole", 62) + '</voice></Measure>'
+        )
+        self.assertEqual(m.playback_order(staff_of(body)), [0, 1])
+
+    # {"責務":{"test_empty_staves":"段が無い譜面は、空の演奏順と tick 利用の組を返すことを確かめる"}}
+    def test_empty_staves(self):
+        self.assertEqual(m.build_plan([]), ([], True))
+
+    # {"責務":{"test_repeat_without_start_goes_to_top":"開始の無い反復記号は曲の先頭へ戻り、回数を使い切ると止まることを確かめる"}}
+    def test_repeat_without_start_goes_to_top(self):
+        body = (
+            '<Measure><voice>' + chord("whole", 60) + '</voice></Measure>'
+            '<Measure><endRepeat>2</endRepeat><voice>' + chord("whole", 62) + '</voice></Measure>'
+            '<Measure><voice>' + chord("whole", 64) + '</voice></Measure>'
+            '<Measure><endRepeat>2</endRepeat><voice>' + chord("whole", 66) + '</voice></Measure>'
+        )
+        self.assertEqual(m.playback_order(staff_of(body)), [0, 1, 0, 1, 2, 3, 0, 1, 0, 1, 2, 3])
 
 
 if __name__ == "__main__":
