@@ -19,7 +19,7 @@
 | --- | --- | --- | --- |
 | 1 | 楽譜（.mscx）・MIDI → 音源（WAV） | `tools/score_to_audio.py` | 実装済み（テスト 19 件に含む） |
 | 2 | MIDI → 楽譜（MusicXML） | `tools/midi_to_score.py` | 実装済み（テスト 24 件に含む） |
-| 3 | 音源 → MIDI（採譜モデル） → 楽譜 | 未実装 | 計画（採譜モデルのライセンスと精度を確かめてから） |
+| 3 | 音源 → MIDI（採譜モデル） → 楽譜 | `tools/audio_to_midi.py`（basic-pitch、Apache-2.0） | 実装済み（往復テストは採譜の環境がある時だけ実行） |
 
 ## 楽譜 → 音源（段階1）
 
@@ -42,7 +42,13 @@
 - 拍子は既定の 4/4 です（`--beats`・`--beat-type` で指定）。MIDI 内の拍子情報は、まだ読みません。
 - 使い方: `python3 tools/midi_to_score.py 入力.mid -o 出力.musicxml`
 
-## 音源 → 楽譜（段階3・計画）
+## 音源 → 楽譜（段階3）
+
+- 採譜には basic-pitch（Spotify、Apache-2.0）を使います。ONNX で動き、CPU でも動きます。
+- 使い方: `python3 tools/audio_to_midi.py 入力.wav -o 出力.mid --musicxml 出力.musicxml`
+- 採譜の前に、basic-pitch を入れます（`pip install basic-pitch`）。本体の依存（numpy の版）が環境の Python に合わない場合は、`--no-deps` で入れてから、必要な依存（onnxruntime・librosa・pretty_midi・mir_eval・resampy など）を個別に入れます。
+- 往復の確認（既知の MIDI → 音（段階1）→ 採譜）で、同じ高さの音が戻ることを確かめています（テスト）。
+- 採譜の精度は音源に強く依存します（独奏楽器ほど良く、オーケストラは難しい）。
 
 - 音源を、採譜モデルで MIDI にしてから、段階2で楽譜にします。
 - 採譜の精度は音源の種類に強く依存します（独奏楽器ほど良く、オーケストラは難しい）。精度は、段階1で作った音（既知の MIDI）を使って測ります。
@@ -52,4 +58,4 @@
 
 - 段階1の音は、General MIDI の音源の音色です。録音の音色とは違います。
 - 段階2は、和音・拍子の推定・調の推定をしていません。
-- 段階3（音源から楽譜）は、まだ実装していません。
+- 段階3の精度は、音源ごとに確かめる必要があります。和音の表記・拍子の推定は、段階2と同じく未対応です。
