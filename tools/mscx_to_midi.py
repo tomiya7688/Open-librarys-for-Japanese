@@ -61,7 +61,7 @@ def is_grace(element):
 # {"責務":{"duration_of":"音符・休符の要素から、全音符を1とした長さを求める"},
 #  "処理":["duration 要素（実際の長さ）があれば、それを使う（2音符トレモロの各和音など）","無ければ durationType の音価を読み、付点の数だけ長さを足す","音符に連符の id があればその比、無ければ現在の連符の比を掛ける"],
 #  "引数":{"element":"Chord または Rest の要素","tuplets":"連符の id から比（Fraction）へのマップ","active":"現在の連符の比（Tuplet から endTuplet まで有効）"},
-#  "戻り値":{"length":"全音符を1とした長さ（分数）"},
+#  "戻り値":{"length":"全音符を1とした長さ（分数）。小節全体の休符（measure）は None"},
 #  "エラー":{"ValueError":"未知の音価がある"},
 #  "補足":["小節全体の休符（measure）は呼び出し側で小節の長さを使う","MuseScore は連符の内側の音符に id を書かないことがあるため、現在の連符の比も使う"]}
 def duration_of(element, tuplets, active=Fraction(1)):
