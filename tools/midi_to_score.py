@@ -40,21 +40,42 @@ def read_notes(midi):
         notes = []
         for message in track:
             now += message.time
+            key = (getattr(message, "channel", 0), getattr(message, "note", None))
             if message.type == "note_on" and message.velocity > 0:
-                open_notes.setdefault(message.note, []).append(now)
+                open_notes.setdefault(key, []).append(now)
             elif message.type in ("note_off", "note_on"):
-                starts = open_notes.get(message.note)
+                starts = open_notes.get(key)
                 if starts:
-                    begin = starts.pop(0)
-                    notes.append((begin, now, message.note))
+                    notes.append((starts.pop(0), now, message.note))
+        # 終わりの無い音（note_off が無い）は、トラックの終わりで閉じる
+        for (_, pitch), starts in open_notes.items():
+            for begin in starts:
+                notes.append((begin, now, pitch))
         quantized = []
         for begin, end, pitch in notes:
+            # 開始と終わりを別々に丸め、つながる音が重ならないようにする
             start = round(begin * GRID / (4 * midi.ticks_per_beat))
-            length = max(1, round((end - begin) * GRID / (4 * midi.ticks_per_beat)))
-            quantized.append((start, length, pitch))
+            stop = round(end * GRID / (4 * midi.ticks_per_beat))
+            # 長さは0のまま残す（声部を分けるときに使う）。最後に1単位以上にする
+            quantized.append((start, stop - start, pitch))
         if quantized:
             tracks.append(sorted(quantized))
     return tracks
+
+
+# {"責務":{"fix_lane":"1つの声部の音を、前の音の後ろに続くように開始をずらし、長さを1単位以上にする"},
+#  "処理":["前の音が終わった位置より前に始まる音は、その位置に送る","長さが0の音は1単位にする"],
+#  "引数":{"voice":"(開始, 長さ, 高さ) の配列（同じ声部で、開始の順）"},
+#  "戻り値":{"voice":"重ならず、長さが1単位以上の (開始, 長さ, 高さ) の配列"}}
+def fix_lane(voice):
+    fixed = []
+    cursor = 0
+    for start, length, pitch in voice:
+        start = max(start, cursor)
+        length = max(1, length)
+        fixed.append((start, length, pitch))
+        cursor = start + length
+    return fixed
 
 
 # {"責務":{"assign_voices":"1トラックの音を、重ならない声部（レーン）に振り分ける"},
@@ -116,13 +137,14 @@ def note_element(duration, name, pitch, tie):
             ET.SubElement(pitch_el, "alter").text = str(alter)
         ET.SubElement(pitch_el, "octave").text = str(pitch // 12 - 1)
     ET.SubElement(element, "duration").text = str(duration)
-    ET.SubElement(element, "voice").text = "1"
-    ET.SubElement(element, "type").text = name
+    # 規格の順: duration の後に tie、その後に voice と type
     if pitch is not None and tie:
         if tie in ("start", "both"):
             ET.SubElement(element, "tie", type="start")
         if tie in ("stop", "both"):
             ET.SubElement(element, "tie", type="stop")
+    ET.SubElement(element, "voice").text = "1"
+    ET.SubElement(element, "type").text = name
     return element
 
 
@@ -176,7 +198,7 @@ def voice_bars(voice, bar, total):
 #  "戻り値":{"part":"part 要素"}}
 def part_element(part_id, notes, bar, beats, beat_type):
     part = ET.Element("part", id=part_id)
-    voices = assign_voices(notes)
+    voices = [fix_lane(voice) for voice in assign_voices(notes)]
     total = 0
     for voice in voices:
         end = max(start + length for start, length, _ in voice)

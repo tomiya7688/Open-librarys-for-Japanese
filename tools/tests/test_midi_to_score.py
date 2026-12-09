@@ -85,6 +85,36 @@ class VoiceAndTieTests(unittest.TestCase):
         self.assertGreater(len(starts), 0)
 
 
+class RoundingTests(unittest.TestCase):
+    # {"責務":{"test_legato_notes_stay_in_one_voice":"前の音の終わりと次の音の始まりが同じ位置なら、同じ声部に入ることを確かめる"}}
+    def test_legato_notes_stay_in_one_voice(self):
+        # 1格子（120 tick）が 0.6 格子にずれた、つながる2音
+        root = convert([(72, 96, 60), (168, 96, 62)])
+        voices = {n.find("voice").text for n in root.iter("note")}
+        self.assertEqual(voices, {"1"})
+
+    # {"責務":{"test_tie_comes_before_voice":"タイは duration の後・voice の前に書かれることを確かめる（規格の順）"}}
+    def test_tie_comes_before_voice(self):
+        # 小節をまたぐ音（半音符の長さ）
+        root = convert([(1440, 1440, 60)])
+        for note in root.iter("note"):
+            tags = [child.tag for child in note]
+            if "tie" in tags:
+                self.assertLess(tags.index("tie"), tags.index("voice"))
+                self.assertLess(tags.index("duration"), tags.index("tie"))
+
+    # {"責務":{"test_note_without_note_off_is_kept":"note_off の無い音が、トラックの終わりまで残ることを確かめる"}}
+    def test_note_without_note_off_is_kept(self):
+        with tempfile.TemporaryDirectory() as work:
+            midi = mido.MidiFile(type=0, ticks_per_beat=480)
+            track = mido.MidiTrack()
+            midi.tracks.append(track)
+            track.append(mido.Message("note_on", note=60, velocity=80, time=0))
+            midi.save(str(Path(work) / "a.mid"))
+            tracks = m.read_notes(mido.MidiFile(str(Path(work) / "a.mid")))
+            self.assertEqual(len(tracks), 1)
+            self.assertEqual(tracks[0][0][2], 60)
+
 class SpellingTests(unittest.TestCase):
     # {"責務":{"test_black_key_uses_sharp":"黒鍵は嬰記号（シャープ）で書かれることを確かめる"}}
     def test_black_key_uses_sharp(self):

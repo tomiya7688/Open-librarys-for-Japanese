@@ -32,9 +32,10 @@ def to_midi(source, work_dir):
     source = Path(source)
     if not source.exists():
         raise FileNotFoundError(f"入力が見つかりません: {source}")
-    if source.suffix == ".mid":
+    suffix = source.suffix.lower()
+    if suffix == ".mid":
         return source
-    if source.suffix == ".mscx":
+    if suffix == ".mscx":
         return mscx_to_midi.mscx_to_midi(source, work_dir / f"{source.stem}.mid")
     raise ValueError(f"未対応の拡張子です（.mscx か .mid）: {source.suffix}")
 
@@ -52,7 +53,10 @@ def render_wav(midi, wav, soundfont):
         raise FileNotFoundError(f"SoundFont が見つかりません: {soundfont}")
     # -ni: 対話しない / -F: 出力ファイル（WAV）を指定する
     cmd = ["fluidsynth", "-ni", "-r", str(SAMPLE_RATE), "-T", "wav", "-F", str(wav), str(soundfont), str(midi)]
-    result = subprocess.run(cmd, capture_output=True, text=True, check=False, timeout=RENDER_TIMEOUT_SECONDS)
+    try:
+        result = subprocess.run(cmd, capture_output=True, text=True, check=False, timeout=RENDER_TIMEOUT_SECONDS)
+    except subprocess.TimeoutExpired as error:
+        raise RuntimeError(f"WAV の変換が {RENDER_TIMEOUT_SECONDS} 秒を超えました") from error
     if result.returncode != 0 or not Path(wav).exists():
         raise RuntimeError(f"WAV の変換に失敗: {result.stderr[-500:]}")
     return Path(wav)
