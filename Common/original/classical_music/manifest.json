@@ -21,7 +21,7 @@
         "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
         "composer_dir": "Brahms,_Johannes",
         "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
         ]
       },
       "output": {
@@ -89,7 +89,7 @@
         "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
         "composer_dir": "Brahms,_Johannes",
         "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
         ]
       },
       "output": {
@@ -121,7 +121,7 @@
         "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
         "composer_dir": "Brahms,_Johannes",
         "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
         ]
       },
       "output": {
@@ -191,7 +191,7 @@
         "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
         "composer_dir": "Beach,_Amy",
         "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
         ]
       },
       "output": {
@@ -223,7 +223,7 @@
         "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
         "composer_dir": "Boulanger,_Lili",
         "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
         ]
       },
       "output": {
@@ -239,38 +239,6 @@
         "segments": 1
       },
       "aesthetics_mean": 7.839
-    },
-    {
-      "id": "os_brahms_johannes_lc5098732",
-      "title": "5 Wie die Wolke nach der Sonne",
-      "opus": "",
-      "composer": "Brahms, Johannes",
-      "composer_death_year": 1897,
-      "source": {
-        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Brahms%2C_Johannes/6_Songs%2C_Op.6/5_Wie_die_Wolke_nach_der_Sonne/lc5098732.mscx",
-        "sha256": "2391e3de4cff70352380df9371d6bc2fedee6d84ae2ef9899c1ff1596d41a0b7",
-        "format": "mscx",
-        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
-        "license_code": "CC0",
-        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
-        "composer_dir": "Brahms,_Johannes",
-        "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
-        ]
-      },
-      "output": {
-        "midi": "os_brahms_johannes_lc5098732/os_brahms_johannes_lc5098732.mid",
-        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
-      },
-      "generated_on": "2026-12-05",
-      "aesthetics": {
-        "CE": 7.233,
-        "CU": 8.031,
-        "PC": 3.301,
-        "PQ": 8.229,
-        "segments": 2
-      },
-      "aesthetics_mean": 7.831
     },
     {
       "id": "mertzjk_mertz_etude",
@@ -306,6 +274,102 @@
       "aesthetics_mean": 7.831
     },
     {
+      "id": "os_brahms_johannes_lc5654342",
+      "title": "3 Sonntag",
+      "opus": "",
+      "composer": "Brahms, Johannes",
+      "composer_death_year": 1897,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Brahms%2C_Johannes/5_Lieder%2C_Op.47/3_Sonntag/lc5654342.mscx",
+        "sha256": "b2aba2b6c96331c35dd2a512cc1ccb221875d7b79918a9afd23b93dee1c5097e",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Brahms,_Johannes",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
+        ]
+      },
+      "output": {
+        "midi": "os_brahms_johannes_lc5654342/os_brahms_johannes_lc5654342.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-05",
+      "aesthetics": {
+        "CE": 7.374,
+        "CU": 7.899,
+        "PC": 3.765,
+        "PQ": 8.187,
+        "segments": 2
+      },
+      "aesthetics_mean": 7.82
+    },
+    {
+      "id": "os_bianchi_lacy_jane_lc6592481",
+      "title": "Helen",
+      "opus": "",
+      "composer": "Bianchi Lacy, Jane",
+      "composer_death_year": 1858,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Bianchi_Lacy%2C_Jane/_/Helen/lc6592481.mscx",
+        "sha256": "cda85bb634dc362aa2633209f2d3624ac9c24a72957c295bceb216fb39b61e41",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Bianchi_Lacy,_Jane",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
+        ]
+      },
+      "output": {
+        "midi": "os_bianchi_lacy_jane_lc6592481/os_bianchi_lacy_jane_lc6592481.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-05",
+      "aesthetics": {
+        "CE": 7.256,
+        "CU": 7.985,
+        "PC": 3.247,
+        "PQ": 8.213,
+        "segments": 3
+      },
+      "aesthetics_mean": 7.818
+    },
+    {
+      "id": "os_brahms_johannes_lc5652206",
+      "title": "2 Parole",
+      "opus": "",
+      "composer": "Brahms, Johannes",
+      "composer_death_year": 1897,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Brahms%2C_Johannes/6_Songs%2C_Op.7/2_Parole/lc5652206.mscx",
+        "sha256": "deb414bad110aa741109246dbf87cd48e6039f96879334629d6428b736d069ed",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Brahms,_Johannes",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
+        ]
+      },
+      "output": {
+        "midi": "os_brahms_johannes_lc5652206/os_brahms_johannes_lc5652206.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-05",
+      "aesthetics": {
+        "CE": 7.253,
+        "CU": 7.955,
+        "PC": 3.163,
+        "PQ": 8.236,
+        "segments": 3
+      },
+      "aesthetics_mean": 7.815
+    },
+    {
       "id": "os_bishop_henry_lc6446003",
       "title": "Sappho at her Loom",
       "opus": "",
@@ -320,7 +384,7 @@
         "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
         "composer_dir": "Bishop,_Henry",
         "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
         ]
       },
       "output": {
@@ -352,7 +416,7 @@
         "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
         "composer_dir": "Bantock,_Granville",
         "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
         ]
       },
       "output": {
@@ -370,38 +434,6 @@
       "aesthetics_mean": 7.808
     },
     {
-      "id": "os_brahms_johannes_lc5652206",
-      "title": "2 Parole",
-      "opus": "",
-      "composer": "Brahms, Johannes",
-      "composer_death_year": 1897,
-      "source": {
-        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Brahms%2C_Johannes/6_Songs%2C_Op.7/2_Parole/lc5652206.mscx",
-        "sha256": "deb414bad110aa741109246dbf87cd48e6039f96879334629d6428b736d069ed",
-        "format": "mscx",
-        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
-        "license_code": "CC0",
-        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
-        "composer_dir": "Brahms,_Johannes",
-        "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
-        ]
-      },
-      "output": {
-        "midi": "os_brahms_johannes_lc5652206/os_brahms_johannes_lc5652206.mid",
-        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
-      },
-      "generated_on": "2026-12-05",
-      "aesthetics": {
-        "CE": 7.227,
-        "CU": 7.954,
-        "PC": 3.195,
-        "PQ": 8.236,
-        "segments": 2
-      },
-      "aesthetics_mean": 7.806
-    },
-    {
       "id": "os_boulton_harold_lc6412767",
       "title": "09 A Pretty Maid",
       "opus": "",
@@ -416,7 +448,7 @@
         "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
         "composer_dir": "Boulton,_Harold",
         "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
         ]
       },
       "output": {
@@ -448,7 +480,7 @@
         "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
         "composer_dir": "Bizet,_Georges",
         "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
         ]
       },
       "output": {
@@ -480,7 +512,7 @@
         "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
         "composer_dir": "Abbott,_Jane_Bingham",
         "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
         ]
       },
       "output": {
@@ -564,36 +596,36 @@
       "aesthetics_mean": 7.788
     },
     {
-      "id": "os_bianchi_lacy_jane_lc6592481",
-      "title": "Helen",
+      "id": "os_brahms_johannes_lc5067692",
+      "title": "2 Der Frühling",
       "opus": "",
-      "composer": "Bianchi Lacy, Jane",
-      "composer_death_year": 1858,
+      "composer": "Brahms, Johannes",
+      "composer_death_year": 1897,
       "source": {
-        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Bianchi_Lacy%2C_Jane/_/Helen/lc6592481.mscx",
-        "sha256": "cda85bb634dc362aa2633209f2d3624ac9c24a72957c295bceb216fb39b61e41",
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Brahms%2C_Johannes/6_Songs%2C_Op.6/2_Der_Fr%C3%BChling/lc5067692.mscx",
+        "sha256": "a978498a0250990e6a8720497706038ea175802f4b86d01e59efa2f5cc0a2c73",
         "format": "mscx",
         "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
         "license_code": "CC0",
         "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
-        "composer_dir": "Bianchi_Lacy,_Jane",
+        "composer_dir": "Brahms,_Johannes",
         "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
         ]
       },
       "output": {
-        "midi": "os_bianchi_lacy_jane_lc6592481/os_bianchi_lacy_jane_lc6592481.mid",
+        "midi": "os_brahms_johannes_lc5067692/os_brahms_johannes_lc5067692.mid",
         "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
       },
       "generated_on": "2026-12-05",
       "aesthetics": {
-        "CE": 7.184,
-        "CU": 7.963,
-        "PC": 3.196,
-        "PQ": 8.2,
-        "segments": 2
+        "CE": 7.213,
+        "CU": 7.941,
+        "PC": 3.553,
+        "PQ": 8.183,
+        "segments": 3
       },
-      "aesthetics_mean": 7.782
+      "aesthetics_mean": 7.779
     },
     {
       "id": "os_boulanger_lili_lc5857981",
@@ -610,7 +642,7 @@
         "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
         "composer_dir": "Boulanger,_Lili",
         "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
         ]
       },
       "output": {
@@ -642,7 +674,7 @@
         "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
         "composer_dir": "Boulanger,_Lili",
         "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
         ]
       },
       "output": {
@@ -674,7 +706,7 @@
         "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
         "composer_dir": "Bizet,_Georges",
         "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
         ]
       },
       "output": {
@@ -706,7 +738,7 @@
         "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
         "composer_dir": "Bizet,_Georges",
         "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
         ]
       },
       "output": {
@@ -738,7 +770,7 @@
         "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
         "composer_dir": "Boulanger,_Lili",
         "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
         ]
       },
       "output": {
@@ -803,7 +835,7 @@
         "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
         "composer_dir": "Beach,_Amy",
         "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
         ]
       },
       "output": {
@@ -821,6 +853,70 @@
       "aesthetics_mean": 7.762
     },
     {
+      "id": "os_brahms_johannes_lc5701612",
+      "title": "4 Wiegenlied",
+      "opus": "",
+      "composer": "Brahms, Johannes",
+      "composer_death_year": 1897,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Brahms%2C_Johannes/5_Lieder%2C_Op.49/4_Wiegenlied/lc5701612.mscx",
+        "sha256": "e7fe55b2cf9c86bb77b71fb5c8bebe20e41d130892392e090ba44dd9c63228b8",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Brahms,_Johannes",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
+        ]
+      },
+      "output": {
+        "midi": "os_brahms_johannes_lc5701612/os_brahms_johannes_lc5701612.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-05",
+      "aesthetics": {
+        "CE": 7.147,
+        "CU": 7.946,
+        "PC": 3.072,
+        "PQ": 8.184,
+        "segments": 2
+      },
+      "aesthetics_mean": 7.759
+    },
+    {
+      "id": "os_beethoven_ludwig_van_lc6491340",
+      "title": "2 Feuerfarb",
+      "opus": "",
+      "composer": "Beethoven, Ludwig van",
+      "composer_death_year": 1827,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Beethoven%2C_Ludwig_van/8_Lieder%2C_Op.52/2_Feuerfarb/lc6491340.mscx",
+        "sha256": "f89050d038e14f92a722e9de0f0903798d2bc980d7c98e15eea6206fc145e92c",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Beethoven,_Ludwig_van",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
+        ]
+      },
+      "output": {
+        "midi": "os_beethoven_ludwig_van_lc6491340/os_beethoven_ludwig_van_lc6491340.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-05",
+      "aesthetics": {
+        "CE": 7.184,
+        "CU": 7.941,
+        "PC": 2.812,
+        "PQ": 8.152,
+        "segments": 3
+      },
+      "aesthetics_mean": 7.759
+    },
+    {
       "id": "os_boulanger_lili_lc5983679",
       "title": "Reflets",
       "opus": "",
@@ -835,7 +931,7 @@
         "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
         "composer_dir": "Boulanger,_Lili",
         "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
         ]
       },
       "output": {
@@ -867,7 +963,7 @@
         "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
         "composer_dir": "Brahms,_Johannes",
         "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
         ]
       },
       "output": {
@@ -899,7 +995,7 @@
         "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
         "composer_dir": "Beach,_Amy",
         "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
         ]
       },
       "output": {
@@ -931,7 +1027,7 @@
         "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
         "composer_dir": "Bizet,_Georges",
         "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
         ]
       },
       "output": {
@@ -945,6 +1041,38 @@
         "PC": 3.466,
         "PQ": 8.174,
         "segments": 4
+      },
+      "aesthetics_mean": 7.751
+    },
+    {
+      "id": "os_brahms_johannes_lc5659823",
+      "title": "4 O liebliche Wangen",
+      "opus": "",
+      "composer": "Brahms, Johannes",
+      "composer_death_year": 1897,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Brahms%2C_Johannes/5_Lieder%2C_Op.47/4_O_liebliche_Wangen/lc5659823.mscx",
+        "sha256": "75e330bb1a14fab0616ab8569c137e6dae3fcb37609095437feb616f03dbd0ab",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Brahms,_Johannes",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
+        ]
+      },
+      "output": {
+        "midi": "os_brahms_johannes_lc5659823/os_brahms_johannes_lc5659823.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-05",
+      "aesthetics": {
+        "CE": 7.157,
+        "CU": 7.934,
+        "PC": 3.755,
+        "PQ": 8.163,
+        "segments": 2
       },
       "aesthetics_mean": 7.751
     },
@@ -963,7 +1091,7 @@
         "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
         "composer_dir": "Brahms,_Johannes",
         "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
         ]
       },
       "output": {
@@ -981,34 +1109,34 @@
       "aesthetics_mean": 7.75
     },
     {
-      "id": "os_brahms_johannes_lc5701612",
-      "title": "4 Wiegenlied",
+      "id": "os_bishop_henry_lc6486038",
+      "title": "Home, Sweet Home",
       "opus": "",
-      "composer": "Brahms, Johannes",
-      "composer_death_year": 1897,
+      "composer": "Bishop, Henry",
+      "composer_death_year": 1855,
       "source": {
-        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Brahms%2C_Johannes/5_Lieder%2C_Op.49/4_Wiegenlied/lc5701612.mscx",
-        "sha256": "e7fe55b2cf9c86bb77b71fb5c8bebe20e41d130892392e090ba44dd9c63228b8",
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Bishop%2C_Henry/_/Home%2C_Sweet_Home/lc6486038.mscx",
+        "sha256": "faa9f7ddaac3c16445aea3ccaeb9140f2357999c1334fad42b8ec8f4115c2640",
         "format": "mscx",
         "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
         "license_code": "CC0",
         "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
-        "composer_dir": "Brahms,_Johannes",
+        "composer_dir": "Bishop,_Henry",
         "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
         ]
       },
       "output": {
-        "midi": "os_brahms_johannes_lc5701612/os_brahms_johannes_lc5701612.mid",
+        "midi": "os_bishop_henry_lc6486038/os_bishop_henry_lc6486038.mid",
         "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
       },
       "generated_on": "2026-12-05",
       "aesthetics": {
-        "CE": 7.119,
-        "CU": 7.937,
-        "PC": 3.112,
-        "PQ": 8.191,
-        "segments": 1
+        "CE": 7.102,
+        "CU": 7.943,
+        "PC": 2.937,
+        "PQ": 8.202,
+        "segments": 3
       },
       "aesthetics_mean": 7.749
     },
@@ -1065,7 +1193,7 @@
         "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
         "composer_dir": "Beach,_Amy",
         "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
         ]
       },
       "output": {
@@ -1083,38 +1211,6 @@
       "aesthetics_mean": 7.746
     },
     {
-      "id": "os_bishop_henry_lc6486038",
-      "title": "Home, Sweet Home",
-      "opus": "",
-      "composer": "Bishop, Henry",
-      "composer_death_year": 1855,
-      "source": {
-        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Bishop%2C_Henry/_/Home%2C_Sweet_Home/lc6486038.mscx",
-        "sha256": "faa9f7ddaac3c16445aea3ccaeb9140f2357999c1334fad42b8ec8f4115c2640",
-        "format": "mscx",
-        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
-        "license_code": "CC0",
-        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
-        "composer_dir": "Bishop,_Henry",
-        "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
-        ]
-      },
-      "output": {
-        "midi": "os_bishop_henry_lc6486038/os_bishop_henry_lc6486038.mid",
-        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
-      },
-      "generated_on": "2026-12-05",
-      "aesthetics": {
-        "CE": 7.087,
-        "CU": 7.935,
-        "PC": 2.96,
-        "PQ": 8.205,
-        "segments": 3
-      },
-      "aesthetics_mean": 7.742
-    },
-    {
       "id": "os_brahms_johannes_lc5652250",
       "title": "3 Anklänge",
       "opus": "",
@@ -1129,7 +1225,7 @@
         "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
         "composer_dir": "Brahms,_Johannes",
         "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
         ]
       },
       "output": {
@@ -1161,7 +1257,7 @@
         "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
         "composer_dir": "Brahms,_Johannes",
         "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
         ]
       },
       "output": {
@@ -1193,7 +1289,7 @@
         "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
         "composer_dir": "Bizet,_Georges",
         "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
         ]
       },
       "output": {
@@ -1225,7 +1321,7 @@
         "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
         "composer_dir": "Brahms,_Johannes",
         "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
         ]
       },
       "output": {
@@ -1235,12 +1331,76 @@
       "generated_on": "2026-12-05",
       "aesthetics": {
         "CE": 7.091,
-        "CU": 7.905,
-        "PC": 4.151,
+        "CU": 7.904,
+        "PC": 4.148,
         "PQ": 8.185,
         "segments": 2
       },
       "aesthetics_mean": 7.727
+    },
+    {
+      "id": "os_brahms_johannes_lc5098732",
+      "title": "5 Wie die Wolke nach der Sonne",
+      "opus": "",
+      "composer": "Brahms, Johannes",
+      "composer_death_year": 1897,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Brahms%2C_Johannes/6_Songs%2C_Op.6/5_Wie_die_Wolke_nach_der_Sonne/lc5098732.mscx",
+        "sha256": "2391e3de4cff70352380df9371d6bc2fedee6d84ae2ef9899c1ff1596d41a0b7",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Brahms,_Johannes",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
+        ]
+      },
+      "output": {
+        "midi": "os_brahms_johannes_lc5098732/os_brahms_johannes_lc5098732.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-05",
+      "aesthetics": {
+        "CE": 7.034,
+        "CU": 7.949,
+        "PC": 3.342,
+        "PQ": 8.174,
+        "segments": 3
+      },
+      "aesthetics_mean": 7.719
+    },
+    {
+      "id": "os_bizet_georges_lc5079539",
+      "title": "6 Le grillon",
+      "opus": "",
+      "composer": "Bizet, Georges",
+      "composer_death_year": 1875,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Bizet%2C_Georges/Feuilles_d%E2%80%99album/6_Le_grillon/lc5079539.mscx",
+        "sha256": "724f7e5354da33455e4d68ab38f45cd9b013951cdc53019e0c1cf4dcf1ab0891",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Bizet,_Georges",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
+        ]
+      },
+      "output": {
+        "midi": "os_bizet_georges_lc5079539/os_bizet_georges_lc5079539.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-05",
+      "aesthetics": {
+        "CE": 6.967,
+        "CU": 8.017,
+        "PC": 3.368,
+        "PQ": 8.155,
+        "segments": 4
+      },
+      "aesthetics_mean": 7.713
     },
     {
       "id": "glovercw_thinkhome",
@@ -1279,38 +1439,6 @@
       "aesthetics_mean": 7.712
     },
     {
-      "id": "os_bizet_georges_lc5079539",
-      "title": "6 Le grillon",
-      "opus": "",
-      "composer": "Bizet, Georges",
-      "composer_death_year": 1875,
-      "source": {
-        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Bizet%2C_Georges/Feuilles_d%E2%80%99album/6_Le_grillon/lc5079539.mscx",
-        "sha256": "724f7e5354da33455e4d68ab38f45cd9b013951cdc53019e0c1cf4dcf1ab0891",
-        "format": "mscx",
-        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
-        "license_code": "CC0",
-        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
-        "composer_dir": "Bizet,_Georges",
-        "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
-        ]
-      },
-      "output": {
-        "midi": "os_bizet_georges_lc5079539/os_bizet_georges_lc5079539.mid",
-        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
-      },
-      "generated_on": "2026-12-05",
-      "aesthetics": {
-        "CE": 6.955,
-        "CU": 8.022,
-        "PC": 3.38,
-        "PQ": 8.16,
-        "segments": 4
-      },
-      "aesthetics_mean": 7.712
-    },
-    {
       "id": "os_bantock_granville_lc6211561",
       "title": "5 Return of Spring",
       "opus": "",
@@ -1325,7 +1453,7 @@
         "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
         "composer_dir": "Bantock,_Granville",
         "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
         ]
       },
       "output": {
@@ -1357,7 +1485,7 @@
         "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
         "composer_dir": "Boulton,_Harold",
         "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
         ]
       },
       "output": {
@@ -1427,7 +1555,7 @@
         "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
         "composer_dir": "Brahms,_Johannes",
         "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
         ]
       },
       "output": {
@@ -1459,7 +1587,7 @@
         "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
         "composer_dir": "Boulanger,_Lili",
         "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
         ]
       },
       "output": {
@@ -1491,7 +1619,7 @@
         "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
         "composer_dir": "Beach,_Amy",
         "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
         ]
       },
       "output": {
@@ -1507,102 +1635,6 @@
         "segments": 3
       },
       "aesthetics_mean": 7.699
-    },
-    {
-      "id": "os_brahms_johannes_lc5084966",
-      "title": "4 An die Nachtigall",
-      "opus": "",
-      "composer": "Brahms, Johannes",
-      "composer_death_year": 1897,
-      "source": {
-        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Brahms%2C_Johannes/4_Ges%C3%A4nge%2C_Op.46/4_An_die_Nachtigall/lc5084966.mscx",
-        "sha256": "828c0d2ce3810d9a38bb7b0f679f1d052057499ac9df4b4bebde4795f492fa50",
-        "format": "mscx",
-        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
-        "license_code": "CC0",
-        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
-        "composer_dir": "Brahms,_Johannes",
-        "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
-        ]
-      },
-      "output": {
-        "midi": "os_brahms_johannes_lc5084966/os_brahms_johannes_lc5084966.mid",
-        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
-      },
-      "generated_on": "2026-12-05",
-      "aesthetics": {
-        "CE": 7.059,
-        "CU": 7.901,
-        "PC": 2.734,
-        "PQ": 8.136,
-        "segments": 3
-      },
-      "aesthetics_mean": 7.699
-    },
-    {
-      "id": "os_brahms_johannes_lc4946175",
-      "title": "2 Liebesglut",
-      "opus": "",
-      "composer": "Brahms, Johannes",
-      "composer_death_year": 1897,
-      "source": {
-        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Brahms%2C_Johannes/5_Lieder%2C_Op.47/2_Liebesglut/lc4946175.mscx",
-        "sha256": "01fb4f5837c2a5b6ae8acf6746091ccfbbb2b58b158c33295aac9af3684e743b",
-        "format": "mscx",
-        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
-        "license_code": "CC0",
-        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
-        "composer_dir": "Brahms,_Johannes",
-        "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
-        ]
-      },
-      "output": {
-        "midi": "os_brahms_johannes_lc4946175/os_brahms_johannes_lc4946175.mid",
-        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
-      },
-      "generated_on": "2026-12-05",
-      "aesthetics": {
-        "CE": 6.966,
-        "CU": 7.939,
-        "PC": 3.328,
-        "PQ": 8.182,
-        "segments": 3
-      },
-      "aesthetics_mean": 7.696
-    },
-    {
-      "id": "os_brahms_johannes_lc5649214",
-      "title": "1 Treue Liebe",
-      "opus": "",
-      "composer": "Brahms, Johannes",
-      "composer_death_year": 1897,
-      "source": {
-        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Brahms%2C_Johannes/6_Songs%2C_Op.7/1_Treue_Liebe/lc5649214.mscx",
-        "sha256": "b76abe6327049535114405c66d92211e04bb5ecb29b77d2a4748660794eb8a32",
-        "format": "mscx",
-        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
-        "license_code": "CC0",
-        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
-        "composer_dir": "Brahms,_Johannes",
-        "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
-        ]
-      },
-      "output": {
-        "midi": "os_brahms_johannes_lc5649214/os_brahms_johannes_lc5649214.mid",
-        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
-      },
-      "generated_on": "2026-12-05",
-      "aesthetics": {
-        "CE": 6.93,
-        "CU": 7.956,
-        "PC": 3.072,
-        "PQ": 8.2,
-        "segments": 2
-      },
-      "aesthetics_mean": 7.695
     },
     {
       "id": "bartokb_rom_folk_dance_1_bartok",
@@ -1652,7 +1684,7 @@
         "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
         "composer_dir": "Boulton,_Harold",
         "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
         ]
       },
       "output": {
@@ -1684,7 +1716,7 @@
         "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
         "composer_dir": "Brahms,_Johannes",
         "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
         ]
       },
       "output": {
@@ -1716,7 +1748,7 @@
         "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
         "composer_dir": "Boulton,_Harold",
         "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
         ]
       },
       "output": {
@@ -1748,7 +1780,7 @@
         "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
         "composer_dir": "Brahms,_Johannes",
         "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
         ]
       },
       "output": {
@@ -1766,38 +1798,6 @@
       "aesthetics_mean": 7.689
     },
     {
-      "id": "os_brahms_johannes_lc5659823",
-      "title": "4 O liebliche Wangen",
-      "opus": "",
-      "composer": "Brahms, Johannes",
-      "composer_death_year": 1897,
-      "source": {
-        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Brahms%2C_Johannes/5_Lieder%2C_Op.47/4_O_liebliche_Wangen/lc5659823.mscx",
-        "sha256": "75e330bb1a14fab0616ab8569c137e6dae3fcb37609095437feb616f03dbd0ab",
-        "format": "mscx",
-        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
-        "license_code": "CC0",
-        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
-        "composer_dir": "Brahms,_Johannes",
-        "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
-        ]
-      },
-      "output": {
-        "midi": "os_brahms_johannes_lc5659823/os_brahms_johannes_lc5659823.mid",
-        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
-      },
-      "generated_on": "2026-12-05",
-      "aesthetics": {
-        "CE": 6.83,
-        "CU": 8.032,
-        "PC": 3.117,
-        "PQ": 8.196,
-        "segments": 2
-      },
-      "aesthetics_mean": 7.686
-    },
-    {
       "id": "os_bantock_granville_lc6211549",
       "title": "2 The Ghost Road",
       "opus": "",
@@ -1812,7 +1812,7 @@
         "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
         "composer_dir": "Bantock,_Granville",
         "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
         ]
       },
       "output": {
@@ -1844,7 +1844,7 @@
         "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
         "composer_dir": "Boulanger,_Lili",
         "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
         ]
       },
       "output": {
@@ -1862,66 +1862,66 @@
       "aesthetics_mean": 7.683
     },
     {
-      "id": "os_bizet_georges_lc5079512",
-      "title": "3 Sonnet",
-      "opus": "",
-      "composer": "Bizet, Georges",
-      "composer_death_year": 1875,
-      "source": {
-        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Bizet%2C_Georges/Feuilles_d%E2%80%99album/3_Sonnet/lc5079512.mscx",
-        "sha256": "099292adb8778fe88b2ed3a1fa333b2f6e143804833bc86cc2df3771da53c3a8",
-        "format": "mscx",
-        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
-        "license_code": "CC0",
-        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
-        "composer_dir": "Bizet,_Georges",
-        "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
-        ]
-      },
-      "output": {
-        "midi": "os_bizet_georges_lc5079512/os_bizet_georges_lc5079512.mid",
-        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
-      },
-      "generated_on": "2026-12-05",
-      "aesthetics": {
-        "CE": 7.128,
-        "CU": 7.794,
-        "PC": 3.035,
-        "PQ": 8.116,
-        "segments": 3
-      },
-      "aesthetics_mean": 7.679
-    },
-    {
-      "id": "os_brahms_johannes_lc5654485",
-      "title": "4 Der Schmied",
+      "id": "os_brahms_johannes_lc5098690",
+      "title": "4 Juchhe!",
       "opus": "",
       "composer": "Brahms, Johannes",
       "composer_death_year": 1897,
       "source": {
-        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Brahms%2C_Johannes/5_Poems%2C_Op.19/4_Der_Schmied/lc5654485.mscx",
-        "sha256": "9b0b8519e28596e84a04ca23cde424a2f00e75979e424fdf3d55684601913559",
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Brahms%2C_Johannes/6_Songs%2C_Op.6/4_Juchhe%21/lc5098690.mscx",
+        "sha256": "b1bcad306aa28a85d8d5682b9c8631e9220cd877a99a42509c4b61b75325df0f",
         "format": "mscx",
         "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
         "license_code": "CC0",
         "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
         "composer_dir": "Brahms,_Johannes",
         "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
         ]
       },
       "output": {
-        "midi": "os_brahms_johannes_lc5654485/os_brahms_johannes_lc5654485.mid",
+        "midi": "os_brahms_johannes_lc5098690/os_brahms_johannes_lc5098690.mid",
         "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
       },
       "generated_on": "2026-12-05",
       "aesthetics": {
-        "CE": 6.966,
-        "CU": 7.948,
-        "PC": 3.441,
-        "PQ": 8.123,
-        "segments": 1
+        "CE": 6.968,
+        "CU": 7.911,
+        "PC": 3.041,
+        "PQ": 8.166,
+        "segments": 3
+      },
+      "aesthetics_mean": 7.682
+    },
+    {
+      "id": "os_brahms_johannes_lc5084966",
+      "title": "4 An die Nachtigall",
+      "opus": "",
+      "composer": "Brahms, Johannes",
+      "composer_death_year": 1897,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Brahms%2C_Johannes/4_Ges%C3%A4nge%2C_Op.46/4_An_die_Nachtigall/lc5084966.mscx",
+        "sha256": "828c0d2ce3810d9a38bb7b0f679f1d052057499ac9df4b4bebde4795f492fa50",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Brahms,_Johannes",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
+        ]
+      },
+      "output": {
+        "midi": "os_brahms_johannes_lc5084966/os_brahms_johannes_lc5084966.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-05",
+      "aesthetics": {
+        "CE": 7.018,
+        "CU": 7.879,
+        "PC": 2.776,
+        "PQ": 8.139,
+        "segments": 3
       },
       "aesthetics_mean": 7.679
     },
@@ -1940,7 +1940,7 @@
         "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
         "composer_dir": "Boulanger,_Lili",
         "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
         ]
       },
       "output": {
@@ -1958,70 +1958,6 @@
       "aesthetics_mean": 7.678
     },
     {
-      "id": "os_brahms_johannes_lc5098632",
-      "title": "4 Volkslied",
-      "opus": "",
-      "composer": "Brahms, Johannes",
-      "composer_death_year": 1897,
-      "source": {
-        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Brahms%2C_Johannes/6_Songs%2C_Op.7/4_Volkslied/lc5098632.mscx",
-        "sha256": "0c1d2f6503a21a179bc2b75ce7794ecec519e144df103fe074cdad169c9842e2",
-        "format": "mscx",
-        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
-        "license_code": "CC0",
-        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
-        "composer_dir": "Brahms,_Johannes",
-        "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
-        ]
-      },
-      "output": {
-        "midi": "os_brahms_johannes_lc5098632/os_brahms_johannes_lc5098632.mid",
-        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
-      },
-      "generated_on": "2026-12-05",
-      "aesthetics": {
-        "CE": 6.932,
-        "CU": 7.882,
-        "PC": 3.625,
-        "PQ": 8.213,
-        "segments": 1
-      },
-      "aesthetics_mean": 7.676
-    },
-    {
-      "id": "os_brahms_johannes_lc5071654",
-      "title": "3 Die Schale der Vergessenheit",
-      "opus": "",
-      "composer": "Brahms, Johannes",
-      "composer_death_year": 1897,
-      "source": {
-        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Brahms%2C_Johannes/4_Ges%C3%A4nge%2C_Op.46/3_Die_Schale_der_Vergessenheit/lc5071654.mscx",
-        "sha256": "f56ea07acc62b87c049b2318d4558014e622f224c7d6f290bad28f5efa344859",
-        "format": "mscx",
-        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
-        "license_code": "CC0",
-        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
-        "composer_dir": "Brahms,_Johannes",
-        "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
-        ]
-      },
-      "output": {
-        "midi": "os_brahms_johannes_lc5071654/os_brahms_johannes_lc5071654.mid",
-        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
-      },
-      "generated_on": "2026-12-05",
-      "aesthetics": {
-        "CE": 6.901,
-        "CU": 7.928,
-        "PC": 3.014,
-        "PQ": 8.2,
-        "segments": 3
-      },
-      "aesthetics_mean": 7.676
-    },
-    {
       "id": "os_beach_amy_lc6245972",
       "title": "2 Wir drei",
       "opus": "",
@@ -2036,7 +1972,7 @@
         "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
         "composer_dir": "Beach,_Amy",
         "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
         ]
       },
       "output": {
@@ -2068,7 +2004,7 @@
         "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
         "composer_dir": "Boulton,_Harold",
         "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
         ]
       },
       "output": {
@@ -2100,7 +2036,7 @@
         "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
         "composer_dir": "Bizet,_Georges",
         "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
         ]
       },
       "output": {
@@ -2118,36 +2054,36 @@
       "aesthetics_mean": 7.669
     },
     {
-      "id": "os_brahms_johannes_lc5098690",
-      "title": "4 Juchhe!",
+      "id": "os_brahms_johannes_lc5153947",
+      "title": "2 Die Mainacht",
       "opus": "",
       "composer": "Brahms, Johannes",
       "composer_death_year": 1897,
       "source": {
-        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Brahms%2C_Johannes/6_Songs%2C_Op.6/4_Juchhe%21/lc5098690.mscx",
-        "sha256": "b1bcad306aa28a85d8d5682b9c8631e9220cd877a99a42509c4b61b75325df0f",
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Brahms%2C_Johannes/4_Songs%2C_Op.43/2_Die_Mainacht/lc5153947.mscx",
+        "sha256": "97f48acc968be8a647889627a3401a8b6f92881896c628b0d55fe8554e4fae8f",
         "format": "mscx",
         "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
         "license_code": "CC0",
         "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
         "composer_dir": "Brahms,_Johannes",
         "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
         ]
       },
       "output": {
-        "midi": "os_brahms_johannes_lc5098690/os_brahms_johannes_lc5098690.mid",
+        "midi": "os_brahms_johannes_lc5153947/os_brahms_johannes_lc5153947.mid",
         "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
       },
       "generated_on": "2026-12-05",
       "aesthetics": {
-        "CE": 6.963,
-        "CU": 7.884,
-        "PC": 3.018,
-        "PQ": 8.154,
-        "segments": 2
+        "CE": 7.092,
+        "CU": 7.796,
+        "PC": 2.979,
+        "PQ": 8.12,
+        "segments": 4
       },
-      "aesthetics_mean": 7.667
+      "aesthetics_mean": 7.669
     },
     {
       "id": "os_brahms_johannes_lc5098678",
@@ -2164,7 +2100,7 @@
         "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
         "composer_dir": "Brahms,_Johannes",
         "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
         ]
       },
       "output": {
@@ -2182,6 +2118,38 @@
       "aesthetics_mean": 7.666
     },
     {
+      "id": "os_brahms_johannes_lc5067672",
+      "title": "4 Das Lied vom Herrn von Falkenstein",
+      "opus": "",
+      "composer": "Brahms, Johannes",
+      "composer_death_year": 1897,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Brahms%2C_Johannes/4_Songs%2C_Op.43/4_Das_Lied_vom_Herrn_von_Falkenstein/lc5067672.mscx",
+        "sha256": "ef656dfef6650948ab49178eff4d03f190d2f777f288eee61dd104640b76862f",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Brahms,_Johannes",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
+        ]
+      },
+      "output": {
+        "midi": "os_brahms_johannes_lc5067672/os_brahms_johannes_lc5067672.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-05",
+      "aesthetics": {
+        "CE": 7.008,
+        "CU": 7.833,
+        "PC": 3.228,
+        "PQ": 8.154,
+        "segments": 5
+      },
+      "aesthetics_mean": 7.665
+    },
+    {
       "id": "os_beethoven_ludwig_van_lc5125008",
       "title": "6 Busslied",
       "opus": "",
@@ -2196,7 +2164,7 @@
         "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
         "composer_dir": "Beethoven,_Ludwig_van",
         "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
         ]
       },
       "output": {
@@ -2228,7 +2196,7 @@
         "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
         "composer_dir": "Abrams,_Harriett",
         "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
         ]
       },
       "output": {
@@ -2260,7 +2228,7 @@
         "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
         "composer_dir": "Bonis,_Mel",
         "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
         ]
       },
       "output": {
@@ -2278,68 +2246,36 @@
       "aesthetics_mean": 7.652
     },
     {
-      "id": "os_brahms_johannes_lc5067672",
-      "title": "4 Das Lied vom Herrn von Falkenstein",
+      "id": "os_brahms_johannes_lc5071654",
+      "title": "3 Die Schale der Vergessenheit",
       "opus": "",
       "composer": "Brahms, Johannes",
       "composer_death_year": 1897,
       "source": {
-        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Brahms%2C_Johannes/4_Songs%2C_Op.43/4_Das_Lied_vom_Herrn_von_Falkenstein/lc5067672.mscx",
-        "sha256": "ef656dfef6650948ab49178eff4d03f190d2f777f288eee61dd104640b76862f",
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Brahms%2C_Johannes/4_Ges%C3%A4nge%2C_Op.46/3_Die_Schale_der_Vergessenheit/lc5071654.mscx",
+        "sha256": "f56ea07acc62b87c049b2318d4558014e622f224c7d6f290bad28f5efa344859",
         "format": "mscx",
         "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
         "license_code": "CC0",
         "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
         "composer_dir": "Brahms,_Johannes",
         "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
         ]
       },
       "output": {
-        "midi": "os_brahms_johannes_lc5067672/os_brahms_johannes_lc5067672.mid",
+        "midi": "os_brahms_johannes_lc5071654/os_brahms_johannes_lc5071654.mid",
         "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
       },
       "generated_on": "2026-12-05",
       "aesthetics": {
-        "CE": 7.016,
-        "CU": 7.813,
-        "PC": 3.335,
-        "PQ": 8.126,
-        "segments": 4
+        "CE": 6.815,
+        "CU": 7.911,
+        "PC": 2.987,
+        "PQ": 8.211,
+        "segments": 3
       },
-      "aesthetics_mean": 7.652
-    },
-    {
-      "id": "os_beethoven_ludwig_van_lc6491431",
-      "title": "6 Lied",
-      "opus": "",
-      "composer": "Beethoven, Ludwig van",
-      "composer_death_year": 1827,
-      "source": {
-        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Beethoven%2C_Ludwig_van/8_Lieder%2C_Op.52/6_Lied/lc6491431.mscx",
-        "sha256": "c4d8f0bcaa171de70b133720b10f014233fbddec6c397154db3d0574331cc744",
-        "format": "mscx",
-        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
-        "license_code": "CC0",
-        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
-        "composer_dir": "Beethoven,_Ludwig_van",
-        "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
-        ]
-      },
-      "output": {
-        "midi": "os_beethoven_ludwig_van_lc6491431/os_beethoven_ludwig_van_lc6491431.mid",
-        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
-      },
-      "generated_on": "2026-12-05",
-      "aesthetics": {
-        "CE": 6.798,
-        "CU": 7.933,
-        "PC": 2.487,
-        "PQ": 8.214,
-        "segments": 1
-      },
-      "aesthetics_mean": 7.648
+      "aesthetics_mean": 7.646
     },
     {
       "id": "os_boulanger_lili_lc5861752",
@@ -2356,7 +2292,7 @@
         "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
         "composer_dir": "Boulanger,_Lili",
         "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
         ]
       },
       "output": {
@@ -2374,6 +2310,102 @@
       "aesthetics_mean": 7.644
     },
     {
+      "id": "os_brahms_johannes_lc4978492",
+      "title": "5 Abenddämmerung",
+      "opus": "",
+      "composer": "Brahms, Johannes",
+      "composer_death_year": 1897,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Brahms%2C_Johannes/5_Lieder%2C_Op.49/5_Abendd%C3%A4mmerung/lc4978492.mscx",
+        "sha256": "03d97b2b1e8fb0fb9b53d95d3023f1e8da24150b3b2de0e29c2d1cbdfbe40905",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Brahms,_Johannes",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
+        ]
+      },
+      "output": {
+        "midi": "os_brahms_johannes_lc4978492/os_brahms_johannes_lc4978492.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-05",
+      "aesthetics": {
+        "CE": 6.947,
+        "CU": 7.85,
+        "PC": 3.862,
+        "PQ": 8.134,
+        "segments": 3
+      },
+      "aesthetics_mean": 7.644
+    },
+    {
+      "id": "os_bizet_georges_lc5079512",
+      "title": "3 Sonnet",
+      "opus": "",
+      "composer": "Bizet, Georges",
+      "composer_death_year": 1875,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Bizet%2C_Georges/Feuilles_d%E2%80%99album/3_Sonnet/lc5079512.mscx",
+        "sha256": "099292adb8778fe88b2ed3a1fa333b2f6e143804833bc86cc2df3771da53c3a8",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Bizet,_Georges",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
+        ]
+      },
+      "output": {
+        "midi": "os_bizet_georges_lc5079512/os_bizet_georges_lc5079512.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-05",
+      "aesthetics": {
+        "CE": 7.064,
+        "CU": 7.747,
+        "PC": 3.071,
+        "PQ": 8.115,
+        "segments": 3
+      },
+      "aesthetics_mean": 7.642
+    },
+    {
+      "id": "os_brahms_johannes_lc5654485",
+      "title": "4 Der Schmied",
+      "opus": "",
+      "composer": "Brahms, Johannes",
+      "composer_death_year": 1897,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Brahms%2C_Johannes/5_Poems%2C_Op.19/4_Der_Schmied/lc5654485.mscx",
+        "sha256": "9b0b8519e28596e84a04ca23cde424a2f00e75979e424fdf3d55684601913559",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Brahms,_Johannes",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
+        ]
+      },
+      "output": {
+        "midi": "os_brahms_johannes_lc5654485/os_brahms_johannes_lc5654485.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-05",
+      "aesthetics": {
+        "CE": 6.952,
+        "CU": 7.878,
+        "PC": 3.644,
+        "PQ": 8.062,
+        "segments": 1
+      },
+      "aesthetics_mean": 7.631
+    },
+    {
       "id": "os_brahms_johannes_lc5639135",
       "title": "6 Nachtigallen schwingen lustig",
       "opus": "",
@@ -2388,7 +2420,7 @@
         "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
         "composer_dir": "Brahms,_Johannes",
         "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
         ]
       },
       "output": {
@@ -2420,7 +2452,7 @@
         "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
         "composer_dir": "Brahms,_Johannes",
         "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
         ]
       },
       "output": {
@@ -2452,7 +2484,7 @@
         "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
         "composer_dir": "Brahms,_Johannes",
         "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
         ]
       },
       "output": {
@@ -2484,7 +2516,7 @@
         "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
         "composer_dir": "Boulton,_Harold",
         "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
         ]
       },
       "output": {
@@ -2502,66 +2534,66 @@
       "aesthetics_mean": 7.624
     },
     {
-      "id": "os_beethoven_ludwig_van_lc6491353",
-      "title": "3 Das Liedchen von der Ruhe",
+      "id": "os_beethoven_ludwig_van_lc6488630",
+      "title": "1 Urians Reise um die Welt",
       "opus": "",
       "composer": "Beethoven, Ludwig van",
       "composer_death_year": 1827,
       "source": {
-        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Beethoven%2C_Ludwig_van/8_Lieder%2C_Op.52/3_Das_Liedchen_von_der_Ruhe/lc6491353.mscx",
-        "sha256": "38216e4e101594fee9558d933690812992e6acc21a8ae0d92d5141eef9c4be63",
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Beethoven%2C_Ludwig_van/8_Lieder%2C_Op.52/1_Urians_Reise_um_die_Welt/lc6488630.mscx",
+        "sha256": "93588dcd80faa5bbaf27c7179c7df3f5b9418a2d3ac9d00d660f429404aaa5a6",
         "format": "mscx",
         "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
         "license_code": "CC0",
         "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
         "composer_dir": "Beethoven,_Ludwig_van",
         "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
         ]
       },
       "output": {
-        "midi": "os_beethoven_ludwig_van_lc6491353/os_beethoven_ludwig_van_lc6491353.mid",
-        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
-      },
-      "generated_on": "2026-12-05",
-      "aesthetics": {
-        "CE": 7.01,
-        "CU": 7.739,
-        "PC": 3.033,
-        "PQ": 8.121,
-        "segments": 3
-      },
-      "aesthetics_mean": 7.623
-    },
-    {
-      "id": "os_brahms_johannes_lc4978492",
-      "title": "5 Abenddämmerung",
-      "opus": "",
-      "composer": "Brahms, Johannes",
-      "composer_death_year": 1897,
-      "source": {
-        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Brahms%2C_Johannes/5_Lieder%2C_Op.49/5_Abendd%C3%A4mmerung/lc4978492.mscx",
-        "sha256": "03d97b2b1e8fb0fb9b53d95d3023f1e8da24150b3b2de0e29c2d1cbdfbe40905",
-        "format": "mscx",
-        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
-        "license_code": "CC0",
-        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
-        "composer_dir": "Brahms,_Johannes",
-        "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
-        ]
-      },
-      "output": {
-        "midi": "os_brahms_johannes_lc4978492/os_brahms_johannes_lc4978492.mid",
+        "midi": "os_beethoven_ludwig_van_lc6488630/os_beethoven_ludwig_van_lc6488630.mid",
         "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
       },
       "generated_on": "2026-12-05",
       "aesthetics": {
         "CE": 6.918,
-        "CU": 7.834,
-        "PC": 3.801,
-        "PQ": 8.118,
-        "segments": 3
+        "CU": 7.871,
+        "PC": 2.771,
+        "PQ": 8.082,
+        "segments": 1
+      },
+      "aesthetics_mean": 7.624
+    },
+    {
+      "id": "os_beethoven_ludwig_van_lc6491431",
+      "title": "6 Lied",
+      "opus": "",
+      "composer": "Beethoven, Ludwig van",
+      "composer_death_year": 1827,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Beethoven%2C_Ludwig_van/8_Lieder%2C_Op.52/6_Lied/lc6491431.mscx",
+        "sha256": "c4d8f0bcaa171de70b133720b10f014233fbddec6c397154db3d0574331cc744",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Beethoven,_Ludwig_van",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
+        ]
+      },
+      "output": {
+        "midi": "os_beethoven_ludwig_van_lc6491431/os_beethoven_ludwig_van_lc6491431.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-05",
+      "aesthetics": {
+        "CE": 6.832,
+        "CU": 7.872,
+        "PC": 2.602,
+        "PQ": 8.166,
+        "segments": 2
       },
       "aesthetics_mean": 7.623
     },
@@ -2580,7 +2612,7 @@
         "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
         "composer_dir": "Bizet,_Georges",
         "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
         ]
       },
       "output": {
@@ -2598,36 +2630,68 @@
       "aesthetics_mean": 7.623
     },
     {
-      "id": "os_bizet_georges_lc5079521",
-      "title": "4 Guitare",
+      "id": "os_brahms_johannes_lc4946175",
+      "title": "2 Liebesglut",
       "opus": "",
-      "composer": "Bizet, Georges",
-      "composer_death_year": 1875,
+      "composer": "Brahms, Johannes",
+      "composer_death_year": 1897,
       "source": {
-        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Bizet%2C_Georges/Feuilles_d%E2%80%99album/4_Guitare/lc5079521.mscx",
-        "sha256": "84ba85640da56a36a621ed0a072851f69be9fd8c6859eb317b3efc8b3aed5405",
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Brahms%2C_Johannes/5_Lieder%2C_Op.47/2_Liebesglut/lc4946175.mscx",
+        "sha256": "01fb4f5837c2a5b6ae8acf6746091ccfbbb2b58b158c33295aac9af3684e743b",
         "format": "mscx",
         "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
         "license_code": "CC0",
         "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
-        "composer_dir": "Bizet,_Georges",
+        "composer_dir": "Brahms,_Johannes",
         "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
         ]
       },
       "output": {
-        "midi": "os_bizet_georges_lc5079521/os_bizet_georges_lc5079521.mid",
+        "midi": "os_brahms_johannes_lc4946175/os_brahms_johannes_lc4946175.mid",
         "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
       },
       "generated_on": "2026-12-05",
       "aesthetics": {
-        "CE": 6.951,
-        "CU": 7.817,
-        "PC": 4.056,
-        "PQ": 8.089,
+        "CE": 6.798,
+        "CU": 7.878,
+        "PC": 3.132,
+        "PQ": 8.189,
         "segments": 3
       },
-      "aesthetics_mean": 7.619
+      "aesthetics_mean": 7.622
+    },
+    {
+      "id": "os_brahms_johannes_lc5098713",
+      "title": "3 Sehnsucht",
+      "opus": "",
+      "composer": "Brahms, Johannes",
+      "composer_death_year": 1897,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Brahms%2C_Johannes/5_Lieder%2C_Op.49/3_Sehnsucht/lc5098713.mscx",
+        "sha256": "38138d5a5fa1428628be29e1136e7939ce00581c07f5e46f50f975a4b3160fe8",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Brahms,_Johannes",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
+        ]
+      },
+      "output": {
+        "midi": "os_brahms_johannes_lc5098713/os_brahms_johannes_lc5098713.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-05",
+      "aesthetics": {
+        "CE": 6.964,
+        "CU": 7.796,
+        "PC": 3.717,
+        "PQ": 8.102,
+        "segments": 2
+      },
+      "aesthetics_mean": 7.621
     },
     {
       "id": "bishophr_homeshome",
@@ -2682,7 +2746,7 @@
         "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
         "composer_dir": "Boulton,_Harold",
         "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
         ]
       },
       "output": {
@@ -2771,36 +2835,36 @@
       "aesthetics_mean": 7.611
     },
     {
-      "id": "os_brahms_johannes_lc5098713",
-      "title": "3 Sehnsucht",
+      "id": "os_brahms_johannes_lc5695734",
+      "title": "3 Murrays Ermordung",
       "opus": "",
       "composer": "Brahms, Johannes",
       "composer_death_year": 1897,
       "source": {
-        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Brahms%2C_Johannes/5_Lieder%2C_Op.49/3_Sehnsucht/lc5098713.mscx",
-        "sha256": "38138d5a5fa1428628be29e1136e7939ce00581c07f5e46f50f975a4b3160fe8",
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Brahms%2C_Johannes/8_Lieder_and_Romances%2C_Op.14/3_Murrays_Ermordung/lc5695734.mscx",
+        "sha256": "70022922fa439867e7d2170c29d252fcea1e2741330387f26c234cbdc8760817",
         "format": "mscx",
         "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
         "license_code": "CC0",
         "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
         "composer_dir": "Brahms,_Johannes",
         "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
         ]
       },
       "output": {
-        "midi": "os_brahms_johannes_lc5098713/os_brahms_johannes_lc5098713.mid",
+        "midi": "os_brahms_johannes_lc5695734/os_brahms_johannes_lc5695734.mid",
         "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
       },
       "generated_on": "2026-12-05",
       "aesthetics": {
-        "CE": 6.919,
-        "CU": 7.815,
-        "PC": 3.423,
-        "PQ": 8.092,
+        "CE": 6.957,
+        "CU": 7.796,
+        "PC": 3.893,
+        "PQ": 8.077,
         "segments": 2
       },
-      "aesthetics_mean": 7.609
+      "aesthetics_mean": 7.61
     },
     {
       "id": "os_bizet_georges_lc6906944",
@@ -2817,7 +2881,7 @@
         "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
         "composer_dir": "Bizet,_Georges",
         "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
         ]
       },
       "output": {
@@ -2849,7 +2913,7 @@
         "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
         "composer_dir": "Brahms,_Johannes",
         "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
         ]
       },
       "output": {
@@ -2899,6 +2963,38 @@
       "aesthetics_mean": 7.604
     },
     {
+      "id": "os_brahms_johannes_lc5695728",
+      "title": "2 Vom verwundeten Knaben",
+      "opus": "",
+      "composer": "Brahms, Johannes",
+      "composer_death_year": 1897,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Brahms%2C_Johannes/8_Lieder_and_Romances%2C_Op.14/2_Vom_verwundeten_Knaben/lc5695728.mscx",
+        "sha256": "82e0d9e360a4877dab70f7fd0aacf2db7168aac393c5124817bc599326cdfe84",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Brahms,_Johannes",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
+        ]
+      },
+      "output": {
+        "midi": "os_brahms_johannes_lc5695728/os_brahms_johannes_lc5695728.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-05",
+      "aesthetics": {
+        "CE": 6.9,
+        "CU": 7.796,
+        "PC": 2.923,
+        "PQ": 8.111,
+        "segments": 2
+      },
+      "aesthetics_mean": 7.602
+    },
+    {
       "id": "os_bizet_georges_lc6908450",
       "title": "20 Tarentelle",
       "opus": "",
@@ -2913,7 +3009,7 @@
         "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
         "composer_dir": "Bizet,_Georges",
         "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
         ]
       },
       "output": {
@@ -2945,7 +3041,7 @@
         "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
         "composer_dir": "Bizet,_Georges",
         "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
         ]
       },
       "output": {
@@ -3010,7 +3106,7 @@
         "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
         "composer_dir": "Boulton,_Harold",
         "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
         ]
       },
       "output": {
@@ -3061,6 +3157,38 @@
       "aesthetics_mean": 7.597
     },
     {
+      "id": "os_brahms_johannes_lc5084888",
+      "title": "1 Die Kränze",
+      "opus": "",
+      "composer": "Brahms, Johannes",
+      "composer_death_year": 1897,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Brahms%2C_Johannes/4_Ges%C3%A4nge%2C_Op.46/1_Die_Kr%C3%A4nze/lc5084888.mscx",
+        "sha256": "2a000cc6c0f93de8652dcb2c024e2c27840b8734c7a46441b981a12f6898f398",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Brahms,_Johannes",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
+        ]
+      },
+      "output": {
+        "midi": "os_brahms_johannes_lc5084888/os_brahms_johannes_lc5084888.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-05",
+      "aesthetics": {
+        "CE": 6.895,
+        "CU": 7.782,
+        "PC": 2.888,
+        "PQ": 8.113,
+        "segments": 4
+      },
+      "aesthetics_mean": 7.597
+    },
+    {
       "id": "os_bizet_georges_lc6898041",
       "title": "09 Pastorale",
       "opus": "",
@@ -3075,7 +3203,7 @@
         "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
         "composer_dir": "Bizet,_Georges",
         "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
         ]
       },
       "output": {
@@ -3107,7 +3235,7 @@
         "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
         "composer_dir": "Barns,_Ethel",
         "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
         ]
       },
       "output": {
@@ -3139,7 +3267,7 @@
         "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
         "composer_dir": "Brahms,_Johannes",
         "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
         ]
       },
       "output": {
@@ -3157,6 +3285,38 @@
       "aesthetics_mean": 7.592
     },
     {
+      "id": "os_bizet_georges_lc5079502",
+      "title": "2 Adieux à Suzon",
+      "opus": "",
+      "composer": "Bizet, Georges",
+      "composer_death_year": 1875,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Bizet%2C_Georges/Feuilles_d%E2%80%99album/2_Adieux_%C3%A0_Suzon/lc5079502.mscx",
+        "sha256": "3a6b9cde06d42fe7cd196c76e233eef9d0e599f585f353b756a5cc575273ebc5",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Bizet,_Georges",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
+        ]
+      },
+      "output": {
+        "midi": "os_bizet_georges_lc5079502/os_bizet_georges_lc5079502.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-05",
+      "aesthetics": {
+        "CE": 6.688,
+        "CU": 7.924,
+        "PC": 3.404,
+        "PQ": 8.152,
+        "segments": 5
+      },
+      "aesthetics_mean": 7.588
+    },
+    {
       "id": "os_barnby_joseph_lc6479829",
       "title": "To England",
       "opus": "",
@@ -3171,7 +3331,7 @@
         "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
         "composer_dir": "Barnby,_Joseph",
         "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
         ]
       },
       "output": {
@@ -3203,7 +3363,7 @@
         "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
         "composer_dir": "Bizet,_Georges",
         "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
         ]
       },
       "output": {
@@ -3235,7 +3395,7 @@
         "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
         "composer_dir": "Brahms,_Johannes",
         "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
         ]
       },
       "output": {
@@ -3253,38 +3413,6 @@
       "aesthetics_mean": 7.585
     },
     {
-      "id": "os_beethoven_ludwig_van_lc6491478",
-      "title": "8 Das Blümchen Wunderhold",
-      "opus": "",
-      "composer": "Beethoven, Ludwig van",
-      "composer_death_year": 1827,
-      "source": {
-        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Beethoven%2C_Ludwig_van/8_Lieder%2C_Op.52/8_Das_Bl%C3%BCmchen_Wunderhold/lc6491478.mscx",
-        "sha256": "211fce6a6a5db9eadd29a3789e2f1351bd047d7fe3096af753c2d5034c36574d",
-        "format": "mscx",
-        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
-        "license_code": "CC0",
-        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
-        "composer_dir": "Beethoven,_Ludwig_van",
-        "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
-        ]
-      },
-      "output": {
-        "midi": "os_beethoven_ludwig_van_lc6491478/os_beethoven_ludwig_van_lc6491478.mid",
-        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
-      },
-      "generated_on": "2026-12-05",
-      "aesthetics": {
-        "CE": 6.818,
-        "CU": 7.808,
-        "PC": 2.451,
-        "PQ": 8.126,
-        "segments": 1
-      },
-      "aesthetics_mean": 7.584
-    },
-    {
       "id": "os_boulton_harold_lc6404394",
       "title": "04 Truant Wings",
       "opus": "",
@@ -3299,7 +3427,7 @@
         "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
         "composer_dir": "Boulton,_Harold",
         "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
         ]
       },
       "output": {
@@ -3331,7 +3459,7 @@
         "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
         "composer_dir": "Boulanger,_Lili",
         "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
         ]
       },
       "output": {
@@ -3349,68 +3477,36 @@
       "aesthetics_mean": 7.583
     },
     {
-      "id": "os_brahms_johannes_lc5084888",
-      "title": "1 Die Kränze",
+      "id": "os_bizet_georges_lc5079521",
+      "title": "4 Guitare",
       "opus": "",
-      "composer": "Brahms, Johannes",
-      "composer_death_year": 1897,
+      "composer": "Bizet, Georges",
+      "composer_death_year": 1875,
       "source": {
-        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Brahms%2C_Johannes/4_Ges%C3%A4nge%2C_Op.46/1_Die_Kr%C3%A4nze/lc5084888.mscx",
-        "sha256": "2a000cc6c0f93de8652dcb2c024e2c27840b8734c7a46441b981a12f6898f398",
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Bizet%2C_Georges/Feuilles_d%E2%80%99album/4_Guitare/lc5079521.mscx",
+        "sha256": "84ba85640da56a36a621ed0a072851f69be9fd8c6859eb317b3efc8b3aed5405",
         "format": "mscx",
         "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
         "license_code": "CC0",
         "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
-        "composer_dir": "Brahms,_Johannes",
+        "composer_dir": "Bizet,_Georges",
         "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
         ]
       },
       "output": {
-        "midi": "os_brahms_johannes_lc5084888/os_brahms_johannes_lc5084888.mid",
+        "midi": "os_bizet_georges_lc5079521/os_bizet_georges_lc5079521.mid",
         "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
       },
       "generated_on": "2026-12-05",
       "aesthetics": {
-        "CE": 6.834,
-        "CU": 7.798,
-        "PC": 2.861,
-        "PQ": 8.114,
-        "segments": 4
-      },
-      "aesthetics_mean": 7.582
-    },
-    {
-      "id": "os_brahms_johannes_lc5695716",
-      "title": "1 Vor dem Fenster",
-      "opus": "",
-      "composer": "Brahms, Johannes",
-      "composer_death_year": 1897,
-      "source": {
-        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Brahms%2C_Johannes/8_Lieder_and_Romances%2C_Op.14/1_Vor_dem_Fenster/lc5695716.mscx",
-        "sha256": "5a4aa6aaea511b674d24157ec22ac1f5765531a7d53204fb0e3006e85d93c137",
-        "format": "mscx",
-        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
-        "license_code": "CC0",
-        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
-        "composer_dir": "Brahms,_Johannes",
-        "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
-        ]
-      },
-      "output": {
-        "midi": "os_brahms_johannes_lc5695716/os_brahms_johannes_lc5695716.mid",
-        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
-      },
-      "generated_on": "2026-12-05",
-      "aesthetics": {
-        "CE": 6.746,
-        "CU": 7.857,
-        "PC": 2.66,
-        "PQ": 8.132,
+        "CE": 6.881,
+        "CU": 7.796,
+        "PC": 4.016,
+        "PQ": 8.066,
         "segments": 3
       },
-      "aesthetics_mean": 7.578
+      "aesthetics_mean": 7.581
     },
     {
       "id": "os_brahms_johannes_lc6686901",
@@ -3427,7 +3523,7 @@
         "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
         "composer_dir": "Brahms,_Johannes",
         "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
         ]
       },
       "output": {
@@ -3445,6 +3541,70 @@
       "aesthetics_mean": 7.577
     },
     {
+      "id": "os_beethoven_ludwig_van_lc6491353",
+      "title": "3 Das Liedchen von der Ruhe",
+      "opus": "",
+      "composer": "Beethoven, Ludwig van",
+      "composer_death_year": 1827,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Beethoven%2C_Ludwig_van/8_Lieder%2C_Op.52/3_Das_Liedchen_von_der_Ruhe/lc6491353.mscx",
+        "sha256": "38216e4e101594fee9558d933690812992e6acc21a8ae0d92d5141eef9c4be63",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Beethoven,_Ludwig_van",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
+        ]
+      },
+      "output": {
+        "midi": "os_beethoven_ludwig_van_lc6491353/os_beethoven_ludwig_van_lc6491353.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-05",
+      "aesthetics": {
+        "CE": 6.916,
+        "CU": 7.711,
+        "PC": 2.987,
+        "PQ": 8.102,
+        "segments": 6
+      },
+      "aesthetics_mean": 7.576
+    },
+    {
+      "id": "os_brahms_johannes_lc5695716",
+      "title": "1 Vor dem Fenster",
+      "opus": "",
+      "composer": "Brahms, Johannes",
+      "composer_death_year": 1897,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Brahms%2C_Johannes/8_Lieder_and_Romances%2C_Op.14/1_Vor_dem_Fenster/lc5695716.mscx",
+        "sha256": "5a4aa6aaea511b674d24157ec22ac1f5765531a7d53204fb0e3006e85d93c137",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Brahms,_Johannes",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
+        ]
+      },
+      "output": {
+        "midi": "os_brahms_johannes_lc5695716/os_brahms_johannes_lc5695716.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-05",
+      "aesthetics": {
+        "CE": 6.821,
+        "CU": 7.816,
+        "PC": 2.8,
+        "PQ": 8.092,
+        "segments": 4
+      },
+      "aesthetics_mean": 7.576
+    },
+    {
       "id": "os_bizet_georges_lc6901197",
       "title": "12 La chanson du fou",
       "opus": "",
@@ -3459,7 +3619,7 @@
         "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
         "composer_dir": "Bizet,_Georges",
         "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
         ]
       },
       "output": {
@@ -3477,36 +3637,100 @@
       "aesthetics_mean": 7.575
     },
     {
-      "id": "os_beethoven_ludwig_van_lc6488630",
-      "title": "1 Urians Reise um die Welt",
+      "id": "os_beethoven_ludwig_van_lc6491478",
+      "title": "8 Das Blümchen Wunderhold",
       "opus": "",
       "composer": "Beethoven, Ludwig van",
       "composer_death_year": 1827,
       "source": {
-        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Beethoven%2C_Ludwig_van/8_Lieder%2C_Op.52/1_Urians_Reise_um_die_Welt/lc6488630.mscx",
-        "sha256": "93588dcd80faa5bbaf27c7179c7df3f5b9418a2d3ac9d00d660f429404aaa5a6",
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Beethoven%2C_Ludwig_van/8_Lieder%2C_Op.52/8_Das_Bl%C3%BCmchen_Wunderhold/lc6491478.mscx",
+        "sha256": "211fce6a6a5db9eadd29a3789e2f1351bd047d7fe3096af753c2d5034c36574d",
         "format": "mscx",
         "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
         "license_code": "CC0",
         "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
         "composer_dir": "Beethoven,_Ludwig_van",
         "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
         ]
       },
       "output": {
-        "midi": "os_beethoven_ludwig_van_lc6488630/os_beethoven_ludwig_van_lc6488630.mid",
+        "midi": "os_beethoven_ludwig_van_lc6491478/os_beethoven_ludwig_van_lc6491478.mid",
         "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
       },
       "generated_on": "2026-12-05",
       "aesthetics": {
-        "CE": 6.778,
-        "CU": 7.883,
-        "PC": 2.652,
-        "PQ": 8.061,
-        "segments": 1
+        "CE": 6.671,
+        "CU": 7.877,
+        "PC": 2.279,
+        "PQ": 8.175,
+        "segments": 3
       },
       "aesthetics_mean": 7.574
+    },
+    {
+      "id": "os_brahms_johannes_lc5071629",
+      "title": "5 Trost in Tränen",
+      "opus": "",
+      "composer": "Brahms, Johannes",
+      "composer_death_year": 1897,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Brahms%2C_Johannes/7_Lieder%2C_Op.48/5_Trost_in_Tr%C3%A4nen/lc5071629.mscx",
+        "sha256": "2457e0cb0d0a7109ca2dbfd6cf080449ea96f3e87d7ffff1960c18023c698808",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Brahms,_Johannes",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
+        ]
+      },
+      "output": {
+        "midi": "os_brahms_johannes_lc5071629/os_brahms_johannes_lc5071629.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-05",
+      "aesthetics": {
+        "CE": 6.925,
+        "CU": 7.698,
+        "PC": 2.999,
+        "PQ": 8.1,
+        "segments": 4
+      },
+      "aesthetics_mean": 7.574
+    },
+    {
+      "id": "os_brahms_johannes_lc5069028",
+      "title": "2 Scheiden und Meiden",
+      "opus": "",
+      "composer": "Brahms, Johannes",
+      "composer_death_year": 1897,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Brahms%2C_Johannes/5_Poems%2C_Op.19/2_Scheiden_und_Meiden/lc5069028.mscx",
+        "sha256": "3468aa70787dc12b551091debc45b218fa4f957f8f510378ccb9a9efca49f45f",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Brahms,_Johannes",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
+        ]
+      },
+      "output": {
+        "midi": "os_brahms_johannes_lc5069028/os_brahms_johannes_lc5069028.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-05",
+      "aesthetics": {
+        "CE": 6.868,
+        "CU": 7.765,
+        "PC": 2.77,
+        "PQ": 8.076,
+        "segments": 2
+      },
+      "aesthetics_mean": 7.57
     },
     {
       "id": "mercadantes_nelseggioplacido",
@@ -3547,38 +3771,6 @@
       "aesthetics_mean": 7.568
     },
     {
-      "id": "os_brahms_johannes_lc5153947",
-      "title": "2 Die Mainacht",
-      "opus": "",
-      "composer": "Brahms, Johannes",
-      "composer_death_year": 1897,
-      "source": {
-        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Brahms%2C_Johannes/4_Songs%2C_Op.43/2_Die_Mainacht/lc5153947.mscx",
-        "sha256": "97f48acc968be8a647889627a3401a8b6f92881896c628b0d55fe8554e4fae8f",
-        "format": "mscx",
-        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
-        "license_code": "CC0",
-        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
-        "composer_dir": "Brahms,_Johannes",
-        "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
-        ]
-      },
-      "output": {
-        "midi": "os_brahms_johannes_lc5153947/os_brahms_johannes_lc5153947.mid",
-        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
-      },
-      "generated_on": "2026-12-05",
-      "aesthetics": {
-        "CE": 6.868,
-        "CU": 7.725,
-        "PC": 2.954,
-        "PQ": 8.111,
-        "segments": 4
-      },
-      "aesthetics_mean": 7.568
-    },
-    {
       "id": "os_brahms_johannes_lc4904021",
       "title": "2 Liebe und Frühling I",
       "opus": "",
@@ -3593,7 +3785,7 @@
         "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
         "composer_dir": "Brahms,_Johannes",
         "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
         ]
       },
       "output": {
@@ -3625,7 +3817,7 @@
         "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
         "composer_dir": "Boulton,_Harold",
         "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
         ]
       },
       "output": {
@@ -3641,38 +3833,6 @@
         "segments": 2
       },
       "aesthetics_mean": 7.567
-    },
-    {
-      "id": "os_bizet_georges_lc5079502",
-      "title": "2 Adieux à Suzon",
-      "opus": "",
-      "composer": "Bizet, Georges",
-      "composer_death_year": 1875,
-      "source": {
-        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Bizet%2C_Georges/Feuilles_d%E2%80%99album/2_Adieux_%C3%A0_Suzon/lc5079502.mscx",
-        "sha256": "3a6b9cde06d42fe7cd196c76e233eef9d0e599f585f353b756a5cc575273ebc5",
-        "format": "mscx",
-        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
-        "license_code": "CC0",
-        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
-        "composer_dir": "Bizet,_Georges",
-        "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
-        ]
-      },
-      "output": {
-        "midi": "os_bizet_georges_lc5079502/os_bizet_georges_lc5079502.mid",
-        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
-      },
-      "generated_on": "2026-12-05",
-      "aesthetics": {
-        "CE": 6.701,
-        "CU": 7.864,
-        "PC": 3.326,
-        "PQ": 8.131,
-        "segments": 5
-      },
-      "aesthetics_mean": 7.565
     },
     {
       "id": "weckmannm_mwp5v",
@@ -3741,38 +3901,6 @@
       "aesthetics_mean": 7.562
     },
     {
-      "id": "os_brahms_johannes_lc5071629",
-      "title": "5 Trost in Tränen",
-      "opus": "",
-      "composer": "Brahms, Johannes",
-      "composer_death_year": 1897,
-      "source": {
-        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Brahms%2C_Johannes/7_Lieder%2C_Op.48/5_Trost_in_Tr%C3%A4nen/lc5071629.mscx",
-        "sha256": "2457e0cb0d0a7109ca2dbfd6cf080449ea96f3e87d7ffff1960c18023c698808",
-        "format": "mscx",
-        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
-        "license_code": "CC0",
-        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
-        "composer_dir": "Brahms,_Johannes",
-        "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
-        ]
-      },
-      "output": {
-        "midi": "os_brahms_johannes_lc5071629/os_brahms_johannes_lc5071629.mid",
-        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
-      },
-      "generated_on": "2026-12-05",
-      "aesthetics": {
-        "CE": 6.898,
-        "CU": 7.68,
-        "PC": 2.948,
-        "PQ": 8.105,
-        "segments": 2
-      },
-      "aesthetics_mean": 7.561
-    },
-    {
       "id": "os_brahms_johannes_lc5667745",
       "title": "5 An eine Äolsharfe",
       "opus": "",
@@ -3787,7 +3915,7 @@
         "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
         "composer_dir": "Brahms,_Johannes",
         "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
         ]
       },
       "output": {
@@ -3819,7 +3947,7 @@
         "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
         "composer_dir": "Bonis,_Mel",
         "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
         ]
       },
       "output": {
@@ -3851,7 +3979,7 @@
         "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
         "composer_dir": "Abbott,_Jane_Bingham",
         "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
         ]
       },
       "output": {
@@ -3869,6 +3997,38 @@
       "aesthetics_mean": 7.553
     },
     {
+      "id": "os_brahms_johannes_lc5098632",
+      "title": "4 Volkslied",
+      "opus": "",
+      "composer": "Brahms, Johannes",
+      "composer_death_year": 1897,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Brahms%2C_Johannes/6_Songs%2C_Op.7/4_Volkslied/lc5098632.mscx",
+        "sha256": "0c1d2f6503a21a179bc2b75ce7794ecec519e144df103fe074cdad169c9842e2",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Brahms,_Johannes",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
+        ]
+      },
+      "output": {
+        "midi": "os_brahms_johannes_lc5098632/os_brahms_johannes_lc5098632.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-05",
+      "aesthetics": {
+        "CE": 6.559,
+        "CU": 7.875,
+        "PC": 3.11,
+        "PQ": 8.198,
+        "segments": 2
+      },
+      "aesthetics_mean": 7.544
+    },
+    {
       "id": "os_beach_amy_lc6212193",
       "title": "2 Ah, Love, but a Day!",
       "opus": "",
@@ -3883,7 +4043,7 @@
         "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
         "composer_dir": "Beach,_Amy",
         "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
         ]
       },
       "output": {
@@ -3980,7 +4140,7 @@
         "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
         "composer_dir": "Bantock,_Granville",
         "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
         ]
       },
       "output": {
@@ -4012,7 +4172,7 @@
         "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
         "composer_dir": "Bantock,_Granville",
         "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
         ]
       },
       "output": {
@@ -4030,70 +4190,6 @@
       "aesthetics_mean": 7.519
     },
     {
-      "id": "os_brahms_johannes_lc5069028",
-      "title": "2 Scheiden und Meiden",
-      "opus": "",
-      "composer": "Brahms, Johannes",
-      "composer_death_year": 1897,
-      "source": {
-        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Brahms%2C_Johannes/5_Poems%2C_Op.19/2_Scheiden_und_Meiden/lc5069028.mscx",
-        "sha256": "3468aa70787dc12b551091debc45b218fa4f957f8f510378ccb9a9efca49f45f",
-        "format": "mscx",
-        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
-        "license_code": "CC0",
-        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
-        "composer_dir": "Brahms,_Johannes",
-        "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
-        ]
-      },
-      "output": {
-        "midi": "os_brahms_johannes_lc5069028/os_brahms_johannes_lc5069028.mid",
-        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
-      },
-      "generated_on": "2026-12-05",
-      "aesthetics": {
-        "CE": 6.781,
-        "CU": 7.717,
-        "PC": 2.847,
-        "PQ": 8.053,
-        "segments": 1
-      },
-      "aesthetics_mean": 7.517
-    },
-    {
-      "id": "os_brahms_johannes_lc5695728",
-      "title": "2 Vom verwundeten Knaben",
-      "opus": "",
-      "composer": "Brahms, Johannes",
-      "composer_death_year": 1897,
-      "source": {
-        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Brahms%2C_Johannes/8_Lieder_and_Romances%2C_Op.14/2_Vom_verwundeten_Knaben/lc5695728.mscx",
-        "sha256": "82e0d9e360a4877dab70f7fd0aacf2db7168aac393c5124817bc599326cdfe84",
-        "format": "mscx",
-        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
-        "license_code": "CC0",
-        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
-        "composer_dir": "Brahms,_Johannes",
-        "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
-        ]
-      },
-      "output": {
-        "midi": "os_brahms_johannes_lc5695728/os_brahms_johannes_lc5695728.mid",
-        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
-      },
-      "generated_on": "2026-12-05",
-      "aesthetics": {
-        "CE": 6.583,
-        "CU": 7.798,
-        "PC": 2.532,
-        "PQ": 8.154,
-        "segments": 2
-      },
-      "aesthetics_mean": 7.512
-    },
-    {
       "id": "os_beach_amy_lc6245974",
       "title": "4 Je demande à l’oiseau",
       "opus": "",
@@ -4108,7 +4204,7 @@
         "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
         "composer_dir": "Beach,_Amy",
         "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
         ]
       },
       "output": {
@@ -4126,38 +4222,6 @@
       "aesthetics_mean": 7.51
     },
     {
-      "id": "os_brahms_johannes_lc5071668",
-      "title": "2 Magyarisch",
-      "opus": "",
-      "composer": "Brahms, Johannes",
-      "composer_death_year": 1897,
-      "source": {
-        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Brahms%2C_Johannes/4_Ges%C3%A4nge%2C_Op.46/2_Magyarisch/lc5071668.mscx",
-        "sha256": "2fd56ba1b4269e1624f31d726bc8b1c85492ec9d5e0aa4b7886b0961ea3eeab7",
-        "format": "mscx",
-        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
-        "license_code": "CC0",
-        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
-        "composer_dir": "Brahms,_Johannes",
-        "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
-        ]
-      },
-      "output": {
-        "midi": "os_brahms_johannes_lc5071668/os_brahms_johannes_lc5071668.mid",
-        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
-      },
-      "generated_on": "2026-12-05",
-      "aesthetics": {
-        "CE": 6.82,
-        "CU": 7.658,
-        "PC": 2.964,
-        "PQ": 8.043,
-        "segments": 2
-      },
-      "aesthetics_mean": 7.507
-    },
-    {
       "id": "os_beethoven_ludwig_van_lc5121692",
       "title": "5 Gottes Macht und Vorsehung",
       "opus": "",
@@ -4172,7 +4236,7 @@
         "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
         "composer_dir": "Beethoven,_Ludwig_van",
         "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
         ]
       },
       "output": {
@@ -4190,6 +4254,38 @@
       "aesthetics_mean": 7.504
     },
     {
+      "id": "os_brahms_johannes_lc5098700",
+      "title": "3 Nachwirkung",
+      "opus": "",
+      "composer": "Brahms, Johannes",
+      "composer_death_year": 1897,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Brahms%2C_Johannes/6_Songs%2C_Op.6/3_Nachwirkung/lc5098700.mscx",
+        "sha256": "9925332e8c9c04d1d0faaed3dea4397fd61f45c9591e72e7df5106502c0f75b3",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Brahms,_Johannes",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
+        ]
+      },
+      "output": {
+        "midi": "os_brahms_johannes_lc5098700/os_brahms_johannes_lc5098700.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-05",
+      "aesthetics": {
+        "CE": 6.613,
+        "CU": 7.776,
+        "PC": 2.481,
+        "PQ": 8.115,
+        "segments": 3
+      },
+      "aesthetics_mean": 7.501
+    },
+    {
       "id": "os_beethoven_ludwig_van_lc6491461",
       "title": "7 Marmotte",
       "opus": "",
@@ -4204,7 +4300,7 @@
         "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
         "composer_dir": "Beethoven,_Ludwig_van",
         "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
         ]
       },
       "output": {
@@ -4236,7 +4332,7 @@
         "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
         "composer_dir": "Abrams,_Harriett",
         "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
         ]
       },
       "output": {
@@ -4268,7 +4364,7 @@
         "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
         "composer_dir": "Brahms,_Johannes",
         "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
         ]
       },
       "output": {
@@ -4439,7 +4535,7 @@
         "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
         "composer_dir": "Bizet,_Georges",
         "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
         ]
       },
       "output": {
@@ -4471,7 +4567,7 @@
         "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
         "composer_dir": "Bizet,_Georges",
         "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
         ]
       },
       "output": {
@@ -4489,36 +4585,36 @@
       "aesthetics_mean": 7.476
     },
     {
-      "id": "os_brahms_johannes_lc5098700",
-      "title": "3 Nachwirkung",
+      "id": "os_brahms_johannes_lc5071668",
+      "title": "2 Magyarisch",
       "opus": "",
       "composer": "Brahms, Johannes",
       "composer_death_year": 1897,
       "source": {
-        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Brahms%2C_Johannes/6_Songs%2C_Op.6/3_Nachwirkung/lc5098700.mscx",
-        "sha256": "9925332e8c9c04d1d0faaed3dea4397fd61f45c9591e72e7df5106502c0f75b3",
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Brahms%2C_Johannes/4_Ges%C3%A4nge%2C_Op.46/2_Magyarisch/lc5071668.mscx",
+        "sha256": "2fd56ba1b4269e1624f31d726bc8b1c85492ec9d5e0aa4b7886b0961ea3eeab7",
         "format": "mscx",
         "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
         "license_code": "CC0",
         "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
         "composer_dir": "Brahms,_Johannes",
         "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
         ]
       },
       "output": {
-        "midi": "os_brahms_johannes_lc5098700/os_brahms_johannes_lc5098700.mid",
+        "midi": "os_brahms_johannes_lc5071668/os_brahms_johannes_lc5071668.mid",
         "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
       },
       "generated_on": "2026-12-05",
       "aesthetics": {
-        "CE": 6.518,
-        "CU": 7.774,
-        "PC": 2.483,
-        "PQ": 8.098,
+        "CE": 6.77,
+        "CU": 7.622,
+        "PC": 2.926,
+        "PQ": 8.01,
         "segments": 2
       },
-      "aesthetics_mean": 7.463
+      "aesthetics_mean": 7.467
     },
     {
       "id": "ellorj_diadem",
@@ -4568,7 +4664,7 @@
         "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
         "composer_dir": "Beach,_Amy",
         "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
         ]
       },
       "output": {
@@ -4600,7 +4696,7 @@
         "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
         "composer_dir": "Beethoven,_Ludwig_van",
         "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
         ]
       },
       "output": {
@@ -4632,7 +4728,7 @@
         "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
         "composer_dir": "Beethoven,_Ludwig_van",
         "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
         ]
       },
       "output": {
@@ -4664,7 +4760,7 @@
         "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
         "composer_dir": "Boulanger,_Lili",
         "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
         ]
       },
       "output": {
@@ -4696,7 +4792,7 @@
         "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
         "composer_dir": "Boulanger,_Lili",
         "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
         ]
       },
       "output": {
@@ -4728,7 +4824,7 @@
         "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
         "composer_dir": "Boulanger,_Lili",
         "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
         ]
       },
       "output": {
@@ -4784,36 +4880,68 @@
       "aesthetics_mean": 7.409
     },
     {
-      "id": "os_brahms_johannes_lc5098625",
-      "title": "5 Die Trauernde",
+      "id": "os_brahms_johannes_lc5705502",
+      "title": "6 Vergangen ist mir Glück und Heil",
       "opus": "",
       "composer": "Brahms, Johannes",
       "composer_death_year": 1897,
       "source": {
-        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Brahms%2C_Johannes/6_Songs%2C_Op.7/5_Die_Trauernde/lc5098625.mscx",
-        "sha256": "411f5fed46cabdfea0080da234806419fb6850b003d283f9662a3eea887afc76",
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Brahms%2C_Johannes/7_Lieder%2C_Op.48/6_Vergangen_ist_mir_Gl%C3%BCck_und_Heil/lc5705502.mscx",
+        "sha256": "57272d03e0e3d3496476f5f42044ecc52de64543e9c931dbeb617105fb1bd1bc",
         "format": "mscx",
         "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
         "license_code": "CC0",
         "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
         "composer_dir": "Brahms,_Johannes",
         "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
         ]
       },
       "output": {
-        "midi": "os_brahms_johannes_lc5098625/os_brahms_johannes_lc5098625.mid",
+        "midi": "os_brahms_johannes_lc5705502/os_brahms_johannes_lc5705502.mid",
         "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
       },
       "generated_on": "2026-12-05",
       "aesthetics": {
-        "CE": 6.506,
-        "CU": 7.633,
-        "PC": 2.31,
-        "PQ": 8.084,
-        "segments": 1
+        "CE": 6.47,
+        "CU": 7.665,
+        "PC": 2.427,
+        "PQ": 8.086,
+        "segments": 5
       },
-      "aesthetics_mean": 7.408
+      "aesthetics_mean": 7.407
+    },
+    {
+      "id": "os_brahms_johannes_lc5069022",
+      "title": "1 Der Kuss",
+      "opus": "",
+      "composer": "Brahms, Johannes",
+      "composer_death_year": 1897,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Brahms%2C_Johannes/5_Poems%2C_Op.19/1_Der_Kuss/lc5069022.mscx",
+        "sha256": "1f54f24b3627178dca4653189643ac4693ec398b91801eebaf2921710e1215b9",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Brahms,_Johannes",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
+        ]
+      },
+      "output": {
+        "midi": "os_brahms_johannes_lc5069022/os_brahms_johannes_lc5069022.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-05",
+      "aesthetics": {
+        "CE": 6.52,
+        "CU": 7.646,
+        "PC": 2.757,
+        "PQ": 8.049,
+        "segments": 2
+      },
+      "aesthetics_mean": 7.405
     },
     {
       "id": "bachjs_nun_komm_28",
@@ -4847,38 +4975,6 @@
         "segments": 1
       },
       "aesthetics_mean": 7.404
-    },
-    {
-      "id": "os_brahms_johannes_lc5069022",
-      "title": "1 Der Kuss",
-      "opus": "",
-      "composer": "Brahms, Johannes",
-      "composer_death_year": 1897,
-      "source": {
-        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Brahms%2C_Johannes/5_Poems%2C_Op.19/1_Der_Kuss/lc5069022.mscx",
-        "sha256": "1f54f24b3627178dca4653189643ac4693ec398b91801eebaf2921710e1215b9",
-        "format": "mscx",
-        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
-        "license_code": "CC0",
-        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
-        "composer_dir": "Brahms,_Johannes",
-        "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
-        ]
-      },
-      "output": {
-        "midi": "os_brahms_johannes_lc5069022/os_brahms_johannes_lc5069022.mid",
-        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
-      },
-      "generated_on": "2026-12-05",
-      "aesthetics": {
-        "CE": 6.504,
-        "CU": 7.645,
-        "PC": 2.729,
-        "PQ": 8.045,
-        "segments": 2
-      },
-      "aesthetics_mean": 7.398
     },
     {
       "id": "woo59_fur_elise",
@@ -4964,7 +5060,7 @@
         "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
         "composer_dir": "Bizet,_Georges",
         "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
         ]
       },
       "output": {
@@ -4996,7 +5092,7 @@
         "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
         "composer_dir": "Bizet,_Georges",
         "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
         ]
       },
       "output": {
@@ -5028,7 +5124,7 @@
         "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
         "composer_dir": "Bizet,_Georges",
         "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
         ]
       },
       "output": {
@@ -5060,7 +5156,7 @@
         "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
         "composer_dir": "Bizet,_Georges",
         "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
         ]
       },
       "output": {
@@ -5074,38 +5170,6 @@
         "PC": 3.866,
         "PQ": 7.96,
         "segments": 4
-      },
-      "aesthetics_mean": 7.384
-    },
-    {
-      "id": "os_brahms_johannes_lc5705502",
-      "title": "6 Vergangen ist mir Glück und Heil",
-      "opus": "",
-      "composer": "Brahms, Johannes",
-      "composer_death_year": 1897,
-      "source": {
-        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Brahms%2C_Johannes/7_Lieder%2C_Op.48/6_Vergangen_ist_mir_Gl%C3%BCck_und_Heil/lc5705502.mscx",
-        "sha256": "57272d03e0e3d3496476f5f42044ecc52de64543e9c931dbeb617105fb1bd1bc",
-        "format": "mscx",
-        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
-        "license_code": "CC0",
-        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
-        "composer_dir": "Brahms,_Johannes",
-        "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
-        ]
-      },
-      "output": {
-        "midi": "os_brahms_johannes_lc5705502/os_brahms_johannes_lc5705502.mid",
-        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
-      },
-      "generated_on": "2026-12-05",
-      "aesthetics": {
-        "CE": 6.509,
-        "CU": 7.607,
-        "PC": 2.508,
-        "PQ": 8.036,
-        "segments": 3
       },
       "aesthetics_mean": 7.384
     },
@@ -5189,7 +5253,7 @@
         "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
         "composer_dir": "Bizet,_Georges",
         "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
         ]
       },
       "output": {
@@ -5253,7 +5317,7 @@
         "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
         "composer_dir": "Boulton,_Harold",
         "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
         ]
       },
       "output": {
@@ -5318,7 +5382,7 @@
         "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
         "composer_dir": "Boulton,_Harold",
         "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
         ]
       },
       "output": {
@@ -5414,7 +5478,7 @@
         "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
         "composer_dir": "Brahms,_Johannes",
         "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
         ]
       },
       "output": {
@@ -5510,7 +5574,7 @@
         "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
         "composer_dir": "Brahms,_Johannes",
         "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
         ]
       },
       "output": {
@@ -5708,7 +5772,7 @@
         "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
         "composer_dir": "Barnby,_Joseph",
         "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
         ]
       },
       "output": {
@@ -5740,7 +5804,7 @@
         "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
         "composer_dir": "Boulanger,_Lili",
         "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
         ]
       },
       "output": {
@@ -5822,38 +5886,6 @@
       "aesthetics_mean": 7.273
     },
     {
-      "id": "os_brahms_johannes_lc5695734",
-      "title": "3 Murrays Ermordung",
-      "opus": "",
-      "composer": "Brahms, Johannes",
-      "composer_death_year": 1897,
-      "source": {
-        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Brahms%2C_Johannes/8_Lieder_and_Romances%2C_Op.14/3_Murrays_Ermordung/lc5695734.mscx",
-        "sha256": "70022922fa439867e7d2170c29d252fcea1e2741330387f26c234cbdc8760817",
-        "format": "mscx",
-        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
-        "license_code": "CC0",
-        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
-        "composer_dir": "Brahms,_Johannes",
-        "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
-        ]
-      },
-      "output": {
-        "midi": "os_brahms_johannes_lc5695734/os_brahms_johannes_lc5695734.mid",
-        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
-      },
-      "generated_on": "2026-12-05",
-      "aesthetics": {
-        "CE": 6.114,
-        "CU": 7.677,
-        "PC": 2.935,
-        "PQ": 8.025,
-        "segments": 2
-      },
-      "aesthetics_mean": 7.272
-    },
-    {
       "id": "os_bizet_georges_lc6877530",
       "title": "02 Le matin",
       "opus": "",
@@ -5868,7 +5900,7 @@
         "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
         "composer_dir": "Bizet,_Georges",
         "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
         ]
       },
       "output": {
@@ -5918,6 +5950,38 @@
       "aesthetics_mean": 7.269
     },
     {
+      "id": "os_brahms_johannes_lc5098625",
+      "title": "5 Die Trauernde",
+      "opus": "",
+      "composer": "Brahms, Johannes",
+      "composer_death_year": 1897,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Brahms%2C_Johannes/6_Songs%2C_Op.7/5_Die_Trauernde/lc5098625.mscx",
+        "sha256": "411f5fed46cabdfea0080da234806419fb6850b003d283f9662a3eea887afc76",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Brahms,_Johannes",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
+        ]
+      },
+      "output": {
+        "midi": "os_brahms_johannes_lc5098625/os_brahms_johannes_lc5098625.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-05",
+      "aesthetics": {
+        "CE": 6.194,
+        "CU": 7.533,
+        "PC": 2.303,
+        "PQ": 8.065,
+        "segments": 2
+      },
+      "aesthetics_mean": 7.264
+    },
+    {
       "id": "os_boulanger_lili_lc5983777",
       "title": "Dans l’immense tristesse",
       "opus": "",
@@ -5932,7 +5996,7 @@
         "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
         "composer_dir": "Boulanger,_Lili",
         "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
         ]
       },
       "output": {
@@ -5996,7 +6060,7 @@
         "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
         "composer_dir": "Beethoven,_Ludwig_van",
         "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
         ]
       },
       "output": {
@@ -6060,7 +6124,7 @@
         "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
         "composer_dir": "Brahms,_Johannes",
         "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
         ]
       },
       "output": {
@@ -6124,7 +6188,7 @@
         "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
         "composer_dir": "Brahms,_Johannes",
         "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
         ]
       },
       "output": {
@@ -6156,7 +6220,7 @@
         "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
         "composer_dir": "Beethoven,_Ludwig_van",
         "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
         ]
       },
       "output": {
@@ -6236,6 +6300,38 @@
         "segments": 2
       },
       "aesthetics_mean": 7.237
+    },
+    {
+      "id": "os_brahms_johannes_lc5649214",
+      "title": "1 Treue Liebe",
+      "opus": "",
+      "composer": "Brahms, Johannes",
+      "composer_death_year": 1897,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Brahms%2C_Johannes/6_Songs%2C_Op.7/1_Treue_Liebe/lc5649214.mscx",
+        "sha256": "b76abe6327049535114405c66d92211e04bb5ecb29b77d2a4748660794eb8a32",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Brahms,_Johannes",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
+        ]
+      },
+      "output": {
+        "midi": "os_brahms_johannes_lc5649214/os_brahms_johannes_lc5649214.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-05",
+      "aesthetics": {
+        "CE": 5.907,
+        "CU": 7.722,
+        "PC": 2.586,
+        "PQ": 8.076,
+        "segments": 3
+      },
+      "aesthetics_mean": 7.235
     },
     {
       "id": "messiterah_marion",
@@ -6501,38 +6597,6 @@
       "aesthetics_mean": 7.197
     },
     {
-      "id": "os_brahms_johannes_lc5071622",
-      "title": "2 Der Überläufer",
-      "opus": "",
-      "composer": "Brahms, Johannes",
-      "composer_death_year": 1897,
-      "source": {
-        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Brahms%2C_Johannes/7_Lieder%2C_Op.48/2_Der_%C3%9Cberl%C3%A4ufer/lc5071622.mscx",
-        "sha256": "66760217f2ef56e1a7f330bda883ad268c24e68da74c7523d23cbcef5009454a",
-        "format": "mscx",
-        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
-        "license_code": "CC0",
-        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
-        "composer_dir": "Brahms,_Johannes",
-        "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
-        ]
-      },
-      "output": {
-        "midi": "os_brahms_johannes_lc5071622/os_brahms_johannes_lc5071622.mid",
-        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
-      },
-      "generated_on": "2026-12-05",
-      "aesthetics": {
-        "CE": 6.221,
-        "CU": 7.437,
-        "PC": 2.673,
-        "PQ": 7.924,
-        "segments": 1
-      },
-      "aesthetics_mean": 7.194
-    },
-    {
       "id": "doanewh_i_am_thine_o_lord",
       "title": "I Am Thine",
       "opus": "",
@@ -6675,7 +6739,7 @@
         "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
         "composer_dir": "Boulanger,_Lili",
         "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
         ]
       },
       "output": {
@@ -7015,6 +7079,38 @@
       "aesthetics_mean": 7.121
     },
     {
+      "id": "os_brahms_johannes_lc5071622",
+      "title": "2 Der Überläufer",
+      "opus": "",
+      "composer": "Brahms, Johannes",
+      "composer_death_year": 1897,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Brahms%2C_Johannes/7_Lieder%2C_Op.48/2_Der_%C3%9Cberl%C3%A4ufer/lc5071622.mscx",
+        "sha256": "66760217f2ef56e1a7f330bda883ad268c24e68da74c7523d23cbcef5009454a",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Brahms,_Johannes",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
+        ]
+      },
+      "output": {
+        "midi": "os_brahms_johannes_lc5071622/os_brahms_johannes_lc5071622.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-05",
+      "aesthetics": {
+        "CE": 5.999,
+        "CU": 7.431,
+        "PC": 2.57,
+        "PQ": 7.921,
+        "segments": 2
+      },
+      "aesthetics_mean": 7.117
+    },
+    {
       "id": "murrayjr_mueller",
       "title": "Mueller",
       "opus": "",
@@ -7290,7 +7386,7 @@
         "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
         "composer_dir": "Beach,_Amy",
         "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
         ]
       },
       "output": {
@@ -7585,7 +7681,7 @@
         "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
         "composer_dir": "Brahms,_Johannes",
         "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
         ]
       },
       "output": {
@@ -7740,6 +7836,38 @@
       "aesthetics_mean": 7.017
     },
     {
+      "id": "os_beethoven_ludwig_van_lc5115550",
+      "title": "3 Vom Tode",
+      "opus": "",
+      "composer": "Beethoven, Ludwig van",
+      "composer_death_year": 1827,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Beethoven%2C_Ludwig_van/6_Lieder%2C_Op.48/3_Vom_Tode/lc5115550.mscx",
+        "sha256": "e68800bb3982834ca6b9c5be058678e19494ede18b89b3e4fb3fa9b8d225c677",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Beethoven,_Ludwig_van",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
+        ]
+      },
+      "output": {
+        "midi": "os_beethoven_ludwig_van_lc5115550/os_beethoven_ludwig_van_lc5115550.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-05",
+      "aesthetics": {
+        "CE": 5.773,
+        "CU": 7.332,
+        "PC": 2.293,
+        "PQ": 7.942,
+        "segments": 4
+      },
+      "aesthetics_mean": 7.016
+    },
+    {
       "id": "glasercg_azmon",
       "title": "Azmon",
       "opus": "",
@@ -7802,38 +7930,6 @@
         "segments": 2
       },
       "aesthetics_mean": 7.002
-    },
-    {
-      "id": "os_beethoven_ludwig_van_lc5115550",
-      "title": "3 Vom Tode",
-      "opus": "",
-      "composer": "Beethoven, Ludwig van",
-      "composer_death_year": 1827,
-      "source": {
-        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Beethoven%2C_Ludwig_van/6_Lieder%2C_Op.48/3_Vom_Tode/lc5115550.mscx",
-        "sha256": "e68800bb3982834ca6b9c5be058678e19494ede18b89b3e4fb3fa9b8d225c677",
-        "format": "mscx",
-        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
-        "license_code": "CC0",
-        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
-        "composer_dir": "Beethoven,_Ludwig_van",
-        "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
-        ]
-      },
-      "output": {
-        "midi": "os_beethoven_ludwig_van_lc5115550/os_beethoven_ludwig_van_lc5115550.mid",
-        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
-      },
-      "generated_on": "2026-12-05",
-      "aesthetics": {
-        "CE": 5.743,
-        "CU": 7.316,
-        "PC": 2.283,
-        "PQ": 7.939,
-        "segments": 2
-      },
-      "aesthetics_mean": 6.999
     },
     {
       "id": "bachjs_o_haupt_voll_blut",
@@ -7916,7 +8012,7 @@
         "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
         "composer_dir": "Bizet,_Georges",
         "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
         ]
       },
       "output": {
@@ -8386,38 +8482,6 @@
       "aesthetics_mean": 6.823
     },
     {
-      "id": "os_brahms_johannes_lc5067692",
-      "title": "2 Der Frühling",
-      "opus": "",
-      "composer": "Brahms, Johannes",
-      "composer_death_year": 1897,
-      "source": {
-        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Brahms%2C_Johannes/6_Songs%2C_Op.6/2_Der_Fr%C3%BChling/lc5067692.mscx",
-        "sha256": "a978498a0250990e6a8720497706038ea175802f4b86d01e59efa2f5cc0a2c73",
-        "format": "mscx",
-        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
-        "license_code": "CC0",
-        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
-        "composer_dir": "Brahms,_Johannes",
-        "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
-        ]
-      },
-      "output": {
-        "midi": "os_brahms_johannes_lc5067692/os_brahms_johannes_lc5067692.mid",
-        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
-      },
-      "generated_on": "2026-12-05",
-      "aesthetics": {
-        "CE": 5.459,
-        "CU": 7.285,
-        "PC": 2.573,
-        "PQ": 7.694,
-        "segments": 2
-      },
-      "aesthetics_mean": 6.813
-    },
-    {
       "id": "os_brahms_johannes_lc5667843",
       "title": "1 Liebestreu",
       "opus": "",
@@ -8432,7 +8496,7 @@
         "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
         "composer_dir": "Brahms,_Johannes",
         "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
         ]
       },
       "output": {
@@ -8448,38 +8512,6 @@
         "segments": 3
       },
       "aesthetics_mean": 6.81
-    },
-    {
-      "id": "os_brahms_johannes_lc5654342",
-      "title": "3 Sonntag",
-      "opus": "",
-      "composer": "Brahms, Johannes",
-      "composer_death_year": 1897,
-      "source": {
-        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Brahms%2C_Johannes/5_Lieder%2C_Op.47/3_Sonntag/lc5654342.mscx",
-        "sha256": "b2aba2b6c96331c35dd2a512cc1ccb221875d7b79918a9afd23b93dee1c5097e",
-        "format": "mscx",
-        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
-        "license_code": "CC0",
-        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
-        "composer_dir": "Brahms,_Johannes",
-        "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
-        ]
-      },
-      "output": {
-        "midi": "os_brahms_johannes_lc5654342/os_brahms_johannes_lc5654342.mid",
-        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
-      },
-      "generated_on": "2026-12-05",
-      "aesthetics": {
-        "CE": 5.542,
-        "CU": 7.356,
-        "PC": 2.655,
-        "PQ": 7.524,
-        "segments": 2
-      },
-      "aesthetics_mean": 6.807
     },
     {
       "id": "methfessela_weihelied",
@@ -8512,38 +8544,6 @@
         "segments": 1
       },
       "aesthetics_mean": 6.804
-    },
-    {
-      "id": "os_beethoven_ludwig_van_lc6491340",
-      "title": "2 Feuerfarb",
-      "opus": "",
-      "composer": "Beethoven, Ludwig van",
-      "composer_death_year": 1827,
-      "source": {
-        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Beethoven%2C_Ludwig_van/8_Lieder%2C_Op.52/2_Feuerfarb/lc6491340.mscx",
-        "sha256": "f89050d038e14f92a722e9de0f0903798d2bc980d7c98e15eea6206fc145e92c",
-        "format": "mscx",
-        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
-        "license_code": "CC0",
-        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
-        "composer_dir": "Beethoven,_Ludwig_van",
-        "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
-        ]
-      },
-      "output": {
-        "midi": "os_beethoven_ludwig_van_lc6491340/os_beethoven_ludwig_van_lc6491340.mid",
-        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
-      },
-      "generated_on": "2026-12-05",
-      "aesthetics": {
-        "CE": 5.594,
-        "CU": 7.328,
-        "PC": 2.163,
-        "PQ": 7.488,
-        "segments": 2
-      },
-      "aesthetics_mean": 6.803
     },
     {
       "id": "greiterm_old_113th",
@@ -8817,7 +8817,7 @@
         "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
         "composer_dir": "Brahms,_Johannes",
         "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
         ]
       },
       "output": {
@@ -9107,7 +9107,7 @@
         "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
         "composer_dir": "Beethoven,_Ludwig_van",
         "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（反復記号は展開しない）"
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
         ]
       },
       "output": {
@@ -9116,13 +9116,13 @@
       },
       "generated_on": "2026-12-05",
       "aesthetics": {
-        "CE": 4.996,
-        "CU": 7.25,
-        "PC": 2.194,
-        "PQ": 7.386,
+        "CE": 5.009,
+        "CU": 7.251,
+        "PC": 2.21,
+        "PQ": 7.389,
         "segments": 2
       },
-      "aesthetics_mean": 6.544
+      "aesthetics_mean": 6.55
     },
     {
       "id": "titelouzej_pange_lingua_2e_verset",
