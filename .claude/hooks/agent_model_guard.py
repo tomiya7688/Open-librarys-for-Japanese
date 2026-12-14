@@ -11,10 +11,14 @@
 # モジュール: PreToolUseフックのスクリプト。標準入力の Agent 呼び出しJSONを検査する。
 
 import json
+import os
+import re
 import sys
 
 ALLOWED_MODELS = {"haiku", "sonnet", "opus"}
 OPUS_REASON_PREFIX = "opus理由:"
+# 定義ファイル名に使える文字（パス区切りなどを含む名前は受け付けない）
+NAME_RE = re.compile(r"^[A-Za-z0-9_-]+$")
 
 
 # {"責務":{"deny":"理由をstderrへ出して終了コード2で拒否する"},
@@ -27,12 +31,27 @@ def deny(msg):
     sys.exit(2)
 
 
+# {"責務":{"defined_agent":"subagent_type が .claude/agents の定義ファイルを持つか判定する"},
+#  "処理":["型名が英数字・-・_だけかを確かめる","CLAUDE_PROJECT_DIR（無ければ現在の作業フォルダ）の .claude/agents/<型名>.md があるか調べる"],
+#  "引数":{"name":"subagent_type の値"},
+#  "戻り値":{"defined":"定義ファイルがあればTrue"}}
+def defined_agent(name):
+    if not NAME_RE.match(name):
+        return False
+    base = os.environ.get("CLAUDE_PROJECT_DIR") or os.getcwd()
+    return os.path.isfile(os.path.join(base, ".claude", "agents", name + ".md"))
+
+
 # {"責務":{"check":"Agent 呼び出しのモデル指定と opus の理由を検査する"},
-#  "処理":["tool_input の model を取り出す","未指定・許可外なら拒否する","opus なら依頼文の理由行を確かめる"],
+#  "処理":["定義済みの型（.claude/agents）は delegate_impl フックに任せて通す","tool_input の model を取り出す","未指定・許可外なら拒否する","opus なら依頼文の理由行を確かめる"],
 #  "引数":{"tool_input":"Agent 呼び出しの入力（dict）"},
 #  "戻り値":[],
 #  "エラー":{"拒否":"モデル指定が無い・許可されない・opus の理由が無い"}}
 def check(tool_input):
+    # 定義済みの型は、model を定義ファイルから読む delegate_impl フックが検査する
+    subagent = str(tool_input.get("subagent_type", "")).strip()
+    if subagent and defined_agent(subagent):
+        return
     model = str(tool_input.get("model", "")).strip().lower()
     if not model:
         deny("Agent 呼び出しには model を指定する（haiku・sonnet・opus）。.claude/cloud-rules/SUBAGENT_RULES.md を参照。")
