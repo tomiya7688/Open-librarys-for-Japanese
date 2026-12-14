@@ -1,6 +1,6 @@
 ---
 name: implementer-opus
-description: 特に専門的な作業や特に複雑な設計の担当（opus）。通常の実装や調査には使わない。
+description: このプロジェクトでは使わない（フックが opus を拒否する）。
 model: opus
 tools: Read, Write, Edit, NotebookEdit, Bash, PowerShell, Glob, Grep, mcp__codegraph__codegraph_explore
 ---
