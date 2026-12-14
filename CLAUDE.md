@@ -7,7 +7,7 @@
 - **待機で使用量を使わない**: 5秒超の前景sleepと確認だけの繰り返しをしない。長い処理は `run_in_background` で実行し、終了通知を待つ。ログは行数を絞って読む。
 - **他ブランチ・他セッションを理由に止まらない**: 衝突しうる変更は確認なしで読み、自分のブランチで統合する。他者の未コミット変更を捨てる操作・強制push・ブランチ削除は確認する。
 - **スキルと文書**: コメント規則は skill `json-like-comment`（`.claude/cloud-rules/COMMENT_RULES.md`）、設計書は skill `design-doc`（`.claude/cloud-rules/DESIGN_DOCS_RULES.md` とテンプレート）を使う。
-- **サブエージェント（必須）**: 実装はサブエージェント駆動で行う。既定は `haiku`（全体の約97%）。判断が要る作業だけ `sonnet`（約3%。依頼文に `sonnet理由:` を1行書く）。`opus` は使わない。Agent 呼び出しに `model` が無い・許可外の値・`opus`・理由の無い `sonnet` は、フック `.claude/hooks/agent_model_guard.py` が拒否する。詳細は `.claude/cloud-rules/SUBAGENT_RULES.md`。
+- **サブエージェント（必須）**: 実装はサブエージェント駆動で行う。既定は `haiku`（全体の約97%）。判断が要る作業だけ `sonnet`（約3%。依頼文に `sonnet理由:` を1行書く）。`opus` は使わない。Agent 呼び出しに `model` が無い・許可外の値・`opus`・理由の無い `sonnet`、全体の3%を超える `sonnet` は、フック `.claude/hooks/agent_model_guard.py` が拒否する。詳細は `.claude/cloud-rules/SUBAGENT_RULES.md`。
 - **コメント**: 新規・変更したクラス・関数・メソッドの宣言直前に、日本語キー（責務・処理・引数・戻り値・フィールド・副作用・エラー・補足）の有効なJSONコメントを書く。内部の通常コメントも日本語。既存コードの一括書換えはしない。
 - **設計書**: 入口は `docs/README.md`（目次）。機能ごとに親ページを持ち、日本語（です・ます調）を正本とし、冒頭に要約を書く。設計変更と同じ作業で更新する。
 - **自動化・テンプレ化**: 繰り返す作業はスクリプト/CIにし、AGENTS.md は必要資料へのリンクだけにする。

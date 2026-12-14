@@ -30,6 +30,6 @@
 
 ## 仕組み
 
-- `.claude/hooks/agent_model_guard.py`（PreToolUse・Agent）が、`model` の無い呼び出し、`opus`、理由の無い `sonnet` を拒否する。
+- `.claude/hooks/agent_model_guard.py`（PreToolUse・Agent）が、`model` の無い呼び出し、`opus`、理由の無い `sonnet` を拒否する。通った呼び出しは回数を `.git/agent_model_counts.json` に記録し、`sonnet` が全体の3%を超える時は理由があっても拒否する。回数は `python3 .claude/hooks/agent_model_guard.py --stats` で確かめる。
 - `.claude/settings.json` の PreToolUse に、このフックが登録されている。
 - `CLAUDE.md` から、この文書を参照している。
