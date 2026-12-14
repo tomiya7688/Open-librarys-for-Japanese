@@ -7,7 +7,7 @@
 - **待機で使用量を使わない**: 5秒超の前景sleepと確認だけの繰り返しをしない。長い処理は `run_in_background` で実行し、終了通知を待つ。ログは行数を絞って読む。
 - **他ブランチ・他セッションを理由に止まらない**: 衝突しうる変更は確認なしで読み、自分のブランチで統合する。他者の未コミット変更を捨てる操作・強制push・ブランチ削除は確認する。
 - **スキルと文書**: コメント規則は skill `json-like-comment`（`.claude/cloud-rules/COMMENT_RULES.md`）、設計書は skill `design-doc`（`.claude/cloud-rules/DESIGN_DOCS_RULES.md` とテンプレート）を使う。
-- **サブエージェント（必須）**: 実装はサブエージェント駆動で行う。既定は `haiku`、判断が要る作業は `sonnet`、非常に複雑な作業だけ `opus`（依頼文に `opus理由:` を書く）。Agent 呼び出しに `model` が無い・許可外の値・理由の無い `opus` は、フック `.claude/hooks/agent_model_guard.py` が拒否する。詳細は `.claude/cloud-rules/SUBAGENT_RULES.md`。
+- **サブエージェント（必須）**: 実装はサブエージェント駆動で行う。既定は `haiku`（全体の約97%）。判断が要る作業だけ `sonnet`（約3%。依頼文に `sonnet理由:` を1行書く）。`opus` は使わない。Agent 呼び出しに `model` が無い・許可外の値・`opus`・理由の無い `sonnet` は、フック `.claude/hooks/agent_model_guard.py` が拒否する。詳細は `.claude/cloud-rules/SUBAGENT_RULES.md`。
 - **コメント**: 新規・変更したクラス・関数・メソッドの宣言直前に、日本語キー（責務・処理・引数・戻り値・フィールド・副作用・エラー・補足）の有効なJSONコメントを書く。内部の通常コメントも日本語。既存コードの一括書換えはしない。
 - **設計書**: 入口は `docs/README.md`（目次）。機能ごとに親ページを持ち、日本語（です・ます調）を正本とし、冒頭に要約を書く。設計変更と同じ作業で更新する。
 - **自動化・テンプレ化**: 繰り返す作業はスクリプト/CIにし、AGENTS.md は必要資料へのリンクだけにする。
@@ -16,7 +16,7 @@
 - **レビュー（クラウド）**: PR前に skill `cloud-review`（組み込み `/code-review` → agent `code-reviewer` → PR後のCodeRabbit結果確認）を実行し、証跡表をPRコメントに書く。Copilotへの依頼は停止方針。ローカルの複数AIレビュー起動口は使わない。
 - **探索（クラウド）**: CodeGraph が無い環境では rg（Grep/Glob）と Explore で探索し、必要な範囲だけ Read する。
 - **重い調査**: 広範囲の探索・長いログや差分の読み取りは読み取り専用のサブエージェント（`search`・`grep`・`docs`）に任せ、結論だけ受け取る（実装は次の項の担当）。
-- **実装はサブエージェント**: ソースコードの作成・変更は1行でも、`implementer`（haiku、基本）、`implementer-sonnet`（複数ファイル・込み入った不具合）、`implementer-opus`（設計をまたぐ難所。指定を許可済み）に、対象ファイル・変更内容・検証コマンドを渡して行う。主担当は調査・設計・依頼文・結果の確認・commit/PR を受け持ち、文書・データは直接編集してよい。汎用エージェントは `model` を指定する（基本 haiku）。`.claude/hooks/delegate_impl.py` が違反を拒否する。シェル等でソースを書いて回り込まない。
+- **実装はサブエージェント**: ソースコードの作成・変更は1行でも、`implementer`（haiku、約97%）、`implementer-sonnet`（判断が要る作業だけ。依頼文に `sonnet理由:` を書く）に、対象ファイル・変更内容・検証コマンドを渡して行う。主担当は調査・設計・依頼文・結果の確認・commit/PR を受け持ち、文書・データは直接編集してよい。汎用エージェントは `model` を指定する（基本 haiku）。`.claude/hooks/delegate_impl.py` が違反を拒否する。シェル等でソースを書いて回り込まない。
 - **学習・重い推論**: GPUを最大限使う。メモリ不足はまずオフロード（fp16/bf16・勾配累積・勾配チェックポイント・CPU/NVMeオフロード）で解決し、CPU実行はGPUが使えない時のフォールバックに限る。
 - **共有キュー**: クラウドに共有キューは無い。同時に複数の重い学習・推論を起動せず、1件ずつ順に実行する。
 - **作業開始・完了**: skill `start-finish-checklist`（設計書・リンク・整形・テスト・worktree・個人情報の確認）を使う。整形は `.claude/cloud-rules/FORMAT_RULES.md`、検査は `python3 tools/check_docs.py` と `python3 tools/check_links.py`、文脈が約150kを超えたら `.claude/cloud-rules/HANDOFF.md`。
@@ -28,8 +28,8 @@
 <!-- model-tier -->
 
 - この節は、担当の使い分けに関する他の記述より優先する。
-- haiku（`implementer`、基本）: 通常の実装・レビュー・調査。ファイル数が多いだけの作業も haiku。
-- sonnet（`implementer-sonnet`）: 複雑な設計や判断。haiku が同じ作業で2回失敗した場合。
-- opus（`implementer-opus`）: 非常に複雑な作業だけ（設計の大きな変更、難しい不具合など）。依頼文に `opus理由:` を1行書く。
+- haiku（`implementer`、既定）: 通常の実装・レビュー・調査・テスト追加。全体の約97%。
+- sonnet（`implementer-sonnet`）: 複雑な設計や判断。全体の約3%。依頼文に `sonnet理由:` を1行書く。haiku が同じ作業で2回失敗した場合にだけ使う。
+- opus: このプロジェクトでは使わない（フックが拒否する）。
 - 使用量を抑える: 実装以外は直接の1〜2回の操作で済むならサブエージェントを起動しない。同じ調査を重ねて頼まない。依頼文は対象と返答の上限を絞る。
-- このプロジェクトの基準: 標準。呼び出し回数の目安 haiku 80 / sonnet 18 / opus 2。通常の実装・レビュー・調査は haiku、複雑な設計や判断は sonnet、非常に複雑な作業だけ opus（`opus理由:` を書く）。
+- このプロジェクトの基準: haiku 約97%、sonnet 約3%、opus 0%。
