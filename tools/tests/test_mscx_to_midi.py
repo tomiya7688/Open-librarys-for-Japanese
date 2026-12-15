@@ -75,6 +75,29 @@ class TieAndTupletTests(unittest.TestCase):
         self.assertEqual([n[1] for n in notes], [160, 160, 160])
         self.assertEqual(notes[-1][0] + notes[-1][1], 480)
 
+    # {"責務":{"test_nested_tuplet_keeps_outer_ratio":"内側の連符を閉じた後も、外側の連符の比が残ることを確かめる"}}
+    def test_nested_tuplet_keeps_outer_ratio(self):
+        # 外側 2:3 の中に、内側 2:3 の八分音符3つと、外側だけの八分音符1つがある
+        inner = "".join(
+            f'<Chord><Tuplet>2</Tuplet><durationType>eighth</durationType><Note><pitch>{p}</pitch></Note></Chord>'
+            for p in (60, 62, 64)
+        )
+        body = (
+            '<Measure><voice>'
+            '<Tuplet id="1"><normalNotes>2</normalNotes><actualNotes>3</actualNotes></Tuplet>'
+            '<Tuplet id="2"><normalNotes>2</normalNotes><actualNotes>3</actualNotes></Tuplet>'
+            + inner +
+            '<endTuplet/>'
+            + chord("eighth", 66) +
+            '<endTuplet/>'
+            '</voice></Measure>'
+        )
+        notes = m.read_staff_notes(staff_of(body), ([0], False))
+        # 内側の3つは、合わせて 1/6 全音符（320 ticks）。次の音は 320 から始まる
+        # 外側だけの八分音符は 1/8 × 2/3 = 1/12 全音符（160 ticks）。合計は 480 ticks（四分音符1つ分）
+        self.assertEqual(notes[-1], [320, 160, 66])
+        self.assertEqual(notes[-1][0] + notes[-1][1], 480)
+
 
 # {"責務":{"RepeatTests":"反復・かっこ・tick の扱いを確かめる単体テスト"}}
 class RepeatTests(unittest.TestCase):

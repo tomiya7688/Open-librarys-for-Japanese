@@ -1755,7 +1755,7 @@
         "midi": "os_boulton_harold_lc6416048/os_boulton_harold_lc6416048.mid",
         "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
       },
-      "generated_on": "2026-12-05",
+      "generated_on": "2026-12-15",
       "aesthetics": {
         "CE": 6.972,
         "CU": 7.919,
@@ -2427,7 +2427,7 @@
         "midi": "os_brahms_johannes_lc5639135/os_brahms_johannes_lc5639135.mid",
         "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
       },
-      "generated_on": "2026-12-05",
+      "generated_on": "2026-12-15",
       "aesthetics": {
         "CE": 6.776,
         "CU": 7.949,
