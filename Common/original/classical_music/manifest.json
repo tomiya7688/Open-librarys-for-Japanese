@@ -1734,38 +1734,6 @@
       "aesthetics_mean": 7.69
     },
     {
-      "id": "os_boulton_harold_lc6416048",
-      "title": "10 For Ever Mine",
-      "opus": "",
-      "composer": "Boulton, Harold",
-      "composer_death_year": 1935,
-      "source": {
-        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Boulton%2C_Harold/12_New_Songs/10_For_Ever_Mine/lc6416048.mscx",
-        "sha256": "cf9c42539e504b677b717ce775c22f693702926cd9ea3665e7b8586f65c0c451",
-        "format": "mscx",
-        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
-        "license_code": "CC0",
-        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
-        "composer_dir": "Boulton,_Harold",
-        "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
-        ]
-      },
-      "output": {
-        "midi": "os_boulton_harold_lc6416048/os_boulton_harold_lc6416048.mid",
-        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
-      },
-      "generated_on": "2026-12-05",
-      "aesthetics": {
-        "CE": 6.972,
-        "CU": 7.919,
-        "PC": 2.83,
-        "PQ": 8.175,
-        "segments": 3
-      },
-      "aesthetics_mean": 7.689
-    },
-    {
       "id": "os_brahms_johannes_lc5667849",
       "title": "4 Lied aus dem Gedicht „Ivan“",
       "opus": "",
@@ -1796,6 +1764,38 @@
         "segments": 2
       },
       "aesthetics_mean": 7.689
+    },
+    {
+      "id": "os_boulton_harold_lc6416048",
+      "title": "10 For Ever Mine",
+      "opus": "",
+      "composer": "Boulton, Harold",
+      "composer_death_year": 1935,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Boulton%2C_Harold/12_New_Songs/10_For_Ever_Mine/lc6416048.mscx",
+        "sha256": "cf9c42539e504b677b717ce775c22f693702926cd9ea3665e7b8586f65c0c451",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Boulton,_Harold",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
+        ]
+      },
+      "output": {
+        "midi": "os_boulton_harold_lc6416048/os_boulton_harold_lc6416048.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-15",
+      "aesthetics": {
+        "CE": 6.971,
+        "CU": 7.919,
+        "PC": 2.83,
+        "PQ": 8.175,
+        "segments": 3
+      },
+      "aesthetics_mean": 7.688
     },
     {
       "id": "os_brahms_johannes_lc5084966",
@@ -2406,38 +2406,6 @@
       "aesthetics_mean": 7.631
     },
     {
-      "id": "os_brahms_johannes_lc5639135",
-      "title": "6 Nachtigallen schwingen lustig",
-      "opus": "",
-      "composer": "Brahms, Johannes",
-      "composer_death_year": 1897,
-      "source": {
-        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Brahms%2C_Johannes/6_Songs%2C_Op.6/6_Nachtigallen_schwingen_lustig/lc5639135.mscx",
-        "sha256": "a3d604aabc39dc8e8a0f41a966baf75da567fab55d40b97ef719828e9af9eeac",
-        "format": "mscx",
-        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
-        "license_code": "CC0",
-        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
-        "composer_dir": "Brahms,_Johannes",
-        "normalized": [
-          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
-        ]
-      },
-      "output": {
-        "midi": "os_brahms_johannes_lc5639135/os_brahms_johannes_lc5639135.mid",
-        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
-      },
-      "generated_on": "2026-12-05",
-      "aesthetics": {
-        "CE": 6.776,
-        "CU": 7.949,
-        "PC": 3.069,
-        "PQ": 8.159,
-        "segments": 2
-      },
-      "aesthetics_mean": 7.628
-    },
-    {
       "id": "os_brahms_johannes_lc5700433",
       "title": "1 Am Sonntag Morgen",
       "opus": "",
@@ -2692,6 +2660,38 @@
         "segments": 4
       },
       "aesthetics_mean": 7.621
+    },
+    {
+      "id": "os_brahms_johannes_lc5639135",
+      "title": "6 Nachtigallen schwingen lustig",
+      "opus": "",
+      "composer": "Brahms, Johannes",
+      "composer_death_year": 1897,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Brahms%2C_Johannes/6_Songs%2C_Op.6/6_Nachtigallen_schwingen_lustig/lc5639135.mscx",
+        "sha256": "a3d604aabc39dc8e8a0f41a966baf75da567fab55d40b97ef719828e9af9eeac",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Brahms,_Johannes",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
+        ]
+      },
+      "output": {
+        "midi": "os_brahms_johannes_lc5639135/os_brahms_johannes_lc5639135.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-15",
+      "aesthetics": {
+        "CE": 6.763,
+        "CU": 7.943,
+        "PC": 3.085,
+        "PQ": 8.155,
+        "segments": 2
+      },
+      "aesthetics_mean": 7.62
     },
     {
       "id": "bishophr_homeshome",

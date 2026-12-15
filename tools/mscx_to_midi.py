@@ -60,7 +60,7 @@ def is_grace(element):
 
 # {"責務":{"duration_of":"音符・休符の要素から、全音符を1とした長さを求める"},
 #  "処理":["duration 要素（実際の長さ）があれば、それを使う（2音符トレモロの各和音など）","無ければ durationType の音価を読み、付点の数だけ長さを足す","音符に連符の id があればその比、無ければ現在の連符の比を掛ける"],
-#  "引数":{"element":"Chord または Rest の要素","tuplets":"連符の id から比（Fraction）へのマップ","active":"現在の連符の比（Tuplet から endTuplet まで有効）"},
+#  "引数":{"element":"Chord または Rest の要素","tuplets":"連符の id から有効な比（入れ子の外側の比を掛けた値の Fraction）へのマップ","active":"現在の有効な連符の比（最も内側の連符の有効な比。連符の外なら 1）"},
 #  "戻り値":{"length":"全音符を1とした長さ（分数）。小節全体の休符（measure）は None"},
 #  "エラー":{"ValueError":"未知の音価がある"},
 #  "補足":["小節全体の休符（measure）は呼び出し側で小節の長さを使う","MuseScore は連符の内側の音符に id を書かないことがあるため、現在の連符の比も使う"]}
@@ -268,7 +268,7 @@ def read_score_tempo(staves, plan):
 #  "引数":{"staff":"段の要素","plan":"build_plan の結果"},
 #  "戻り値":{"notes":"(開始の tick, 長さの tick, 高さ) の配列"},
 #  "エラー":{"ValueError":"未知の音価がある"},
-#  "補足":["連符の比は Tuplet 要素（normalNotes / actualNotes）から求める","同じ小節を反復で2回演奏すると、音も2回分になる"]}
+#  "補足":["連符の比は Tuplet 要素（normalNotes / actualNotes）から求める","入れ子の連符は、親の有効な比に自分の比を掛けて、連符のスタックで管理する","同じ小節を反復で2回演奏すると、音も2回分になる"]}
 def read_staff_notes(staff, plan):
     notes = []
     open_ties = {}
@@ -278,7 +278,9 @@ def read_staff_notes(staff, plan):
         for voice in measure_voices(measure):
             cursor = start
             tuplets = {}
-            # 現在有効な連符の比（Tuplet で始まり endTuplet で終わる）
+            # 開いている連符のスタック（外側から順に (id, 有効な比) を積む）
+            stack = []
+            # 現在有効な連符の比（スタックの先頭。連符の外なら 1）
             active = Fraction(1)
             for element in voice:
                 if element.tag == "TimeSig":
@@ -287,10 +289,16 @@ def read_staff_notes(staff, plan):
                 elif element.tag == "Tuplet":
                     normal = int(element.findtext("normalNotes", default="1"))
                     actual = int(element.findtext("actualNotes", default="1"))
-                    tuplets[element.get("id")] = Fraction(normal, actual)
-                    active = Fraction(normal, actual)
+                    # 親の有効な比に掛けて、入れ子の外側の比も残す
+                    ratio = active * Fraction(normal, actual)
+                    tuplets[element.get("id")] = ratio
+                    stack.append((element.get("id"), ratio))
+                    active = ratio
                 elif element.tag == "endTuplet":
-                    active = Fraction(1)
+                    # 内側の連符を閉じ、外側の有効な比に戻す（スタックが空なら 1）
+                    if stack:
+                        stack.pop()
+                    active = stack[-1][1] if stack else Fraction(1)
                 elif element.tag == "tick" and element.text and use_tick:
                     # 途中の tick は、後続の要素の絶対位置（480 ticks/四分音符）。反復で位置が戻る曲では使わない
                     cursor = Fraction(int(element.text), TICKS_PER_BEAT * 4)
