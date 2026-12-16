@@ -16,15 +16,23 @@
 | os_brahms_johannes_lc5705406 | 1 Der Gang zum Liebchen | Brahms, Johannes（没 1897） | CC0 | 7.949 | MIDI |
 | rootgf_musicinair | There's Music in the Air | Geo. F. Root（没 1895） | PD | 7.929 | MIDI |
 | os_brahms_johannes_lc5071644 | 5 Die Liebende schreibt | Brahms, Johannes（没 1897） | CC0 | 7.886 | MIDI |
+| os_chaminade_c_cile_lc6263726 | L’amour captif | Chaminade, Cécile（没 1944） | CC0 | 7.859 | MIDI |
 | os_brahms_johannes_lc5656522 | 1 Botschaft | Brahms, Johannes（没 1897） | CC0 | 7.857 | MIDI |
+| os_chaminade_c_cile_lc4999309 | Auprès de ma mie | Chaminade, Cécile（没 1944） | CC0 | 7.855 | MIDI |
 | rootgf_musairch | There's Music in the Air | Geo. F. Root（没 1895） | PD | 7.847 | MIDI |
 | os_beach_amy_lc6564424 | 1 O Mistress Mine | Beach, Amy（没 1944） | CC0 | 7.846 | MIDI |
 | os_brahms_johannes_lc5071689 | 5 In meiner Nächte Sehnen | Brahms, Johannes（没 1897） | CC0 | 7.845 | MIDI |
 | os_boulanger_lili_lc5854283 | 02 Elle est gravement gaie | Boulanger, Lili（没 1918） | CC0 | 7.839 | MIDI |
 | os_brahms_johannes_lc5123355 | 1 Blinde Kuh | Brahms, Johannes（没 1897） | CC0 | 7.839 | MIDI |
+| os_chaminade_c_cile_lc6261607 | Au pays bleu | Chaminade, Cécile（没 1944） | CC0 | 7.834 | MIDI |
 | os_brahms_johannes_lc5098715 | 8 Serenade | Brahms, Johannes（没 1897） | CC0 | 7.833 | MIDI |
+| os_chaminade_c_cile_lc5001820 | Madrigal | Chaminade, Cécile（没 1944） | CC0 | 7.833 | MIDI |
 | mertzjk_mertz_etude | Etude in A minor | Johann Kaspar Mertz（没 1856） | PD | 7.831 | MIDI |
+| os_chaminade_c_cile_lc6264562 | Bonne humeur | Chaminade, Cécile（没 1944） | CC0 | 7.831 | MIDI |
+| os_browne_augusta_lc6588872 | Forever Thine | Browne, Augusta（没 1882） | CC0 | 7.825 | MIDI |
+| os_browne_augusta_lc6589315 | The Song of the Skylark | Browne, Augusta（没 1882） | CC0 | 7.822 | MIDI |
 | os_brahms_johannes_lc5654342 | 3 Sonntag | Brahms, Johannes（没 1897） | CC0 | 7.82 | MIDI |
+| os_chaminade_c_cile_lc4999607 | Plaintes d’amour | Chaminade, Cécile（没 1944） | CC0 | 7.82 | MIDI |
 | os_bianchi_lacy_jane_lc6592481 | Helen | Bianchi Lacy, Jane（没 1858） | CC0 | 7.818 | MIDI |
 | os_brahms_johannes_lc5652206 | 2 Parole | Brahms, Johannes（没 1897） | CC0 | 7.815 | MIDI |
 | os_brahms_johannes_lc5058091 | 3 Regenlied | Brahms, Johannes（没 1897） | CC0 | 7.813 | MIDI |
@@ -32,16 +40,19 @@
 | os_bantock_granville_lc6211555 | 3 Under the Moon | Bantock, Granville（没 1946） | CC0 | 7.808 | MIDI |
 | os_boulton_harold_lc6412767 | 09 A Pretty Maid | Boulton, Harold（没 1935） | CC0 | 7.804 | MIDI |
 | os_bizet_georges_lc6902355 | 14 Douce mer | Bizet, Georges（没 1875） | CC0 | 7.804 | MIDI |
+| os_burleigh_harry_thacker_lc6471377 | 4 Among the Fuchsias | Burleigh, Harry Thacker（没 1949） | CC0 | 7.803 | MIDI |
 | os_abbott_jane_bingham_lc6583512 | Think of Today | Abbott, Jane Bingham（没 1934） | CC0 | 7.802 | MIDI |
 | os_brahms_johannes_lc5106861 | 1 Von waldbekränzter Höhe | Brahms, Johannes（没 1897） | CC0 | 7.802 | MIDI |
 | speerd_sonata_speer | Sonata in a for 2 cornets and 3 sackbuts and basso continuo | Daniel Speer（没 1707） | PD | 7.791 | MIDI |
 | turpint_turpin | THE ST. LOUIS RAG.（1903） | Tom Turpin（没 1922） | PD | 7.788 | MIDI |
 | os_brahms_johannes_lc5098728 | 6 Junge Lieder II | Brahms, Johannes（没 1897） | CC0 | 7.788 | MIDI |
 | os_brahms_johannes_lc5098645 | 8 So stehn wir, ich und meine Weide | Brahms, Johannes（没 1897） | CC0 | 7.784 | MIDI |
+| os_chaminade_c_cile_lc6264558 | Ballade à la lune | Chaminade, Cécile（没 1944） | CC0 | 7.783 | MIDI |
 | os_brahms_johannes_lc5067692 | 2 Der Frühling | Brahms, Johannes（没 1897） | CC0 | 7.779 | MIDI |
 | os_brahms_johannes_lc5098657 | 2 Erinnerung | Brahms, Johannes（没 1897） | CC0 | 7.777 | MIDI |
 | os_boulanger_lili_lc5857981 | 04 Un poète disait | Boulanger, Lili（没 1918） | CC0 | 7.776 | MIDI |
 | os_boulanger_lili_lc5887314 | 10 Deux ancolies | Boulanger, Lili（没 1918） | CC0 | 7.774 | MIDI |
+| os_browne_augusta_lc6588799 | The Reply of the Messenger Bird | Browne, Augusta（没 1882） | CC0 | 7.774 | MIDI |
 | os_bizet_georges_lc6905092 | 18 Je n’en dirai rien! | Bizet, Georges（没 1875） | CC0 | 7.772 | MIDI |
 | os_brahms_johannes_lc5058194 | 4 Nachklang | Brahms, Johannes（没 1897） | CC0 | 7.772 | MIDI |
 | os_bizet_georges_lc6894036 | 06 J’aime l’amour | Bizet, Georges（没 1875） | CC0 | 7.771 | MIDI |
@@ -49,6 +60,7 @@
 | os_brahms_johannes_lc5936324 | 7 Heimweh I | Brahms, Johannes（没 1897） | CC0 | 7.768 | MIDI |
 | os_boulanger_lili_lc5861338 | 05 Au pied de mon lit | Boulanger, Lili（没 1918） | CC0 | 7.767 | MIDI |
 | bwv846_prelude1 | 平均律クラヴィーア曲集 第1巻 第1番 ハ長調 前奏曲（BWV 846） | Johann Sebastian Bach（没 1750） | PD | 7.767 | MIDI |
+| os_burleigh_harry_thacker_lc6518082 | 1 Worth While | Burleigh, Harry Thacker（没 1949） | CC0 | 7.765 | MIDI |
 | os_beach_amy_lc6564816 | 3 Fairy Lullaby | Beach, Amy（没 1944） | CC0 | 7.762 | MIDI |
 | os_brahms_johannes_lc5033089 | 7 Bitteres zu sagen denkst du | Brahms, Johannes（没 1897） | CC0 | 7.762 | MIDI |
 | os_brahms_johannes_lc5098725 | 2 Während des Regens | Brahms, Johannes（没 1897） | CC0 | 7.76 | MIDI |
@@ -67,8 +79,10 @@
 | os_brahms_johannes_lc5069048 | 4 Der Strom, der neben mir verrauschte | Brahms, Johannes（没 1897） | CC0 | 7.742 | MIDI |
 | os_brahms_johannes_lc5652250 | 3 Anklänge | Brahms, Johannes（没 1897） | CC0 | 7.734 | MIDI |
 | os_brahms_johannes_lc6320420 | 2 Geistliches Wiegenlied | Brahms, Johannes（没 1897） | CC0 | 7.734 | MIDI |
+| os_chaminade_c_cile_lc4999324 | Colette | Chaminade, Cécile（没 1944） | CC0 | 7.734 | MIDI |
 | os_bizet_georges_lc6895220 | 07 Vous ne priez pas | Bizet, Georges（没 1875） | CC0 | 7.73 | MIDI |
 | os_brahms_johannes_lc5071678 | 7 Die Schnur, die Perl an Perle | Brahms, Johannes（没 1897） | CC0 | 7.73 | MIDI |
+| os_chabrier_emmanuel_lc6587611 | Ballade des gros dindons | Chabrier, Emmanuel（没 1894） | CC0 | 7.729 | MIDI |
 | os_brahms_johannes_lc5069058 | 1 Wie rafft ich mich auf in der Nacht | Brahms, Johannes（没 1897） | CC0 | 7.728 | MIDI |
 | os_brahms_johannes_lc5069033 | 3 In der Ferne | Brahms, Johannes（没 1897） | CC0 | 7.727 | MIDI |
 | os_brahms_johannes_lc5937814 | 8 Heimweh II | Brahms, Johannes（没 1897） | CC0 | 7.723 | MIDI |
@@ -89,6 +103,7 @@
 | os_beach_amy_lc6245971 | 1 Ich sagte nicht | Beach, Amy（没 1944） | CC0 | 7.699 | MIDI |
 | os_brahms_johannes_lc5846139 | 5 Wehe, so willst du mich wieder | Brahms, Johannes（没 1897） | CC0 | 7.697 | MIDI |
 | os_brahms_johannes_lc5940230 | 9 Heimweh III | Brahms, Johannes（没 1897） | CC0 | 7.696 | MIDI |
+| os_burleigh_harry_thacker_lc6518134 | 2 The Jungle Flower | Burleigh, Harry Thacker（没 1949） | CC0 | 7.695 | MIDI |
 | bartokb_rom_folk_dance_1_bartok | Romanian Folk Dance No.2 | Bela Bartok（没 1945） | PD | 7.691 | MIDI |
 | os_boulton_harold_lc6409323 | 08 The Maid of Elsinore | Boulton, Harold（没 1935） | CC0 | 7.691 | MIDI |
 | os_brahms_johannes_lc6302395 | 1 Gestillte Sehnsucht | Brahms, Johannes（没 1897） | CC0 | 7.69 | MIDI |
@@ -103,29 +118,39 @@
 | os_brahms_johannes_lc5098690 | 4 Juchhe! | Brahms, Johannes（没 1897） | CC0 | 7.682 | MIDI |
 | os_brahms_johannes_lc5057985 | 2 Auf dem See | Brahms, Johannes（没 1897） | CC0 | 7.682 | MIDI |
 | os_boulanger_lili_lc5884544 | 09 Les lilas qui avaient fleuri | Boulanger, Lili（没 1918） | CC0 | 7.678 | MIDI |
+| os_chaminade_c_cile_lc6262515 | Aubade | Chaminade, Cécile（没 1944） | CC0 | 7.677 | MIDI |
 | os_beach_amy_lc6245972 | 2 Wir drei | Beach, Amy（没 1944） | CC0 | 7.673 | MIDI |
 | os_brahms_johannes_lc5033075 | 4 An die Tauben | Brahms, Johannes（没 1897） | CC0 | 7.672 | MIDI |
 | os_boulton_harold_lc6403758 | 02 Cradle Song | Boulton, Harold（没 1935） | CC0 | 7.671 | MIDI |
+| os_butterworth_george_lc6214847 | 5 The lads in their hundreds | Butterworth, George（没 1916） | CC0 | 7.671 | MIDI |
 | os_brahms_johannes_lc5098641 | 6 Du sprichst, dass ich mich täuschte | Brahms, Johannes（没 1897） | CC0 | 7.67 | MIDI |
 | os_bizet_georges_lc6903757 | 16 La coccinelle | Bizet, Georges（没 1875） | CC0 | 7.669 | MIDI |
 | os_brahms_johannes_lc5057822 | 1 Dämmrung senkte sich von oben | Brahms, Johannes（没 1897） | CC0 | 7.669 | MIDI |
 | os_brahms_johannes_lc5067672 | 4 Das Lied vom Herrn von Falkenstein | Brahms, Johannes（没 1897） | CC0 | 7.668 | MIDI |
+| os_chaminade_c_cile_lc4999602 | Les rêves | Chaminade, Cécile（没 1944） | CC0 | 7.667 | MIDI |
 | os_brahms_johannes_lc5098678 | 6 Lied | Brahms, Johannes（没 1897） | CC0 | 7.666 | MIDI |
+| os_chabrier_emmanuel_lc5077917 | Villanelle des petits canards | Chabrier, Emmanuel（没 1894） | CC0 | 7.666 | MIDI |
 | os_beethoven_ludwig_van_lc5125008 | 6 Busslied | Beethoven, Ludwig van（没 1827） | CC0 | 7.663 | MIDI |
 | os_brahms_johannes_lc5071654 | 3 Die Schale der Vergessenheit | Brahms, Johannes（没 1897） | CC0 | 7.662 | MIDI |
 | os_abrams_harriett_lc6583966 | The Orphan’s Prayer | Abrams, Harriett（没 1821） | CC0 | 7.659 | MIDI |
 | os_brahms_johannes_lc5155459 | 8 Unbewegte laue Luft | Brahms, Johannes（没 1897） | CC0 | 7.657 | MIDI |
 | os_bizet_georges_lc5079512 | 3 Sonnet | Bizet, Georges（没 1875） | CC0 | 7.654 | MIDI |
 | os_bonis_mel_lc6635391 | Le chat sur le toit, Op.93 | Bonis, Mel（没 1937） | CC0 | 7.652 | MIDI |
+| os_chaminade_c_cile_lc6293357 | Chanson groënlandaise | Chaminade, Cécile（没 1944） | CC0 | 7.652 | MIDI |
 | os_brahms_johannes_lc5153947 | 2 Die Mainacht | Brahms, Johannes（没 1897） | CC0 | 7.651 | MIDI |
 | os_brahms_johannes_lc5069066 | 3 Ich schleich umher betrübt | Brahms, Johannes（没 1897） | CC0 | 7.651 | MIDI |
+| os_chaminade_c_cile_lc6312216 | Chanson espagnole | Chaminade, Cécile（没 1944） | CC0 | 7.648 | MIDI |
 | os_brahms_johannes_lc5098666 | 6 Gang zur Liebsten | Brahms, Johannes（没 1897） | CC0 | 7.646 | MIDI |
 | os_boulanger_lili_lc5861752 | 06 Si tout ceci n’est qu’un pauvre rêve | Boulanger, Lili（没 1918） | CC0 | 7.644 | MIDI |
 | os_brahms_johannes_lc4978492 | 5 Abenddämmerung | Brahms, Johannes（没 1897） | CC0 | 7.644 | MIDI |
 | os_brahms_johannes_lc5729860 | 8 Sehnsucht | Brahms, Johannes（没 1897） | CC0 | 7.641 | MIDI |
+| os_chabrier_emmanuel_lc6497657 | Chanson pour Jeanne | Chabrier, Emmanuel（没 1894） | CC0 | 7.635 | MIDI |
+| os_chaminade_c_cile_lc5000336 | Rêve d’un soir | Chaminade, Cécile（没 1944） | CC0 | 7.634 | MIDI |
 | os_brahms_johannes_lc5654485 | 4 Der Schmied | Brahms, Johannes（没 1897） | CC0 | 7.631 | MIDI |
 | os_bridge_frank_lc6257518 | Fair Daffodils, H.51 | Bridge, Frank（没 1941） | CC0 | 7.63 | MIDI |
+| os_butterworth_george_lc6214840 | 1 Loveliest of trees, the Cherry now | Butterworth, George（没 1916） | CC0 | 7.628 | MIDI |
 | os_brahms_johannes_lc5700433 | 1 Am Sonntag Morgen | Brahms, Johannes（没 1897） | CC0 | 7.627 | MIDI |
+| os_bridge_frank_lc6477819 | Thy Hand in Mine, H.124 | Bridge, Frank（没 1941） | CC0 | 7.626 | MIDI |
 | os_brahms_johannes_lc5153813 | 1 Von ewiger Liebe | Brahms, Johannes（没 1897） | CC0 | 7.625 | MIDI |
 | os_boulton_harold_lc6405467 | 05 In Summer Weather | Boulton, Harold（没 1935） | CC0 | 7.624 | MIDI |
 | os_beethoven_ludwig_van_lc6488630 | 1 Urians Reise um die Welt | Beethoven, Ludwig van（没 1827） | CC0 | 7.624 | MIDI |
@@ -133,11 +158,15 @@
 | os_beethoven_ludwig_van_lc6491431 | 6 Lied | Beethoven, Ludwig van（没 1827） | CC0 | 7.623 | MIDI |
 | os_bizet_georges_lc6888209 | 05 Rêve de la bien-aimée | Bizet, Georges（没 1875） | CC0 | 7.623 | MIDI |
 | os_brahms_johannes_lc5084888 | 1 Die Kränze | Brahms, Johannes（没 1897） | CC0 | 7.621 | MIDI |
+| os_chaminade_c_cile_lc6264560 | Bleus | Chaminade, Cécile（没 1944） | CC0 | 7.621 | MIDI |
 | os_brahms_johannes_lc5639135 | 6 Nachtigallen schwingen lustig | Brahms, Johannes（没 1897） | CC0 | 7.62 | MIDI |
 | os_bridge_frank_lc6451773 | ’Tis but a Week, H.146 | Bridge, Frank（没 1941） | CC0 | 7.618 | MIDI |
+| os_chaminade_c_cile_lc6260992 | Alleluia | Chaminade, Cécile（没 1944） | CC0 | 7.617 | MIDI |
 | bishophr_homeshome | Home, Sweet Home | Sir Henry Rowley Bishop（没 1855） | PD | 7.615 | MIDI |
 | os_boulton_harold_lc6403636 | 01 Constancy | Boulton, Harold（没 1935） | CC0 | 7.615 | MIDI |
+| os_chaminade_c_cile_lc5004771 | Souhait | Chaminade, Cécile（没 1944） | CC0 | 7.614 | MIDI |
 | os_brahms_johannes_lc5098713 | 3 Sehnsucht | Brahms, Johannes（没 1897） | CC0 | 7.613 | MIDI |
+| os_butterworth_george_lc6214848 | 6 Is my team ploughing | Butterworth, George（没 1916） | CC0 | 7.613 | MIDI |
 | kiallmarkgf_oakbucket | The Old Oaken Bucket（1826） | George F. Kiallmark（没 1887） | PD | 7.612 | MIDI |
 | galileiv_saltarello | Saltarello | Vincenzo Galilei（没 1591） | PD | 7.611 | MIDI |
 | os_brahms_johannes_lc5695734 | 3 Murrays Ermordung | Brahms, Johannes（没 1897） | CC0 | 7.61 | MIDI |
@@ -148,24 +177,30 @@
 | os_brahms_johannes_lc5695728 | 2 Vom verwundeten Knaben | Brahms, Johannes（没 1897） | CC0 | 7.602 | MIDI |
 | os_bizet_georges_lc6908450 | 20 Tarentelle | Bizet, Georges（没 1875） | CC0 | 7.601 | MIDI |
 | os_bizet_georges_lc6877589 | 03 Vieille chanson | Bizet, Georges（没 1875） | CC0 | 7.601 | MIDI |
+| os_chaminade_c_cile_lc4999581 | La fiancée du soldat | Chaminade, Cécile（没 1944） | CC0 | 7.601 | MIDI |
 | turpint_turpinhar | THE HARLEM RAG. | Tom Turpin（没 1922） | PD | 7.6 | MIDI |
 | os_boulton_harold_lc6404150 | 03 Love’s Journey | Boulton, Harold（没 1935） | CC0 | 7.597 | MIDI |
 | pleyelij_pleyel_menuett | Menuett | Ignaz Joseph Pleyel（没 1831） | PD | 7.597 | MIDI |
 | os_bizet_georges_lc6898041 | 09 Pastorale | Bizet, Georges（没 1875） | CC0 | 7.596 | MIDI |
 | os_barns_ethel_lc6586696 | Sleep, Weary Heart | Barns, Ethel（没 1948） | CC0 | 7.595 | MIDI |
 | os_brahms_johannes_lc5004701 | 3 Liebe und Frühling II | Brahms, Johannes（没 1897） | CC0 | 7.592 | MIDI |
+| os_chaminade_c_cile_lc5987667 | L’été | Chaminade, Cécile（没 1944） | CC0 | 7.592 | MIDI |
 | os_barnby_joseph_lc6479829 | To England | Barnby, Joseph（没 1896） | CC0 | 7.586 | MIDI |
 | os_bizet_georges_lc6901078 | 11 Berceuse | Bizet, Georges（没 1875） | CC0 | 7.585 | MIDI |
 | os_brahms_johannes_lc5636215 | 1 Spanisches Lied | Brahms, Johannes（没 1897） | CC0 | 7.585 | MIDI |
 | os_brahms_johannes_lc5098719 | 7 Vorüber | Brahms, Johannes（没 1897） | CC0 | 7.585 | MIDI |
 | os_boulton_harold_lc6404394 | 04 Truant Wings | Boulton, Harold（没 1935） | CC0 | 7.584 | MIDI |
 | os_boulanger_lili_lc5864781 | 07 Nous nous aimerons tant | Boulanger, Lili（没 1918） | CC0 | 7.583 | MIDI |
+| os_butterworth_george_lc6214845 | 3 Look not in my eyes | Butterworth, George（没 1916） | CC0 | 7.582 | MIDI |
+| os_burleigh_harry_thacker_lc6518141 | 3 Kashmiri Song | Burleigh, Harry Thacker（没 1949） | CC0 | 7.581 | MIDI |
 | os_brahms_johannes_lc6686901 | 2 Ich wandte mich und sahe | Brahms, Johannes（没 1897） | CC0 | 7.577 | MIDI |
 | os_beethoven_ludwig_van_lc6491353 | 3 Das Liedchen von der Ruhe | Beethoven, Ludwig van（没 1827） | CC0 | 7.576 | MIDI |
 | os_brahms_johannes_lc5695716 | 1 Vor dem Fenster | Brahms, Johannes（没 1897） | CC0 | 7.576 | MIDI |
 | os_bizet_georges_lc6901197 | 12 La chanson du fou | Bizet, Georges（没 1875） | CC0 | 7.575 | MIDI |
 | os_beethoven_ludwig_van_lc6491478 | 8 Das Blümchen Wunderhold | Beethoven, Ludwig van（没 1827） | CC0 | 7.574 | MIDI |
 | os_brahms_johannes_lc5071629 | 5 Trost in Tränen | Brahms, Johannes（没 1897） | CC0 | 7.574 | MIDI |
+| os_butterworth_george_lc6378373 | 3 When the Lad for Longing Sighs | Butterworth, George（没 1916） | CC0 | 7.573 | MIDI |
+| os_chaminade_c_cile_lc6264559 | Berceuse | Chaminade, Cécile（没 1944） | CC0 | 7.572 | MIDI |
 | os_bizet_georges_lc5079502 | 2 Adieux à Suzon | Bizet, Georges（没 1875） | CC0 | 7.571 | MIDI |
 | mercadantes_nelseggioplacido | NEL SEGGIO PLACIDO（From Opera Andronico (1821)） | Saverio MERCADANTE（没 1870） | PD | 7.568 | MIDI |
 | os_brahms_johannes_lc5107106 | 2 Wenn du nur zuweilen lächelst | Brahms, Johannes（没 1897） | CC0 | 7.568 | MIDI |
@@ -173,14 +208,18 @@
 | os_boulton_harold_lc6414608 | 11 To Welcome You | Boulton, Harold（没 1935） | CC0 | 7.567 | MIDI |
 | weckmannm_mwp5v | Praeambulum A. 5. Vocum（ ） | Matthias Weckmann（没 1674） | PD | 7.563 | MIDI |
 | brahmsj_lullabybrahms_c | Cancion de Cuna | Johannes Brahms（没 1897） | PD | 7.562 | MIDI |
+| os_burleigh_harry_thacker_lc6471199 | 5 Till I Wake | Burleigh, Harry Thacker（没 1949） | CC0 | 7.562 | MIDI |
 | os_brahms_johannes_lc5069028 | 2 Scheiden und Meiden | Brahms, Johannes（没 1897） | CC0 | 7.559 | MIDI |
 | os_brahms_johannes_lc5667745 | 5 An eine Äolsharfe | Brahms, Johannes（没 1897） | CC0 | 7.559 | MIDI |
+| os_burleigh_harry_thacker_lc6753259 | Nobody Knows de Trouble I’ve Seen | Burleigh, Harry Thacker（没 1949） | CC0 | 7.559 | MIDI |
 | os_bonis_mel_lc6635424 | Allons prier! | Bonis, Mel（没 1937） | CC0 | 7.558 | MIDI |
 | os_abbott_jane_bingham_lc6583477 | Just for Today | Abbott, Jane Bingham（没 1934） | CC0 | 7.553 | MIDI |
 | os_brahms_johannes_lc5846184 | 2 Nicht mehr zu dir zu gehen | Brahms, Johannes（没 1897） | CC0 | 7.552 | MIDI |
+| os_butterworth_george_lc6469541 | Love blows as the wind blows | Butterworth, George（没 1916） | CC0 | 7.55 | MIDI |
 | os_brahms_johannes_lc5098632 | 4 Volkslied | Brahms, Johannes（没 1897） | CC0 | 7.544 | MIDI |
 | os_beach_amy_lc6212193 | 2 Ah, Love, but a Day! | Beach, Amy（没 1944） | CC0 | 7.543 | MIDI |
 | os_brahms_johannes_lc5071686 | 3 Es träumte mir | Brahms, Johannes（没 1897） | CC0 | 7.543 | MIDI |
+| os_chaminade_c_cile_lc4999292 | Amoroso | Chaminade, Cécile（没 1944） | CC0 | 7.542 | MIDI |
 | smallwoodw_the_harebell | The Harebell | William Smallwood（没 1897） | PD | 7.536 | MIDI |
 | gauntletthj_irby | Irby | Henry J. Gauntlett (1805-1876), 1858（没 1876） | PD | 7.524 | MIDI |
 | os_brahms_johannes_lc5098685 | 6 In der Gasse | Brahms, Johannes（没 1897） | CC0 | 7.523 | MIDI |
@@ -193,6 +232,8 @@
 | os_brahms_johannes_lc5098700 | 3 Nachwirkung | Brahms, Johannes（没 1897） | CC0 | 7.501 | MIDI |
 | os_beethoven_ludwig_van_lc6491461 | 7 Marmotte | Beethoven, Ludwig van（没 1827） | CC0 | 7.497 | MIDI |
 | os_brahms_johannes_lc5729178 | 7 Ständchen | Brahms, Johannes（没 1897） | CC0 | 7.497 | MIDI |
+| os_chaminade_c_cile_lc5000347 | Rosemonde | Chaminade, Cécile（没 1944） | CC0 | 7.497 | MIDI |
+| os_chaminade_c_cile_lc4999590 | L’absente | Chaminade, Cécile（没 1944） | CC0 | 7.495 | MIDI |
 | os_abrams_harriett_lc6583907 | Crazy Jane | Abrams, Harriett（没 1821） | CC0 | 7.486 | MIDI |
 | os_brahms_johannes_lc5653497 | 6 Heimkehr | Brahms, Johannes（没 1897） | CC0 | 7.486 | MIDI |
 | muellerae_muller_siciliano | Siciliano | August Eberhardt Müller（没 1817） | PD | 7.485 | MIDI |
@@ -203,24 +244,35 @@
 | os_bridge_frank_lc6451818 | The Violets Blue, H.69 | Bridge, Frank（没 1941） | CC0 | 7.477 | MIDI |
 | os_bizet_georges_lc5079527 | 5 Rose d’Amour | Bizet, Georges（没 1875） | CC0 | 7.476 | MIDI |
 | os_brahms_johannes_lc8708253 | 2 Marias Kirchgang | Brahms, Johannes（没 1897） | CC0 | 7.475 | MIDI |
+| os_butterworth_george_lc6377942 | 1 Bredon Hill | Butterworth, George（没 1916） | CC0 | 7.474 | MIDI |
+| os_burleigh_harry_thacker_lc6351349 | Go down, Moses | Burleigh, Harry Thacker（没 1949） | CC0 | 7.473 | MIDI |
+| os_chaminade_c_cile_lc6415075 | Chanson de neige | Chaminade, Cécile（没 1944） | CC0 | 7.473 | MIDI |
 | os_brahms_johannes_lc8708688 | 3 Marias Wallfahrt | Brahms, Johannes（没 1897） | CC0 | 7.471 | MIDI |
+| os_butterworth_george_lc6379750 | 5 With Rue my Heart is Laden | Butterworth, George（没 1916） | CC0 | 7.47 | MIDI |
 | os_bridge_frank_lc6451405 | Adoration, H.57 | Bridge, Frank（没 1941） | CC0 | 7.468 | MIDI |
+| os_chaminade_c_cile_lc6262544 | Avril s’éveille | Chaminade, Cécile（没 1944） | CC0 | 7.468 | MIDI |
 | os_brahms_johannes_lc5071668 | 2 Magyarisch | Brahms, Johannes（没 1897） | CC0 | 7.462 | MIDI |
 | ellorj_diadem | Diadem | J. Ellor（没 1899） | PD | 7.462 | MIDI |
 | os_beach_amy_lc6212179 | 1 The Year’s at the Spring | Beach, Amy（没 1944） | CC0 | 7.459 | MIDI |
+| os_chaminade_c_cile_lc4999332 | L’Idéal | Chaminade, Cécile（没 1944） | CC0 | 7.459 | MIDI |
 | os_beethoven_ludwig_van_lc6491411 | 5 Mollys Abschied | Beethoven, Ludwig van（没 1827） | CC0 | 7.452 | MIDI |
 | os_brahms_johannes_lc8712648 | 5 Ruf zur Maria | Brahms, Johannes（没 1897） | CC0 | 7.452 | MIDI |
 | os_beethoven_ludwig_van_lc5115311 | 1 Bitten | Beethoven, Ludwig van（没 1827） | CC0 | 7.441 | MIDI |
+| os_burleigh_harry_thacker_lc6565727 | Ethiopia Saluting the Colors | Burleigh, Harry Thacker（没 1949） | CC0 | 7.44 | MIDI |
 | os_boulanger_lili_lc5901729 | 11 Par ce que j’ai souffert | Boulanger, Lili（没 1918） | CC0 | 7.438 | MIDI |
 | os_brahms_johannes_lc8712405 | 4 Der Jäger | Brahms, Johannes（没 1897） | CC0 | 7.435 | MIDI |
 | os_boulanger_lili_lc5902873 | 13 Demain fera un an | Boulanger, Lili（没 1918） | CC0 | 7.429 | MIDI |
 | os_brahms_johannes_lc8702982 | 6 Magdalena | Brahms, Johannes（没 1897） | CC0 | 7.428 | MIDI |
+| os_chaminade_c_cile_lc5001810 | Fleur jetée | Chaminade, Cécile（没 1944） | CC0 | 7.423 | MIDI |
 | os_boulanger_lili_lc5901950 | 12 Je garde une médaille d’elle | Boulanger, Lili（没 1918） | CC0 | 7.42 | MIDI |
 | mooret_lrose | The Last Rose of Summer | Thomas Moore（没 1833） | PD | 7.409 | MIDI |
 | os_brahms_johannes_lc5705502 | 6 Vergangen ist mir Glück und Heil | Brahms, Johannes（没 1897） | CC0 | 7.407 | MIDI |
 | os_brahms_johannes_lc5069022 | 1 Der Kuss | Brahms, Johannes（没 1897） | CC0 | 7.405 | MIDI |
+| os_butterworth_george_lc6214844 | 2 When I was one and twenty | Butterworth, George（没 1916） | CC0 | 7.405 | MIDI |
 | bachjs_nun_komm_28 | 28. Nun komm, der Heiden Heiland. | arr. and harm. J.S. Bach（没 1750） | PD | 7.404 | MIDI |
 | os_bridge_frank_lc6322601 | So Perverse, H.61 | Bridge, Frank（没 1941） | CC0 | 7.404 | MIDI |
+| os_chaminade_c_cile_lc6261036 | Amertume | Chaminade, Cécile（没 1944） | CC0 | 7.404 | MIDI |
+| os_chaminade_c_cile_lc5000363 | Sur la plage | Chaminade, Cécile（没 1944） | CC0 | 7.397 | MIDI |
 | os_bridge_frank_lc6478017 | The Last Invocation, H.136 | Bridge, Frank（没 1941） | CC0 | 7.396 | MIDI |
 | woo59_fur_elise | エリーゼのために（Für Elise）（WoO 59） | Ludwig van Beethoven（没 1827） | PD | 7.395 | MIDI |
 | os_brahms_johannes_lc5098709 | 5 Schwermut | Brahms, Johannes（没 1897） | CC0 | 7.395 | MIDI |
@@ -238,19 +290,23 @@
 | os_brahms_johannes_lc5726490 | 5 Trennung | Brahms, Johannes（没 1897） | CC0 | 7.344 | MIDI |
 | os_boulton_harold_lc6405594 | 06 Robin Sly | Boulton, Harold（没 1935） | CC0 | 7.34 | MIDI |
 | tourjeele_wellesly | Wellesley | Lizzie E. Tourjee, (1858-1913), 1878（没 1913） | PD | 7.337 | MIDI |
+| os_butterworth_george_lc6378337 | 2 Oh Fair Enough are Sky and Plain | Butterworth, George（没 1916） | CC0 | 7.336 | MIDI |
 | blisspp_villeduh | Ville de Havre | Philip Paul Bliss (1838-1876), 1876（没 1876） | PD | 7.33 | MIDI |
 | os_brahms_johannes_lc6687153 | 4 Wenn ich mit Menschen- und mit Engelzungen redete | Brahms, Johannes（没 1897） | CC0 | 7.321 | MIDI |
 | dickinsoncj_agape | Agape | Charles J. Dickinson（没 1883） | PD | 7.316 | MIDI |
 | doanewh_to_god_be_the_glory | To God Be the Glory | William Howard Doane (1832-1915), 1875（没 1915） | PD | 7.314 | MIDI |
 | os_brahms_johannes_lc5667944 | 2 An ein Veilchen | Brahms, Johannes（没 1897） | CC0 | 7.313 | MIDI |
+| os_butterworth_george_lc6379527 | 4 On the Idle Hill of Summer | Butterworth, George（没 1916） | CC0 | 7.313 | MIDI |
 | smartht_regent_square | Regent Square | Henry Thomas Smart (1813-1879), 1867（没 1879） | PD | 7.307 | MIDI |
 | scottchf_openeyes | Open My Eyes | Clara H. Fiske Scott (1841-1897), 1895（没 1897） | PD | 7.304 | MIDI |
+| os_chausson_ernest_lc5077645 | 1 Nanny | Chausson, Ernest（没 1899） | CC0 | 7.304 | MIDI |
 | mozartwa_aveverumm | Ave, verum corpus | Wolfgang Amadeus Mozart (1756–1791), 1791（没 1791） | CC-BY | 7.302 | MIDI |
 | masonl_boylston | Boylston | Lowell Mason (1792-1872), 1832（没 1872） | PD | 7.297 | MIDI |
 | rootgf_chair | The Vacant Chair | Geo. F. Root（没 1895） | PD | 7.288 | MIDI |
 | os_barnby_joseph_lc6478624 | The Beggar Maid | Barnby, Joseph（没 1896） | CC0 | 7.288 | MIDI |
 | os_boulanger_lili_lc5983850 | Attente | Boulanger, Lili（没 1918） | CC0 | 7.281 | MIDI |
 | kocherc_dix | Dix | Conrad Kocher (1786-1872), 1838（没 1872） | PD | 7.276 | MIDI |
+| os_cellier_alfred_lc6480111 | Oh! Woman, Sweet Woman | Cellier, Alfred（没 1891） | CC0 | 7.275 | MIDI |
 | peaceal_st_margaret_peace | St. Margaret | Albert Lister Peace (1844-1912), 1884（没 1912） | PD | 7.273 | MIDI |
 | os_bizet_georges_lc6877530 | 02 Le matin | Bizet, Georges（没 1875） | CC0 | 7.271 | MIDI |
 | lutherm_ein_feste_burg | Ein' Feste Burg | Martin Luther (1483-1546), ca. 1529（没 1546） | PD | 7.269 | MIDI |
@@ -283,6 +339,7 @@
 | spohrl_daslied | Das Lied | Ludwig Spohr（没 1859） | CC-BY | 7.149 | MIDI |
 | weckmannm_mwfan | Fantasia d moll | Matthias Weckmann（没 1674） | PD | 7.145 | MIDI |
 | behrf_in_may_piano | In May | Franz Behr（没 1898） | PD | 7.141 | MIDI |
+| os_chaminade_c_cile_lc5000341 | Ritournelle | Chaminade, Cécile（没 1944） | CC0 | 7.139 | MIDI |
 | anonymous_ellacombe | Ellacombe | Anonymous; Gesangbuch der H. W. K. Hofkapelle, 1784; arr. William Henry Monk (1823-1889), 1868（没 1889） | PD | 7.138 | MIDI |
 | wittcf_stuttgart | Stuttgart | Christian Friedrich Witt（没 1716） | PD | 7.136 | MIDI |
 | wadejf_adeste_fideles | Adeste Fideles | John Francis Wade (1711-1786), circa 1743（没 1786） | PD | 7.131 | MIDI |
@@ -301,9 +358,11 @@
 | titelouzej_ave_maris_stella_3e_verset | Ave Maris Stella | Jean Titelouze（没 1633） | PD | 7.082 | MIDI |
 | os_beach_amy_lc6564767 | 2 Take, O Take those Lips Away | Beach, Amy（没 1944） | CC0 | 7.077 | MIDI |
 | masonl_olivet_mason | Olivet (Mason) | Lowell Mason (1792-1872), 1830（没 1872） | PD | 7.075 | MIDI |
+| os_chaminade_c_cile_lc4999304 | Amour d’automne | Chaminade, Cécile（没 1944） | CC0 | 7.073 | MIDI |
 | anonymous_es_ist_ein_ros | Es ist ein' Ros | Anonymous; 16th Century German arr. Michael Praetorius（没 1621） | PD | 7.068 | MIDI |
 | dykesjb_st_agnes | St. Agnes | John Bacchus Dykes (1823-1876), 1866（没 1876） | PD | 7.06 | MIDI |
 | traditional_tryggare_kan_ingen_vara | Tryggare Kan Ingen Vara | Traditional; arr. O. Ahnfelt（没 1882） | PD | 7.06 | MIDI |
+| os_chaminade_c_cile_lc6260946 | L’allée d’émeraude et d’or | Chaminade, Cécile（没 1944） | CC0 | 7.06 | MIDI |
 | knapppp_blessed_assurance | Blessed Assurance | Phoebe P. Knapp（没 1908） | PD | 7.059 | MIDI |
 | masonl_nmgtt | Nearer My God to Thee | Lowell Mason（没 1872） | PD | 7.058 | MIDI |
 | grignynd_grigny_fugue_a_5 | Fugue à 5 | Nicolas de Grigny（没 1703） | PD | 7.055 | MIDI |
@@ -341,6 +400,7 @@
 | milanl_milan_pavan2 | Pavan 2 | Luis Milan（没 1561） | PD | 6.75 | MIDI |
 | muellerw_abschied | Abschied von der Heimat | Wenzel Müller (1767–1835), 1828（没 1835） | CC-BY | 6.747 | MIDI |
 | lowryr_hanson_place | Hanson Place | Robert Lowry (1826-1899), 1864（没 1899） | PD | 6.745 | MIDI |
+| os_butterworth_george_lc6214846 | 4 Think no more, lad | Butterworth, George（没 1916） | CC0 | 6.716 | MIDI |
 | sherwinwf_bread_of_life | Bread of Life | William F. Sherwin (1826-1888),1877（没 1888） | PD | 6.706 | MIDI |
 | silcherf_inderferne | In der Ferne | Friedrich Silcher (1789–1860), 1855（没 1860） | CC-BY | 6.699 | MIDI |
 | schreckg_wernurdenliebengott2 | Wer nur den lieben Gott läßt walten | Georg Neumark (1621–1681), 1657（没 1681） | CC-BY | 6.697 | MIDI |
