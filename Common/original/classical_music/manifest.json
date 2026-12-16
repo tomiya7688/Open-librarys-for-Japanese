@@ -75,6 +75,70 @@
       "aesthetics_mean": 7.929
     },
     {
+      "id": "os_chausson_ernest_lc5057844",
+      "title": "2 Serre d’ennui",
+      "opus": "",
+      "composer": "Chausson, Ernest",
+      "composer_death_year": 1899,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Chausson%2C_Ernest/Serres_chaudes%2C_Op.24/2_Serre_d%E2%80%99ennui/lc5057844.mscx",
+        "sha256": "8bfa0a9efa1ad171157672a18722604f5e347e1b880e33537c9f70361e454f0b",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Chausson,_Ernest",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
+        ]
+      },
+      "output": {
+        "midi": "os_chausson_ernest_lc5057844/os_chausson_ernest_lc5057844.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-16",
+      "aesthetics": {
+        "CE": 7.465,
+        "CU": 8.031,
+        "PC": 3.433,
+        "PQ": 8.241,
+        "segments": 2
+      },
+      "aesthetics_mean": 7.912
+    },
+    {
+      "id": "os_chausson_ernest_lc5920728",
+      "title": "5 Sérénade italienne",
+      "opus": "",
+      "composer": "Chausson, Ernest",
+      "composer_death_year": 1899,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Chausson%2C_Ernest/7_M%C3%A9lodies%2C_Op.2/5_S%C3%A9r%C3%A9nade_italienne/lc5920728.mscx",
+        "sha256": "f4dcc8020ca60977439f3a9ac5aef3516d8d46b00ed348dfcbcd25c6ac60e1b1",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Chausson,_Ernest",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
+        ]
+      },
+      "output": {
+        "midi": "os_chausson_ernest_lc5920728/os_chausson_ernest_lc5920728.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-16",
+      "aesthetics": {
+        "CE": 7.301,
+        "CU": 8.081,
+        "PC": 3.388,
+        "PQ": 8.307,
+        "segments": 2
+      },
+      "aesthetics_mean": 7.896
+    },
+    {
       "id": "os_brahms_johannes_lc5071644",
       "title": "5 Die Liebende schreibt",
       "opus": "",
@@ -303,6 +367,38 @@
         "segments": 2
       },
       "aesthetics_mean": 7.845
+    },
+    {
+      "id": "os_cornelius_peter_lc7006856",
+      "title": "1 Christbaum",
+      "opus": "",
+      "composer": "Cornelius, Peter",
+      "composer_death_year": 1874,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Cornelius%2C_Peter/Weihnachtslieder%2C_Op.8/1_Christbaum/lc7006856.mscx",
+        "sha256": "0e034c9a652e0fb6470786a9f738c5214bf797ff8bc29b4f75d8d5f01fbbc4f4",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Cornelius,_Peter",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
+        ]
+      },
+      "output": {
+        "midi": "os_cornelius_peter_lc7006856/os_cornelius_peter_lc7006856.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-16",
+      "aesthetics": {
+        "CE": 7.354,
+        "CU": 7.965,
+        "PC": 3.626,
+        "PQ": 8.211,
+        "segments": 2
+      },
+      "aesthetics_mean": 7.843
     },
     {
       "id": "os_boulanger_lili_lc5854283",
@@ -658,6 +754,38 @@
       "aesthetics_mean": 7.82
     },
     {
+      "id": "os_cornelius_peter_lc5062158",
+      "title": "2 Wie lieb ich dich hab",
+      "opus": "",
+      "composer": "Cornelius, Peter",
+      "composer_death_year": 1874,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Cornelius%2C_Peter/An_Bertha%2C_Op.15/2_Wie_lieb_ich_dich_hab/lc5062158.mscx",
+        "sha256": "b5ad95d35291e2d683c2a8ffc23b4520edb20aa6b1c2fe9f3f31d0c1344e7f63",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Cornelius,_Peter",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
+        ]
+      },
+      "output": {
+        "midi": "os_cornelius_peter_lc5062158/os_cornelius_peter_lc5062158.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-16",
+      "aesthetics": {
+        "CE": 7.177,
+        "CU": 8.012,
+        "PC": 3.047,
+        "PQ": 8.268,
+        "segments": 2
+      },
+      "aesthetics_mean": 7.819
+    },
+    {
       "id": "os_bianchi_lacy_jane_lc6592481",
       "title": "Helen",
       "opus": "",
@@ -718,6 +846,38 @@
         "PC": 3.163,
         "PQ": 8.236,
         "segments": 3
+      },
+      "aesthetics_mean": 7.815
+    },
+    {
+      "id": "os_cornelius_peter_lc7018964",
+      "title": "4 Simeon",
+      "opus": "",
+      "composer": "Cornelius, Peter",
+      "composer_death_year": 1874,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Cornelius%2C_Peter/Weihnachtslieder%2C_Op.8/4_Simeon/lc7018964.mscx",
+        "sha256": "6d2a91704ca3d70020e2313874bffecdbf32caadda15cc64264e0bf730c624e6",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Cornelius,_Peter",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
+        ]
+      },
+      "output": {
+        "midi": "os_cornelius_peter_lc7018964/os_cornelius_peter_lc7018964.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-16",
+      "aesthetics": {
+        "CE": 7.327,
+        "CU": 7.924,
+        "PC": 3.892,
+        "PQ": 8.193,
+        "segments": 2
       },
       "aesthetics_mean": 7.815
     },
@@ -976,6 +1136,38 @@
         "segments": 3
       },
       "aesthetics_mean": 7.802
+    },
+    {
+      "id": "os_cornelius_peter_lc7006959",
+      "title": "2a Die Hirten",
+      "opus": "",
+      "composer": "Cornelius, Peter",
+      "composer_death_year": 1874,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Cornelius%2C_Peter/Weihnachtslieder%2C_Op.8/2a_Die_Hirten/lc7006959.mscx",
+        "sha256": "fddbea6827c01f455380f53aecabb9caf809c6571584c741be03956318c771a0",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Cornelius,_Peter",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
+        ]
+      },
+      "output": {
+        "midi": "os_cornelius_peter_lc7006959/os_cornelius_peter_lc7006959.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-16",
+      "aesthetics": {
+        "CE": 7.199,
+        "CU": 7.975,
+        "PC": 2.884,
+        "PQ": 8.208,
+        "segments": 3
+      },
+      "aesthetics_mean": 7.794
     },
     {
       "id": "speerd_sonata_speer",
@@ -1456,6 +1648,38 @@
         "PC": 3.19,
         "PQ": 8.164,
         "segments": 2
+      },
+      "aesthetics_mean": 7.768
+    },
+    {
+      "id": "os_cornelius_peter_lc7011202",
+      "title": "3a Die Könige",
+      "opus": "",
+      "composer": "Cornelius, Peter",
+      "composer_death_year": 1874,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Cornelius%2C_Peter/Weihnachtslieder%2C_Op.8/3a_Die_K%C3%B6nige/lc7011202.mscx",
+        "sha256": "ad5bd9f4ee63be0f704214f2b42f580bf407c68d7641e1c6e1967b7765dda871",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Cornelius,_Peter",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
+        ]
+      },
+      "output": {
+        "midi": "os_cornelius_peter_lc7011202/os_cornelius_peter_lc7011202.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-16",
+      "aesthetics": {
+        "CE": 7.216,
+        "CU": 7.904,
+        "PC": 3.296,
+        "PQ": 8.185,
+        "segments": 3
       },
       "aesthetics_mean": 7.768
     },
@@ -2043,6 +2267,38 @@
       "aesthetics_mean": 7.746
     },
     {
+      "id": "os_cornelius_peter_lc7019290",
+      "title": "6 Christkind",
+      "opus": "",
+      "composer": "Cornelius, Peter",
+      "composer_death_year": 1874,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Cornelius%2C_Peter/Weihnachtslieder%2C_Op.8/6_Christkind/lc7019290.mscx",
+        "sha256": "e034645f0d0343c61a6fc5c85a8aceb06ff794f0333b0c879aff5255203bb59d",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Cornelius,_Peter",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
+        ]
+      },
+      "output": {
+        "midi": "os_cornelius_peter_lc7019290/os_cornelius_peter_lc7019290.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-16",
+      "aesthetics": {
+        "CE": 7.222,
+        "CU": 7.829,
+        "PC": 3.387,
+        "PQ": 8.182,
+        "segments": 2
+      },
+      "aesthetics_mean": 7.744
+    },
+    {
       "id": "os_brahms_johannes_lc5069048",
       "title": "4 Der Strom, der neben mir verrauschte",
       "opus": "",
@@ -2073,6 +2329,38 @@
         "segments": 2
       },
       "aesthetics_mean": 7.742
+    },
+    {
+      "id": "os_cornelius_peter_lc5062136",
+      "title": "1 In Lust und Schmerzen",
+      "opus": "",
+      "composer": "Cornelius, Peter",
+      "composer_death_year": 1874,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Cornelius%2C_Peter/Liebeslieder%2C_Op.4/1_In_Lust_und_Schmerzen/lc5062136.mscx",
+        "sha256": "ee290693d1c02bac86dd94aadb258029c28ecb2629f6d9b8f4da96f2373d3f93",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Cornelius,_Peter",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
+        ]
+      },
+      "output": {
+        "midi": "os_cornelius_peter_lc5062136/os_cornelius_peter_lc5062136.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-16",
+      "aesthetics": {
+        "CE": 7.096,
+        "CU": 7.924,
+        "PC": 4.138,
+        "PQ": 8.19,
+        "segments": 3
+      },
+      "aesthetics_mean": 7.737
     },
     {
       "id": "os_brahms_johannes_lc5652250",
@@ -2171,6 +2459,38 @@
       "aesthetics_mean": 7.734
     },
     {
+      "id": "os_cornelius_peter_lc7019213",
+      "title": "5 Christus der Kinderfreund",
+      "opus": "",
+      "composer": "Cornelius, Peter",
+      "composer_death_year": 1874,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Cornelius%2C_Peter/Weihnachtslieder%2C_Op.8/5_Christus_der_Kinderfreund/lc7019213.mscx",
+        "sha256": "2f85529c4e722844756c63735087aaf565ffdd84cca7aa74233e83056e6a3a7f",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Cornelius,_Peter",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
+        ]
+      },
+      "output": {
+        "midi": "os_cornelius_peter_lc7019213/os_cornelius_peter_lc7019213.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-16",
+      "aesthetics": {
+        "CE": 7.136,
+        "CU": 7.888,
+        "PC": 2.895,
+        "PQ": 8.176,
+        "segments": 2
+      },
+      "aesthetics_mean": 7.733
+    },
+    {
       "id": "os_bizet_georges_lc6895220",
       "title": "07 Vous ne priez pas",
       "opus": "",
@@ -2230,6 +2550,38 @@
         "CU": 7.921,
         "PC": 3.445,
         "PQ": 8.183,
+        "segments": 2
+      },
+      "aesthetics_mean": 7.73
+    },
+    {
+      "id": "os_cornelius_peter_lc5062156",
+      "title": "1 Sei mein!",
+      "opus": "",
+      "composer": "Cornelius, Peter",
+      "composer_death_year": 1874,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Cornelius%2C_Peter/An_Bertha%2C_Op.15/1_Sei_mein%21/lc5062156.mscx",
+        "sha256": "7fa53658cecc4b47019314a621b75c91e08e62497a0e8cec65fa9746d3b9a85c",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Cornelius,_Peter",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
+        ]
+      },
+      "output": {
+        "midi": "os_cornelius_peter_lc5062156/os_cornelius_peter_lc5062156.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-16",
+      "aesthetics": {
+        "CE": 7.18,
+        "CU": 7.852,
+        "PC": 3.226,
+        "PQ": 8.158,
         "segments": 2
       },
       "aesthetics_mean": 7.73
@@ -2295,6 +2647,38 @@
         "PC": 3.81,
         "PQ": 8.169,
         "segments": 3
+      },
+      "aesthetics_mean": 7.728
+    },
+    {
+      "id": "os_cornelius_peter_lc5062159",
+      "title": "3 In der Ferne",
+      "opus": "",
+      "composer": "Cornelius, Peter",
+      "composer_death_year": 1874,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Cornelius%2C_Peter/An_Bertha%2C_Op.15/3_In_der_Ferne/lc5062159.mscx",
+        "sha256": "60ba82771b91edbc57aa9f97c46aaef8f0bf1720060ea514ac94d32db6955cd0",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Cornelius,_Peter",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
+        ]
+      },
+      "output": {
+        "midi": "os_cornelius_peter_lc5062159/os_cornelius_peter_lc5062159.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-16",
+      "aesthetics": {
+        "CE": 7.202,
+        "CU": 7.856,
+        "PC": 3.393,
+        "PQ": 8.125,
+        "segments": 2
       },
       "aesthetics_mean": 7.728
     },
@@ -2395,6 +2779,38 @@
       "aesthetics_mean": 7.722
     },
     {
+      "id": "os_cornelius_peter_lc5043613",
+      "title": "5 Treue",
+      "opus": "",
+      "composer": "Cornelius, Peter",
+      "composer_death_year": 1874,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Cornelius%2C_Peter/Trauer_und_Trost%2C_Op.3/5_Treue/lc5043613.mscx",
+        "sha256": "e06cc7d7a56ef9fd1b57321800ed88120505e794ce12b763a9ddcee080143d7b",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Cornelius,_Peter",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
+        ]
+      },
+      "output": {
+        "midi": "os_cornelius_peter_lc5043613/os_cornelius_peter_lc5043613.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-16",
+      "aesthetics": {
+        "CE": 7.187,
+        "CU": 7.859,
+        "PC": 3.642,
+        "PQ": 8.119,
+        "segments": 1
+      },
+      "aesthetics_mean": 7.722
+    },
+    {
       "id": "os_brahms_johannes_lc5058636",
       "title": "7 Mein wundes Herz",
       "opus": "",
@@ -2423,6 +2839,38 @@
         "PC": 3.49,
         "PQ": 8.21,
         "segments": 2
+      },
+      "aesthetics_mean": 7.72
+    },
+    {
+      "id": "os_cowen_frederic_hymen_lc6484163",
+      "title": "Past and Future",
+      "opus": "",
+      "composer": "Cowen, Frederic Hymen",
+      "composer_death_year": 1935,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Cowen%2C_Frederic_Hymen/_/Past_and_Future/lc6484163.mscx",
+        "sha256": "73df8a2e17dfba2b112d8523712bf43996e233cc6c5438eec7d80077117ff93b",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Cowen,_Frederic_Hymen",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
+        ]
+      },
+      "output": {
+        "midi": "os_cowen_frederic_hymen_lc6484163/os_cowen_frederic_hymen_lc6484163.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-16",
+      "aesthetics": {
+        "CE": 7.15,
+        "CU": 7.85,
+        "PC": 3.055,
+        "PQ": 8.159,
+        "segments": 3
       },
       "aesthetics_mean": 7.72
     },
@@ -2689,6 +3137,38 @@
         "PC": 2.873,
         "PQ": 8.144,
         "segments": 1
+      },
+      "aesthetics_mean": 7.703
+    },
+    {
+      "id": "os_chausson_ernest_lc5057851",
+      "title": "4 Fauves las",
+      "opus": "",
+      "composer": "Chausson, Ernest",
+      "composer_death_year": 1899,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Chausson%2C_Ernest/Serres_chaudes%2C_Op.24/4_Fauves_las/lc5057851.mscx",
+        "sha256": "59ef2e17c6ced49a91bb288a920d3517a1b9ce64a06ca9004dd2777e90edcb6b",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Chausson,_Ernest",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
+        ]
+      },
+      "output": {
+        "midi": "os_chausson_ernest_lc5057851/os_chausson_ernest_lc5057851.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-16",
+      "aesthetics": {
+        "CE": 6.964,
+        "CU": 7.934,
+        "PC": 3.584,
+        "PQ": 8.212,
+        "segments": 2
       },
       "aesthetics_mean": 7.703
     },
@@ -3430,6 +3910,38 @@
       "aesthetics_mean": 7.677
     },
     {
+      "id": "os_coleridge_taylor_samuel_lc6232117",
+      "title": "Oh, the Summer",
+      "opus": "",
+      "composer": "Coleridge-Taylor, Samuel",
+      "composer_death_year": 1912,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Coleridge-Taylor%2C_Samuel/_/Oh%2C_the_Summer/lc6232117.mscx",
+        "sha256": "c2f645500ebcbd4f8b15019e456b458be0b5ffff07ee9fab7dd9a2e583170910",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Coleridge-Taylor,_Samuel",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
+        ]
+      },
+      "output": {
+        "midi": "os_coleridge_taylor_samuel_lc6232117/os_coleridge_taylor_samuel_lc6232117.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-16",
+      "aesthetics": {
+        "CE": 7.067,
+        "CU": 7.815,
+        "PC": 3.259,
+        "PQ": 8.148,
+        "segments": 3
+      },
+      "aesthetics_mean": 7.677
+    },
+    {
       "id": "os_beach_amy_lc6245972",
       "title": "2 Wir drei",
       "opus": "",
@@ -3782,6 +4294,38 @@
       "aesthetics_mean": 7.666
     },
     {
+      "id": "os_cornelius_peter_lc5051346",
+      "title": "1 Botschaft",
+      "opus": "",
+      "composer": "Cornelius, Peter",
+      "composer_death_year": 1874,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Cornelius%2C_Peter/6_Lieder%2C_Op.5/1_Botschaft/lc5051346.mscx",
+        "sha256": "e86115a409e89e81889e4e657b367527559987079a8aef582a054546a348595c",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Cornelius,_Peter",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
+        ]
+      },
+      "output": {
+        "midi": "os_cornelius_peter_lc5051346/os_cornelius_peter_lc5051346.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-16",
+      "aesthetics": {
+        "CE": 7.065,
+        "CU": 7.81,
+        "PC": 3.467,
+        "PQ": 8.122,
+        "segments": 2
+      },
+      "aesthetics_mean": 7.666
+    },
+    {
       "id": "os_beethoven_ludwig_van_lc5125008",
       "title": "6 Busslied",
       "opus": "",
@@ -3842,6 +4386,38 @@
         "PC": 3.018,
         "PQ": 8.219,
         "segments": 3
+      },
+      "aesthetics_mean": 7.662
+    },
+    {
+      "id": "os_coleridge_taylor_samuel_lc6189616",
+      "title": "6 Too late for love",
+      "opus": "",
+      "composer": "Coleridge-Taylor, Samuel",
+      "composer_death_year": 1912,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Coleridge-Taylor%2C_Samuel/6_Sorrow_Songs%2C_Op.57/6_Too_late_for_love/lc6189616.mscx",
+        "sha256": "06a0819b695f19852898555209e3ba3f81369f93fcdb10271f062d0dfc77ab0f",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Coleridge-Taylor,_Samuel",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
+        ]
+      },
+      "output": {
+        "midi": "os_coleridge_taylor_samuel_lc6189616/os_coleridge_taylor_samuel_lc6189616.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-16",
+      "aesthetics": {
+        "CE": 7.111,
+        "CU": 7.775,
+        "PC": 3.456,
+        "PQ": 8.1,
+        "segments": 4
       },
       "aesthetics_mean": 7.662
     },
@@ -3908,6 +4484,38 @@
         "segments": 4
       },
       "aesthetics_mean": 7.657
+    },
+    {
+      "id": "os_cornelius_peter_lc5124429",
+      "title": "6 Denkst du an mich",
+      "opus": "",
+      "composer": "Cornelius, Peter",
+      "composer_death_year": 1874,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Cornelius%2C_Peter/6_Lieder%2C_Op.1/6_Denkst_du_an_mich/lc5124429.mscx",
+        "sha256": "e74e4befe7b2a03e28f3b0d1f89e68abec9d3f82801b09faee9076bc8b5396e0",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Cornelius,_Peter",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
+        ]
+      },
+      "output": {
+        "midi": "os_cornelius_peter_lc5124429/os_cornelius_peter_lc5124429.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-16",
+      "aesthetics": {
+        "CE": 6.868,
+        "CU": 7.921,
+        "PC": 3.051,
+        "PQ": 8.18,
+        "segments": 1
+      },
+      "aesthetics_mean": 7.656
     },
     {
       "id": "os_bizet_georges_lc5079512",
@@ -4134,6 +4742,38 @@
       "aesthetics_mean": 7.646
     },
     {
+      "id": "os_chausson_ernest_lc5077651",
+      "title": "2 Le Charme",
+      "opus": "",
+      "composer": "Chausson, Ernest",
+      "composer_death_year": 1899,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Chausson%2C_Ernest/7_M%C3%A9lodies%2C_Op.2/2_Le_Charme/lc5077651.mscx",
+        "sha256": "4691374ead917c8f18a814bd60c3b3a0001ab7b5e993c84ca4178afb223d9df7",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Chausson,_Ernest",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
+        ]
+      },
+      "output": {
+        "midi": "os_chausson_ernest_lc5077651/os_chausson_ernest_lc5077651.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-16",
+      "aesthetics": {
+        "CE": 7.033,
+        "CU": 7.752,
+        "PC": 2.727,
+        "PQ": 8.153,
+        "segments": 2
+      },
+      "aesthetics_mean": 7.646
+    },
+    {
       "id": "os_boulanger_lili_lc5861752",
       "title": "06 Si tout ceci n’est qu’un pauvre rêve",
       "opus": "",
@@ -4198,6 +4838,70 @@
       "aesthetics_mean": 7.644
     },
     {
+      "id": "os_chausson_ernest_lc5057840",
+      "title": "1 Serre chaude",
+      "opus": "",
+      "composer": "Chausson, Ernest",
+      "composer_death_year": 1899,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Chausson%2C_Ernest/Serres_chaudes%2C_Op.24/1_Serre_chaude/lc5057840.mscx",
+        "sha256": "a24e4db5c75246fea2d6edce9c9112b4c4ed126195d686b6adcec8f0b290ebce",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Chausson,_Ernest",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
+        ]
+      },
+      "output": {
+        "midi": "os_chausson_ernest_lc5057840/os_chausson_ernest_lc5057840.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-16",
+      "aesthetics": {
+        "CE": 6.832,
+        "CU": 7.902,
+        "PC": 3.401,
+        "PQ": 8.194,
+        "segments": 3
+      },
+      "aesthetics_mean": 7.643
+    },
+    {
+      "id": "os_cornelius_peter_lc5045654",
+      "title": "3 Ein Ton",
+      "opus": "",
+      "composer": "Cornelius, Peter",
+      "composer_death_year": 1874,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Cornelius%2C_Peter/Trauer_und_Trost%2C_Op.3/3_Ein_Ton/lc5045654.mscx",
+        "sha256": "0114e31bc7859d0d7b9f6d015a50a0e42aedd59a8425fdef018f97a11025a9e0",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Cornelius,_Peter",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
+        ]
+      },
+      "output": {
+        "midi": "os_cornelius_peter_lc5045654/os_cornelius_peter_lc5045654.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-16",
+      "aesthetics": {
+        "CE": 6.711,
+        "CU": 7.969,
+        "PC": 2.504,
+        "PQ": 8.246,
+        "segments": 2
+      },
+      "aesthetics_mean": 7.642
+    },
+    {
       "id": "os_brahms_johannes_lc5729860",
       "title": "8 Sehnsucht",
       "opus": "",
@@ -4228,6 +4932,38 @@
         "segments": 1
       },
       "aesthetics_mean": 7.641
+    },
+    {
+      "id": "os_chausson_ernest_lc5057849",
+      "title": "5 Oraison",
+      "opus": "",
+      "composer": "Chausson, Ernest",
+      "composer_death_year": 1899,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Chausson%2C_Ernest/Serres_chaudes%2C_Op.24/5_Oraison/lc5057849.mscx",
+        "sha256": "c667a53db9dfafefffba8f781eea4241d6219a71fd89df96b4496d872802347e",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Chausson,_Ernest",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
+        ]
+      },
+      "output": {
+        "midi": "os_chausson_ernest_lc5057849/os_chausson_ernest_lc5057849.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-16",
+      "aesthetics": {
+        "CE": 7.027,
+        "CU": 7.752,
+        "PC": 3.139,
+        "PQ": 8.138,
+        "segments": 2
+      },
+      "aesthetics_mean": 7.639
     },
     {
       "id": "os_chabrier_emmanuel_lc6497657",
@@ -4454,6 +5190,38 @@
       "aesthetics_mean": 7.626
     },
     {
+      "id": "os_cornelius_peter_lc5051359",
+      "title": "6 Auftrag",
+      "opus": "",
+      "composer": "Cornelius, Peter",
+      "composer_death_year": 1874,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Cornelius%2C_Peter/6_Lieder%2C_Op.5/6_Auftrag/lc5051359.mscx",
+        "sha256": "38307edbabce983da8ce97c81abc0be923fbcb844a0e9051fcb2e1a4e17a4cf1",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Cornelius,_Peter",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
+        ]
+      },
+      "output": {
+        "midi": "os_cornelius_peter_lc5051359/os_cornelius_peter_lc5051359.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-16",
+      "aesthetics": {
+        "CE": 7.017,
+        "CU": 7.762,
+        "PC": 3.116,
+        "PQ": 8.098,
+        "segments": 2
+      },
+      "aesthetics_mean": 7.626
+    },
+    {
       "id": "os_brahms_johannes_lc5153813",
       "title": "1 Von ewiger Liebe",
       "opus": "",
@@ -4646,6 +5414,70 @@
       "aesthetics_mean": 7.623
     },
     {
+      "id": "os_chausson_ernest_lc5077780",
+      "title": "7 Le Colibri",
+      "opus": "",
+      "composer": "Chausson, Ernest",
+      "composer_death_year": 1899,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Chausson%2C_Ernest/7_M%C3%A9lodies%2C_Op.2/7_Le_Colibri/lc5077780.mscx",
+        "sha256": "022a7f2a7330ffffff79f87b2cb2207f20af9732da1287654c1611ad9f609d45",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Chausson,_Ernest",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
+        ]
+      },
+      "output": {
+        "midi": "os_chausson_ernest_lc5077780/os_chausson_ernest_lc5077780.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-16",
+      "aesthetics": {
+        "CE": 7.0,
+        "CU": 7.772,
+        "PC": 2.821,
+        "PQ": 8.098,
+        "segments": 3
+      },
+      "aesthetics_mean": 7.623
+    },
+    {
+      "id": "os_cornelius_peter_lc5051349",
+      "title": "2 Auf ein schlummerndes Kind",
+      "opus": "",
+      "composer": "Cornelius, Peter",
+      "composer_death_year": 1874,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Cornelius%2C_Peter/6_Lieder%2C_Op.5/2_Auf_ein_schlummerndes_Kind/lc5051349.mscx",
+        "sha256": "698702334b72b21763669d9d3c5b17e540abed49414c58d974d13d776ca19d27",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Cornelius,_Peter",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
+        ]
+      },
+      "output": {
+        "midi": "os_cornelius_peter_lc5051349/os_cornelius_peter_lc5051349.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-16",
+      "aesthetics": {
+        "CE": 7.016,
+        "CU": 7.77,
+        "PC": 3.015,
+        "PQ": 8.079,
+        "segments": 3
+      },
+      "aesthetics_mean": 7.622
+    },
+    {
       "id": "os_brahms_johannes_lc5084888",
       "title": "1 Die Kränze",
       "opus": "",
@@ -4802,6 +5634,38 @@
         "PC": 3.411,
         "PQ": 8.119,
         "segments": 2
+      },
+      "aesthetics_mean": 7.617
+    },
+    {
+      "id": "os_cornelius_peter_lc7011252",
+      "title": "3b Die Könige",
+      "opus": "",
+      "composer": "Cornelius, Peter",
+      "composer_death_year": 1874,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Cornelius%2C_Peter/Weihnachtslieder%2C_Op.8/3b_Die_K%C3%B6nige/lc7011252.mscx",
+        "sha256": "663a844912de95ef30fa41f5f707968c531ef1b18f6eedc957ed3646b0b3ae3b",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Cornelius,_Peter",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
+        ]
+      },
+      "output": {
+        "midi": "os_cornelius_peter_lc7011252/os_cornelius_peter_lc7011252.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-16",
+      "aesthetics": {
+        "CE": 6.918,
+        "CU": 7.774,
+        "PC": 2.766,
+        "PQ": 8.159,
+        "segments": 3
       },
       "aesthetics_mean": 7.617
     },
@@ -5557,6 +6421,102 @@
       "aesthetics_mean": 7.592
     },
     {
+      "id": "os_chausson_ernest_lc5057847",
+      "title": "3 Lassitude",
+      "opus": "",
+      "composer": "Chausson, Ernest",
+      "composer_death_year": 1899,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Chausson%2C_Ernest/Serres_chaudes%2C_Op.24/3_Lassitude/lc5057847.mscx",
+        "sha256": "9d1a751c09112097446254f926633aa97956706d5aba86507edd49e9d5413284",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Chausson,_Ernest",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
+        ]
+      },
+      "output": {
+        "midi": "os_chausson_ernest_lc5057847/os_chausson_ernest_lc5057847.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-16",
+      "aesthetics": {
+        "CE": 6.955,
+        "CU": 7.704,
+        "PC": 2.98,
+        "PQ": 8.114,
+        "segments": 2
+      },
+      "aesthetics_mean": 7.591
+    },
+    {
+      "id": "os_coleridge_taylor_samuel_lc6189644",
+      "title": "2 When I am dead, my dearest",
+      "opus": "",
+      "composer": "Coleridge-Taylor, Samuel",
+      "composer_death_year": 1912,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Coleridge-Taylor%2C_Samuel/6_Sorrow_Songs%2C_Op.57/2_When_I_am_dead%2C_my_dearest/lc6189644.mscx",
+        "sha256": "2199304628892deb6466a360c74da5b22f66f0bcd9420c2a23f02db614ce14e4",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Coleridge-Taylor,_Samuel",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
+        ]
+      },
+      "output": {
+        "midi": "os_coleridge_taylor_samuel_lc6189644/os_coleridge_taylor_samuel_lc6189644.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-16",
+      "aesthetics": {
+        "CE": 6.924,
+        "CU": 7.751,
+        "PC": 2.727,
+        "PQ": 8.095,
+        "segments": 3
+      },
+      "aesthetics_mean": 7.59
+    },
+    {
+      "id": "os_cornelius_peter_lc5054946",
+      "title": "3 Wiegenlied",
+      "opus": "",
+      "composer": "Cornelius, Peter",
+      "composer_death_year": 1874,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Cornelius%2C_Peter/6_Lieder%2C_Op.1/3_Wiegenlied/lc5054946.mscx",
+        "sha256": "413befb96f9d246b36edd30b2dde596db9a6dacb78a3d5441529ca91f029ea61",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Cornelius,_Peter",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
+        ]
+      },
+      "output": {
+        "midi": "os_cornelius_peter_lc5054946/os_cornelius_peter_lc5054946.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-16",
+      "aesthetics": {
+        "CE": 6.63,
+        "CU": 7.952,
+        "PC": 2.367,
+        "PQ": 8.189,
+        "segments": 2
+      },
+      "aesthetics_mean": 7.59
+    },
+    {
       "id": "os_barnby_joseph_lc6479829",
       "title": "To England",
       "opus": "",
@@ -5811,6 +6771,70 @@
         "segments": 3
       },
       "aesthetics_mean": 7.581
+    },
+    {
+      "id": "os_cornelius_peter_lc5051357",
+      "title": "4 Ode",
+      "opus": "",
+      "composer": "Cornelius, Peter",
+      "composer_death_year": 1874,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Cornelius%2C_Peter/6_Lieder%2C_Op.5/4_Ode/lc5051357.mscx",
+        "sha256": "501ad7a728bfa8a1dcbbd6ebfb6a89e5b401bf49d957b87ae08ad93851f7e3a1",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Cornelius,_Peter",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
+        ]
+      },
+      "output": {
+        "midi": "os_cornelius_peter_lc5051357/os_cornelius_peter_lc5051357.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-16",
+      "aesthetics": {
+        "CE": 6.923,
+        "CU": 7.773,
+        "PC": 3.144,
+        "PQ": 8.046,
+        "segments": 2
+      },
+      "aesthetics_mean": 7.581
+    },
+    {
+      "id": "os_coleridge_taylor_samuel_lc6189622",
+      "title": "5 Unmindful of the Roses",
+      "opus": "",
+      "composer": "Coleridge-Taylor, Samuel",
+      "composer_death_year": 1912,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Coleridge-Taylor%2C_Samuel/6_Sorrow_Songs%2C_Op.57/5_Unmindful_of_the_Roses/lc6189622.mscx",
+        "sha256": "7aa6a28e00127e1e04160c24cce1bd61252ee8e08cd2daeb8a426acc54221934",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Coleridge-Taylor,_Samuel",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
+        ]
+      },
+      "output": {
+        "midi": "os_coleridge_taylor_samuel_lc6189622/os_coleridge_taylor_samuel_lc6189622.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-16",
+      "aesthetics": {
+        "CE": 6.989,
+        "CU": 7.695,
+        "PC": 3.215,
+        "PQ": 8.054,
+        "segments": 2
+      },
+      "aesthetics_mean": 7.579
     },
     {
       "id": "os_brahms_johannes_lc6686901",
@@ -6429,6 +7453,38 @@
       "aesthetics_mean": 7.559
     },
     {
+      "id": "os_cornelius_peter_lc5062139",
+      "title": "2 Komm, wir wandeln zusammen",
+      "opus": "",
+      "composer": "Cornelius, Peter",
+      "composer_death_year": 1874,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Cornelius%2C_Peter/Liebeslieder%2C_Op.4/2_Komm%2C_wir_wandeln_zusammen/lc5062139.mscx",
+        "sha256": "c51ae2c033dacb2d8c8ce0988fc3fbf327b91062fd675f2e721388a32e710441",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Cornelius,_Peter",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
+        ]
+      },
+      "output": {
+        "midi": "os_cornelius_peter_lc5062139/os_cornelius_peter_lc5062139.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-16",
+      "aesthetics": {
+        "CE": 6.705,
+        "CU": 7.816,
+        "PC": 2.598,
+        "PQ": 8.156,
+        "segments": 3
+      },
+      "aesthetics_mean": 7.559
+    },
+    {
       "id": "os_bonis_mel_lc6635424",
       "title": "Allons prier!",
       "opus": "",
@@ -6461,6 +7517,38 @@
       "aesthetics_mean": 7.558
     },
     {
+      "id": "os_coleridge_taylor_samuel_lc6189652",
+      "title": "1 Oh what comes over the Sea",
+      "opus": "",
+      "composer": "Coleridge-Taylor, Samuel",
+      "composer_death_year": 1912,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Coleridge-Taylor%2C_Samuel/6_Sorrow_Songs%2C_Op.57/1_Oh_what_comes_over_the_Sea/lc6189652.mscx",
+        "sha256": "853a291b35a98a270478a3bd60a4bd2b7bc536d611d81c48a652b2936ac85226",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Coleridge-Taylor,_Samuel",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
+        ]
+      },
+      "output": {
+        "midi": "os_coleridge_taylor_samuel_lc6189652/os_coleridge_taylor_samuel_lc6189652.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-16",
+      "aesthetics": {
+        "CE": 6.825,
+        "CU": 7.708,
+        "PC": 2.738,
+        "PQ": 8.137,
+        "segments": 2
+      },
+      "aesthetics_mean": 7.557
+    },
+    {
       "id": "os_abbott_jane_bingham_lc6583477",
       "title": "Just for Today",
       "opus": "",
@@ -6488,6 +7576,70 @@
         "CU": 7.703,
         "PC": 2.766,
         "PQ": 8.112,
+        "segments": 2
+      },
+      "aesthetics_mean": 7.553
+    },
+    {
+      "id": "os_chausson_ernest_lc5077660",
+      "title": "3 Les Papillons",
+      "opus": "",
+      "composer": "Chausson, Ernest",
+      "composer_death_year": 1899,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Chausson%2C_Ernest/7_M%C3%A9lodies%2C_Op.2/3_Les_Papillons/lc5077660.mscx",
+        "sha256": "7127d7b291933dfe77a18edfbcfc1a4f84020a9ed5314cd5eaf87b11e05ae8af",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Chausson,_Ernest",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
+        ]
+      },
+      "output": {
+        "midi": "os_chausson_ernest_lc5077660/os_chausson_ernest_lc5077660.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-16",
+      "aesthetics": {
+        "CE": 6.554,
+        "CU": 7.963,
+        "PC": 3.106,
+        "PQ": 8.141,
+        "segments": 2
+      },
+      "aesthetics_mean": 7.553
+    },
+    {
+      "id": "os_cornelius_peter_lc5054957",
+      "title": "5 Nachts",
+      "opus": "",
+      "composer": "Cornelius, Peter",
+      "composer_death_year": 1874,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Cornelius%2C_Peter/6_Lieder%2C_Op.1/5_Nachts/lc5054957.mscx",
+        "sha256": "827c89aca834ddf72869ec3219a57696ea024d0f14d076290856b3553b49450f",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Cornelius,_Peter",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
+        ]
+      },
+      "output": {
+        "midi": "os_cornelius_peter_lc5054957/os_cornelius_peter_lc5054957.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-16",
+      "aesthetics": {
+        "CE": 6.863,
+        "CU": 7.682,
+        "PC": 2.835,
+        "PQ": 8.114,
         "segments": 2
       },
       "aesthetics_mean": 7.553
@@ -6685,6 +7837,38 @@
       "aesthetics_mean": 7.542
     },
     {
+      "id": "os_cornelius_peter_lc5051353",
+      "title": "3 Auf eine Unbekannte",
+      "opus": "",
+      "composer": "Cornelius, Peter",
+      "composer_death_year": 1874,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Cornelius%2C_Peter/6_Lieder%2C_Op.5/3_Auf_eine_Unbekannte/lc5051353.mscx",
+        "sha256": "3a50dc86f0747c5ec35b79cc102464ba4fbe19624f26a84509fce15612a401a7",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Cornelius,_Peter",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
+        ]
+      },
+      "output": {
+        "midi": "os_cornelius_peter_lc5051353/os_cornelius_peter_lc5051353.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-16",
+      "aesthetics": {
+        "CE": 6.782,
+        "CU": 7.719,
+        "PC": 2.863,
+        "PQ": 8.123,
+        "segments": 4
+      },
+      "aesthetics_mean": 7.541
+    },
+    {
       "id": "smallwoodw_the_harebell",
       "title": "The Harebell",
       "opus": "",
@@ -6716,6 +7900,70 @@
         "segments": 2
       },
       "aesthetics_mean": 7.536
+    },
+    {
+      "id": "os_cornelius_peter_lc5054953",
+      "title": "4 Schmetterling",
+      "opus": "",
+      "composer": "Cornelius, Peter",
+      "composer_death_year": 1874,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Cornelius%2C_Peter/6_Lieder%2C_Op.1/4_Schmetterling/lc5054953.mscx",
+        "sha256": "ba8074388c79c5d8252e9ca410e521a25ec50a3bdce4fbc5ea0846fe8e96019a",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Cornelius,_Peter",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
+        ]
+      },
+      "output": {
+        "midi": "os_cornelius_peter_lc5054953/os_cornelius_peter_lc5054953.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-16",
+      "aesthetics": {
+        "CE": 6.757,
+        "CU": 7.77,
+        "PC": 2.582,
+        "PQ": 8.079,
+        "segments": 1
+      },
+      "aesthetics_mean": 7.535
+    },
+    {
+      "id": "os_davies_walford_lc6218722",
+      "title": "2 Old Woman",
+      "opus": "",
+      "composer": "Davies, Walford",
+      "composer_death_year": 1941,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Davies%2C_Walford/8_New_Nursery_Rhymes%2C_Op.23/2_Old_Woman/lc6218722.mscx",
+        "sha256": "8001863639a22c1f58330ad2b6bd88c21a018fde5c14fb652c0a4eca32a9eb89",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Davies,_Walford",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
+        ]
+      },
+      "output": {
+        "midi": "os_davies_walford_lc6218722/os_davies_walford_lc6218722.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-16",
+      "aesthetics": {
+        "CE": 6.561,
+        "CU": 7.845,
+        "PC": 2.581,
+        "PQ": 8.181,
+        "segments": 2
+      },
+      "aesthetics_mean": 7.529
     },
     {
       "id": "gauntletthj_irby",
@@ -7006,6 +8254,38 @@
       "aesthetics_mean": 7.501
     },
     {
+      "id": "os_cornelius_peter_lc5062141",
+      "title": "3 Möcht’ im Walde mit dir geh’n",
+      "opus": "",
+      "composer": "Cornelius, Peter",
+      "composer_death_year": 1874,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Cornelius%2C_Peter/Liebeslieder%2C_Op.4/3_M%C3%B6cht%E2%80%99_im_Walde_mit_dir_geh%E2%80%99n/lc5062141.mscx",
+        "sha256": "9abfc84f41eb33619cc92ecfcf6edbf3dcc9d5bf3b8573bdc12d44bda975f530",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Cornelius,_Peter",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
+        ]
+      },
+      "output": {
+        "midi": "os_cornelius_peter_lc5062141/os_cornelius_peter_lc5062141.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-16",
+      "aesthetics": {
+        "CE": 6.615,
+        "CU": 7.79,
+        "PC": 3.041,
+        "PQ": 8.088,
+        "segments": 3
+      },
+      "aesthetics_mean": 7.498
+    },
+    {
       "id": "os_beethoven_ludwig_van_lc6491461",
       "title": "7 Marmotte",
       "opus": "",
@@ -7102,6 +8382,38 @@
       "aesthetics_mean": 7.497
     },
     {
+      "id": "os_coleridge_taylor_samuel_lc6189637",
+      "title": "3 Oh, Roses for the flush of youth",
+      "opus": "",
+      "composer": "Coleridge-Taylor, Samuel",
+      "composer_death_year": 1912,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Coleridge-Taylor%2C_Samuel/6_Sorrow_Songs%2C_Op.57/3_Oh%2C_Roses_for_the_flush_of_youth/lc6189637.mscx",
+        "sha256": "d15488065483a591c76145ab4da6725aaf5cf703a3cce61376b2ac1d803b3149",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Coleridge-Taylor,_Samuel",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
+        ]
+      },
+      "output": {
+        "midi": "os_coleridge_taylor_samuel_lc6189637/os_coleridge_taylor_samuel_lc6189637.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-16",
+      "aesthetics": {
+        "CE": 6.755,
+        "CU": 7.713,
+        "PC": 3.341,
+        "PQ": 8.023,
+        "segments": 2
+      },
+      "aesthetics_mean": 7.497
+    },
+    {
       "id": "os_chaminade_c_cile_lc4999590",
       "title": "L’absente",
       "opus": "",
@@ -7132,6 +8444,38 @@
         "segments": 2
       },
       "aesthetics_mean": 7.495
+    },
+    {
+      "id": "os_cornelius_peter_lc5051358",
+      "title": "5 Zum Ossa sprach der Pelion (Unerhört)",
+      "opus": "",
+      "composer": "Cornelius, Peter",
+      "composer_death_year": 1874,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Cornelius%2C_Peter/6_Lieder%2C_Op.5/5_Zum_Ossa_sprach_der_Pelion_%28Unerh%C3%B6rt%29/lc5051358.mscx",
+        "sha256": "31f43c32ea3277059ca6df1990abdc2c9aafabef1b4b63d15a9c28b7e9d84b78",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Cornelius,_Peter",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
+        ]
+      },
+      "output": {
+        "midi": "os_cornelius_peter_lc5051358/os_cornelius_peter_lc5051358.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-16",
+      "aesthetics": {
+        "CE": 6.615,
+        "CU": 7.706,
+        "PC": 2.375,
+        "PQ": 8.154,
+        "segments": 3
+      },
+      "aesthetics_mean": 7.492
     },
     {
       "id": "os_abrams_harriett_lc6583907",
@@ -7303,6 +8647,70 @@
         "segments": 1
       },
       "aesthetics_mean": 7.484
+    },
+    {
+      "id": "os_coleridge_taylor_samuel_lc6189628",
+      "title": "4 She sat and sang alway",
+      "opus": "",
+      "composer": "Coleridge-Taylor, Samuel",
+      "composer_death_year": 1912,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Coleridge-Taylor%2C_Samuel/6_Sorrow_Songs%2C_Op.57/4_She_sat_and_sang_alway/lc6189628.mscx",
+        "sha256": "f4063e11a8c0a6c793ae399350f05a4bbdf7f3a85ef7f0e51d651af9940a2bc6",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Coleridge-Taylor,_Samuel",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
+        ]
+      },
+      "output": {
+        "midi": "os_coleridge_taylor_samuel_lc6189628/os_coleridge_taylor_samuel_lc6189628.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-16",
+      "aesthetics": {
+        "CE": 6.617,
+        "CU": 7.698,
+        "PC": 3.295,
+        "PQ": 8.136,
+        "segments": 2
+      },
+      "aesthetics_mean": 7.484
+    },
+    {
+      "id": "os_cowen_frederic_hymen_lc6484095",
+      "title": "The Better Land",
+      "opus": "",
+      "composer": "Cowen, Frederic Hymen",
+      "composer_death_year": 1935,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Cowen%2C_Frederic_Hymen/_/The_Better_Land/lc6484095.mscx",
+        "sha256": "3a9e98d448fe7f7eb492cc266115fa9452f82e8b45fbb284ad77dd40ca348221",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Cowen,_Frederic_Hymen",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
+        ]
+      },
+      "output": {
+        "midi": "os_cowen_frederic_hymen_lc6484095/os_cowen_frederic_hymen_lc6484095.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-16",
+      "aesthetics": {
+        "CE": 6.622,
+        "CU": 7.72,
+        "PC": 2.743,
+        "PQ": 8.107,
+        "segments": 4
+      },
+      "aesthetics_mean": 7.483
     },
     {
       "id": "telemanngp_telemanngp_canons_sonate2",
@@ -7561,6 +8969,38 @@
       "aesthetics_mean": 7.473
     },
     {
+      "id": "os_coleridge_taylor_samuel_lc6548435",
+      "title": "Viking Song",
+      "opus": "",
+      "composer": "Coleridge-Taylor, Samuel",
+      "composer_death_year": 1912,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Coleridge-Taylor%2C_Samuel/_/Viking_Song/lc6548435.mscx",
+        "sha256": "d492aa087ad367356d3510b1b22fb2dc9aadda92ea9a3ee91433d3838f9c140e",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Coleridge-Taylor,_Samuel",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
+        ]
+      },
+      "output": {
+        "midi": "os_coleridge_taylor_samuel_lc6548435/os_coleridge_taylor_samuel_lc6548435.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-16",
+      "aesthetics": {
+        "CE": 6.773,
+        "CU": 7.606,
+        "PC": 3.129,
+        "PQ": 8.037,
+        "segments": 3
+      },
+      "aesthetics_mean": 7.472
+    },
+    {
       "id": "os_brahms_johannes_lc8708688",
       "title": "3 Marias Wallfahrt",
       "opus": "",
@@ -7687,6 +9127,70 @@
         "segments": 2
       },
       "aesthetics_mean": 7.468
+    },
+    {
+      "id": "os_chausson_ernest_lc5077675",
+      "title": "4 La dernière feuille",
+      "opus": "",
+      "composer": "Chausson, Ernest",
+      "composer_death_year": 1899,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Chausson%2C_Ernest/7_M%C3%A9lodies%2C_Op.2/4_La_derni%C3%A8re_feuille/lc5077675.mscx",
+        "sha256": "e7ee67d3e5715cd8e248ac1fe870d78bbf7bde2af6d075e8b610142f67331843",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Chausson,_Ernest",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
+        ]
+      },
+      "output": {
+        "midi": "os_chausson_ernest_lc5077675/os_chausson_ernest_lc5077675.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-16",
+      "aesthetics": {
+        "CE": 6.688,
+        "CU": 7.621,
+        "PC": 2.847,
+        "PQ": 8.083,
+        "segments": 2
+      },
+      "aesthetics_mean": 7.464
+    },
+    {
+      "id": "os_chausson_ernest_lc5161599",
+      "title": "6 Hébé",
+      "opus": "",
+      "composer": "Chausson, Ernest",
+      "composer_death_year": 1899,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Chausson%2C_Ernest/7_M%C3%A9lodies%2C_Op.2/6_H%C3%A9b%C3%A9/lc5161599.mscx",
+        "sha256": "2cacf63b803e1d345bb8d92a1e23bcb4621212e7aaf278450aa04d139316e12e",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Chausson,_Ernest",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
+        ]
+      },
+      "output": {
+        "midi": "os_chausson_ernest_lc5161599/os_chausson_ernest_lc5161599.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-16",
+      "aesthetics": {
+        "CE": 6.471,
+        "CU": 7.732,
+        "PC": 2.482,
+        "PQ": 8.189,
+        "segments": 3
+      },
+      "aesthetics_mean": 7.464
     },
     {
       "id": "os_brahms_johannes_lc5071668",
@@ -8010,6 +9514,38 @@
       "aesthetics_mean": 7.435
     },
     {
+      "id": "os_cornelius_peter_lc5043618",
+      "title": "6 Trost",
+      "opus": "",
+      "composer": "Cornelius, Peter",
+      "composer_death_year": 1874,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Cornelius%2C_Peter/Trauer_und_Trost%2C_Op.3/6_Trost/lc5043618.mscx",
+        "sha256": "3d02ae440b0658db7aa3678af85ca5e58d543c3e99ee117c8d6875af547acd84",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Cornelius,_Peter",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
+        ]
+      },
+      "output": {
+        "midi": "os_cornelius_peter_lc5043618/os_cornelius_peter_lc5043618.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-16",
+      "aesthetics": {
+        "CE": 6.351,
+        "CU": 7.738,
+        "PC": 2.214,
+        "PQ": 8.201,
+        "segments": 2
+      },
+      "aesthetics_mean": 7.43
+    },
+    {
       "id": "os_boulanger_lili_lc5902873",
       "title": "13 Demain fera un an",
       "opus": "",
@@ -8138,6 +9674,38 @@
       "aesthetics_mean": 7.42
     },
     {
+      "id": "os_davies_walford_lc6215563",
+      "title": "1 The Apology",
+      "opus": "",
+      "composer": "Davies, Walford",
+      "composer_death_year": 1941,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Davies%2C_Walford/8_New_Nursery_Rhymes%2C_Op.23/1_The_Apology/lc6215563.mscx",
+        "sha256": "04dc93faa4b513cb72f793503e5b300b42e07f0dc0254ce890c3773bc62578ae",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Davies,_Walford",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
+        ]
+      },
+      "output": {
+        "midi": "os_davies_walford_lc6215563/os_davies_walford_lc6215563.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-16",
+      "aesthetics": {
+        "CE": 6.525,
+        "CU": 7.674,
+        "PC": 3.025,
+        "PQ": 8.031,
+        "segments": 1
+      },
+      "aesthetics_mean": 7.41
+    },
+    {
       "id": "mooret_lrose",
       "title": "The Last Rose of Summer",
       "opus": "",
@@ -8172,6 +9740,38 @@
         "PC": 4.471,
         "PQ": 8.047,
         "segments": 2
+      },
+      "aesthetics_mean": 7.409
+    },
+    {
+      "id": "os_cornelius_peter_lc5054941",
+      "title": "2 Veilchen",
+      "opus": "",
+      "composer": "Cornelius, Peter",
+      "composer_death_year": 1874,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Cornelius%2C_Peter/6_Lieder%2C_Op.1/2_Veilchen/lc5054941.mscx",
+        "sha256": "3acf5a9c6be353152c71ae35c85f6fea35dfcdd8aa17c0ee9f834f5e6b62542e",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Cornelius,_Peter",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
+        ]
+      },
+      "output": {
+        "midi": "os_cornelius_peter_lc5054941/os_cornelius_peter_lc5054941.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-16",
+      "aesthetics": {
+        "CE": 6.638,
+        "CU": 7.523,
+        "PC": 3.568,
+        "PQ": 8.066,
+        "segments": 1
       },
       "aesthetics_mean": 7.409
     },
@@ -8429,6 +10029,38 @@
         "PC": 2.654,
         "PQ": 8.006,
         "segments": 2
+      },
+      "aesthetics_mean": 7.396
+    },
+    {
+      "id": "os_cornelius_peter_lc7008709",
+      "title": "2b Die Hirten",
+      "opus": "",
+      "composer": "Cornelius, Peter",
+      "composer_death_year": 1874,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Cornelius%2C_Peter/Weihnachtslieder%2C_Op.8/2b_Die_Hirten/lc7008709.mscx",
+        "sha256": "fd0700ec60dd69e734c2c1613925d368b05d3b61c2034d63b3d65a286e05ee46",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Cornelius,_Peter",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
+        ]
+      },
+      "output": {
+        "midi": "os_cornelius_peter_lc7008709/os_cornelius_peter_lc7008709.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-16",
+      "aesthetics": {
+        "CE": 6.388,
+        "CU": 7.693,
+        "PC": 2.9,
+        "PQ": 8.108,
+        "segments": 3
       },
       "aesthetics_mean": 7.396
     },
@@ -8727,6 +10359,38 @@
       "aesthetics_mean": 7.369
     },
     {
+      "id": "os_cowen_frederic_hymen_lc6482928",
+      "title": "Hail!",
+      "opus": "",
+      "composer": "Cowen, Frederic Hymen",
+      "composer_death_year": 1935,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Cowen%2C_Frederic_Hymen/_/Hail%21/lc6482928.mscx",
+        "sha256": "15f65e41bbd676d401aede26053577fd31bcc4ce078b774206ec8f8dba95c4da",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Cowen,_Frederic_Hymen",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
+        ]
+      },
+      "output": {
+        "midi": "os_cowen_frederic_hymen_lc6482928/os_cowen_frederic_hymen_lc6482928.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-16",
+      "aesthetics": {
+        "CE": 6.555,
+        "CU": 7.529,
+        "PC": 2.691,
+        "PQ": 8.021,
+        "segments": 3
+      },
+      "aesthetics_mean": 7.368
+    },
+    {
       "id": "os_bizet_georges_lc6895581",
       "title": "08 Ma vie a son secret",
       "opus": "",
@@ -8757,6 +10421,38 @@
         "segments": 5
       },
       "aesthetics_mean": 7.362
+    },
+    {
+      "id": "os_davies_walford_lc6218732",
+      "title": "4 A little old Man",
+      "opus": "",
+      "composer": "Davies, Walford",
+      "composer_death_year": 1941,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Davies%2C_Walford/8_New_Nursery_Rhymes%2C_Op.23/4_A_little_old_Man/lc6218732.mscx",
+        "sha256": "50e5e01c3f06b268480054b49df7c8266ae5510254cb380eb4145219e9d466ca",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Davies,_Walford",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
+        ]
+      },
+      "output": {
+        "midi": "os_davies_walford_lc6218732/os_davies_walford_lc6218732.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-16",
+      "aesthetics": {
+        "CE": 6.178,
+        "CU": 7.812,
+        "PC": 2.568,
+        "PQ": 8.091,
+        "segments": 1
+      },
+      "aesthetics_mean": 7.36
     },
     {
       "id": "willisrs_carol",
@@ -9598,6 +11294,38 @@
       "aesthetics_mean": 7.269
     },
     {
+      "id": "os_cornelius_peter_lc5054931",
+      "title": "1 Untreu",
+      "opus": "",
+      "composer": "Cornelius, Peter",
+      "composer_death_year": 1874,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Cornelius%2C_Peter/6_Lieder%2C_Op.1/1_Untreu/lc5054931.mscx",
+        "sha256": "653c159a1d42bb676a5e6313ba4f38224ecef8f30f54028d9acb27c17ed91d02",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Cornelius,_Peter",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
+        ]
+      },
+      "output": {
+        "midi": "os_cornelius_peter_lc5054931/os_cornelius_peter_lc5054931.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-16",
+      "aesthetics": {
+        "CE": 6.23,
+        "CU": 7.565,
+        "PC": 2.529,
+        "PQ": 8.002,
+        "segments": 1
+      },
+      "aesthetics_mean": 7.266
+    },
+    {
       "id": "os_brahms_johannes_lc5098625",
       "title": "5 Die Trauernde",
       "opus": "",
@@ -9625,6 +11353,38 @@
         "CU": 7.533,
         "PC": 2.303,
         "PQ": 8.065,
+        "segments": 2
+      },
+      "aesthetics_mean": 7.264
+    },
+    {
+      "id": "os_cornelius_peter_lc5043569",
+      "title": "4 An den Traum",
+      "opus": "",
+      "composer": "Cornelius, Peter",
+      "composer_death_year": 1874,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Cornelius%2C_Peter/Trauer_und_Trost%2C_Op.3/4_An_den_Traum/lc5043569.mscx",
+        "sha256": "81796622b88e67ed8d1ee4ddb2289c5f348ae1850d640a9bd3f854817a979e1e",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Cornelius,_Peter",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
+        ]
+      },
+      "output": {
+        "midi": "os_cornelius_peter_lc5043569/os_cornelius_peter_lc5043569.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-16",
+      "aesthetics": {
+        "CE": 6.086,
+        "CU": 7.588,
+        "PC": 2.042,
+        "PQ": 8.119,
         "segments": 2
       },
       "aesthetics_mean": 7.264
@@ -9692,6 +11452,38 @@
         "segments": 4
       },
       "aesthetics_mean": 7.26
+    },
+    {
+      "id": "os_davies_walford_lc6218728",
+      "title": "3 A Tragedy",
+      "opus": "",
+      "composer": "Davies, Walford",
+      "composer_death_year": 1941,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Davies%2C_Walford/8_New_Nursery_Rhymes%2C_Op.23/3_A_Tragedy/lc6218728.mscx",
+        "sha256": "3e7c9ac134f446f3d03d405604cede4499e0fb34131eebb366c7eca7e3ba1773",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Davies,_Walford",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
+        ]
+      },
+      "output": {
+        "midi": "os_davies_walford_lc6218728/os_davies_walford_lc6218728.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-16",
+      "aesthetics": {
+        "CE": 6.118,
+        "CU": 7.595,
+        "PC": 2.324,
+        "PQ": 8.059,
+        "segments": 1
+      },
+      "aesthetics_mean": 7.257
     },
     {
       "id": "traditional_terra_beata",
@@ -10596,6 +12388,38 @@
         "segments": 2
       },
       "aesthetics_mean": 7.138
+    },
+    {
+      "id": "os_cornelius_peter_lc5820797",
+      "title": "4 Dein Bildnis",
+      "opus": "",
+      "composer": "Cornelius, Peter",
+      "composer_death_year": 1874,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Cornelius%2C_Peter/An_Bertha%2C_Op.15/4_Dein_Bildnis/lc5820797.mscx",
+        "sha256": "4b53d0bac7ac1babd1c9f8b4c58f3b0352f54b30202532480886c5324cc3e7f3",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Cornelius,_Peter",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
+        ]
+      },
+      "output": {
+        "midi": "os_cornelius_peter_lc5820797/os_cornelius_peter_lc5820797.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-16",
+      "aesthetics": {
+        "CE": 5.873,
+        "CU": 7.531,
+        "PC": 2.501,
+        "PQ": 8.006,
+        "segments": 3
+      },
+      "aesthetics_mean": 7.137
     },
     {
       "id": "wittcf_stuttgart",
@@ -12771,6 +14595,38 @@
       "aesthetics_mean": 6.65
     },
     {
+      "id": "os_cornelius_peter_lc5043594",
+      "title": "1 Trauer",
+      "opus": "",
+      "composer": "Cornelius, Peter",
+      "composer_death_year": 1874,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Cornelius%2C_Peter/Trauer_und_Trost%2C_Op.3/1_Trauer/lc5043594.mscx",
+        "sha256": "c8c9a859dc680b1372d30cfad74f87b049c30ec3317039c8ce43f0c1136b6add",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Cornelius,_Peter",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
+        ]
+      },
+      "output": {
+        "midi": "os_cornelius_peter_lc5043594/os_cornelius_peter_lc5043594.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-16",
+      "aesthetics": {
+        "CE": 5.23,
+        "CU": 7.109,
+        "PC": 2.678,
+        "PQ": 7.604,
+        "segments": 2
+      },
+      "aesthetics_mean": 6.648
+    },
+    {
       "id": "haydnfj_greis",
       "title": "Der Greis",
       "opus": "",
@@ -12866,6 +14722,38 @@
         "segments": 1
       },
       "aesthetics_mean": 6.582
+    },
+    {
+      "id": "os_cornelius_peter_lc5043586",
+      "title": "2 Angedenken",
+      "opus": "",
+      "composer": "Cornelius, Peter",
+      "composer_death_year": 1874,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Cornelius%2C_Peter/Trauer_und_Trost%2C_Op.3/2_Angedenken/lc5043586.mscx",
+        "sha256": "25bd54b8e8ef877440dd6886aea734e67bcf0cd689af72ee55c468ddb0763198",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Cornelius,_Peter",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
+        ]
+      },
+      "output": {
+        "midi": "os_cornelius_peter_lc5043586/os_cornelius_peter_lc5043586.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-16",
+      "aesthetics": {
+        "CE": 4.904,
+        "CU": 7.107,
+        "PC": 2.299,
+        "PQ": 7.685,
+        "segments": 2
+      },
+      "aesthetics_mean": 6.565
     },
     {
       "id": "traditional_crusaders_hymn",
@@ -13061,6 +14949,38 @@
         "segments": 1
       },
       "aesthetics_mean": 6.508
+    },
+    {
+      "id": "os_corder_frederick_lc6480349",
+      "title": "O Sun, That Wakenest",
+      "opus": "",
+      "composer": "Corder, Frederick",
+      "composer_death_year": 1932,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Corder%2C_Frederick/_/O_Sun%2C_That_Wakenest/lc6480349.mscx",
+        "sha256": "de3e5f77738248ba1b0158693799773728383dcb8a48a6bc5a959ceacd7d98ba",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Corder,_Frederick",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
+        ]
+      },
+      "output": {
+        "midi": "os_corder_frederick_lc6480349/os_corder_frederick_lc6480349.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-16",
+      "aesthetics": {
+        "CE": 4.619,
+        "CU": 7.105,
+        "PC": 1.758,
+        "PQ": 7.539,
+        "segments": 2
+      },
+      "aesthetics_mean": 6.421
     },
     {
       "id": "silcherf_inderfernem",
