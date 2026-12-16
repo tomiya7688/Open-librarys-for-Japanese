@@ -11301,6 +11301,1446 @@
         "segments": 1
       },
       "aesthetics_mean": 5.614
+    },
+    {
+      "id": "os_bridge_frank_lc6477819",
+      "title": "Thy Hand in Mine, H.124",
+      "opus": "",
+      "composer": "Bridge, Frank",
+      "composer_death_year": 1941,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Bridge%2C_Frank/_/Thy_Hand_in_Mine%2C_H.124/lc6477819.mscx",
+        "sha256": "83acd00d784926868e6a5b33b1b17334ecf2fb8dc3b98e4bded97d4afa7946ea",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Bridge,_Frank",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
+        ]
+      },
+      "output": {
+        "midi": "os_bridge_frank_lc6477819/os_bridge_frank_lc6477819.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-16"
+    },
+    {
+      "id": "os_browne_augusta_lc6588872",
+      "title": "Forever Thine",
+      "opus": "",
+      "composer": "Browne, Augusta",
+      "composer_death_year": 1882,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Browne%2C_Augusta/_/Forever_Thine/lc6588872.mscx",
+        "sha256": "94f0b5bae6b832e6d1932420ffa7f6d76f1a7e8b180a4a50a5214a2804fbd423",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Browne,_Augusta",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
+        ]
+      },
+      "output": {
+        "midi": "os_browne_augusta_lc6588872/os_browne_augusta_lc6588872.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-16"
+    },
+    {
+      "id": "os_browne_augusta_lc6588799",
+      "title": "The Reply of the Messenger Bird",
+      "opus": "",
+      "composer": "Browne, Augusta",
+      "composer_death_year": 1882,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Browne%2C_Augusta/_/The_Reply_of_the_Messenger_Bird/lc6588799.mscx",
+        "sha256": "730a89b732f9c3c935dd57d25623a96fef518e6ebea270c45e4f81a7d5449178",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Browne,_Augusta",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
+        ]
+      },
+      "output": {
+        "midi": "os_browne_augusta_lc6588799/os_browne_augusta_lc6588799.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-16"
+    },
+    {
+      "id": "os_browne_augusta_lc6589315",
+      "title": "The Song of the Skylark",
+      "opus": "",
+      "composer": "Browne, Augusta",
+      "composer_death_year": 1882,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Browne%2C_Augusta/_/The_Song_of_the_Skylark/lc6589315.mscx",
+        "sha256": "c6d2fbbcb34d025707d16a8c11381aa8ddf445be629a1e9bf5807812a51d2b49",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Browne,_Augusta",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
+        ]
+      },
+      "output": {
+        "midi": "os_browne_augusta_lc6589315/os_browne_augusta_lc6589315.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-16"
+    },
+    {
+      "id": "os_burleigh_harry_thacker_lc6565727",
+      "title": "Ethiopia Saluting the Colors",
+      "opus": "",
+      "composer": "Burleigh, Harry Thacker",
+      "composer_death_year": 1949,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Burleigh%2C_Harry_Thacker/_/Ethiopia_Saluting_the_Colors/lc6565727.mscx",
+        "sha256": "3519b945f3ca2aa5a136b328336d37fe3168d12802b62349fc841777793ef7c2",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Burleigh,_Harry_Thacker",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
+        ]
+      },
+      "output": {
+        "midi": "os_burleigh_harry_thacker_lc6565727/os_burleigh_harry_thacker_lc6565727.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-16"
+    },
+    {
+      "id": "os_burleigh_harry_thacker_lc6351349",
+      "title": "Go down, Moses",
+      "opus": "",
+      "composer": "Burleigh, Harry Thacker",
+      "composer_death_year": 1949,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Burleigh%2C_Harry_Thacker/_/Go_down%2C_Moses/lc6351349.mscx",
+        "sha256": "32c77b3117f7a800b10317442cdb0aa2e6d4d4bf024ca8ec458e9132e5eadc61",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Burleigh,_Harry_Thacker",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
+        ]
+      },
+      "output": {
+        "midi": "os_burleigh_harry_thacker_lc6351349/os_burleigh_harry_thacker_lc6351349.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-16"
+    },
+    {
+      "id": "os_burleigh_harry_thacker_lc6753259",
+      "title": "Nobody Knows de Trouble I’ve Seen",
+      "opus": "",
+      "composer": "Burleigh, Harry Thacker",
+      "composer_death_year": 1949,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Burleigh%2C_Harry_Thacker/_/Nobody_Knows_de_Trouble_I%E2%80%99ve_Seen/lc6753259.mscx",
+        "sha256": "268f9ec17791c28b9ddbc58f5961a80bb774b8c8279a2fc7173bcfcea9f0a3c4",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Burleigh,_Harry_Thacker",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
+        ]
+      },
+      "output": {
+        "midi": "os_burleigh_harry_thacker_lc6753259/os_burleigh_harry_thacker_lc6753259.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-16"
+    },
+    {
+      "id": "os_burleigh_harry_thacker_lc6518082",
+      "title": "1 Worth While",
+      "opus": "",
+      "composer": "Burleigh, Harry Thacker",
+      "composer_death_year": 1949,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Burleigh%2C_Harry_Thacker/5_Songs_of_Laurence_Hope/1_Worth_While/lc6518082.mscx",
+        "sha256": "0ad5ddefb188f5d0976a81df5f4d0ee15dcdddafb36c2f497ecf1aa75b41f8b0",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Burleigh,_Harry_Thacker",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
+        ]
+      },
+      "output": {
+        "midi": "os_burleigh_harry_thacker_lc6518082/os_burleigh_harry_thacker_lc6518082.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-16"
+    },
+    {
+      "id": "os_burleigh_harry_thacker_lc6518134",
+      "title": "2 The Jungle Flower",
+      "opus": "",
+      "composer": "Burleigh, Harry Thacker",
+      "composer_death_year": 1949,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Burleigh%2C_Harry_Thacker/5_Songs_of_Laurence_Hope/2_The_Jungle_Flower/lc6518134.mscx",
+        "sha256": "c104b4b7c8424f5bae94e6e60b0bfe93d0435eafa8486eb557d38d67fa2a8b3c",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Burleigh,_Harry_Thacker",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
+        ]
+      },
+      "output": {
+        "midi": "os_burleigh_harry_thacker_lc6518134/os_burleigh_harry_thacker_lc6518134.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-16"
+    },
+    {
+      "id": "os_burleigh_harry_thacker_lc6518141",
+      "title": "3 Kashmiri Song",
+      "opus": "",
+      "composer": "Burleigh, Harry Thacker",
+      "composer_death_year": 1949,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Burleigh%2C_Harry_Thacker/5_Songs_of_Laurence_Hope/3_Kashmiri_Song/lc6518141.mscx",
+        "sha256": "73cd9a080bab3904f2b83b2d01bb5bd71595f5153c1871ce42c5080bcfb95c94",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Burleigh,_Harry_Thacker",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
+        ]
+      },
+      "output": {
+        "midi": "os_burleigh_harry_thacker_lc6518141/os_burleigh_harry_thacker_lc6518141.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-16"
+    },
+    {
+      "id": "os_burleigh_harry_thacker_lc6471377",
+      "title": "4 Among the Fuchsias",
+      "opus": "",
+      "composer": "Burleigh, Harry Thacker",
+      "composer_death_year": 1949,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Burleigh%2C_Harry_Thacker/5_Songs_of_Laurence_Hope/4_Among_the_Fuchsias/lc6471377.mscx",
+        "sha256": "874b11f82f8d6c0015bf238e0f6dc53c91e313db2e89884857b422d9c2f27af2",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Burleigh,_Harry_Thacker",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
+        ]
+      },
+      "output": {
+        "midi": "os_burleigh_harry_thacker_lc6471377/os_burleigh_harry_thacker_lc6471377.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-16"
+    },
+    {
+      "id": "os_burleigh_harry_thacker_lc6471199",
+      "title": "5 Till I Wake",
+      "opus": "",
+      "composer": "Burleigh, Harry Thacker",
+      "composer_death_year": 1949,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Burleigh%2C_Harry_Thacker/5_Songs_of_Laurence_Hope/5_Till_I_Wake/lc6471199.mscx",
+        "sha256": "e2c53d4f3c8ee809f3817ad26bda3dc290dd6191f48bfe045c84000ceb1125b0",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Burleigh,_Harry_Thacker",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
+        ]
+      },
+      "output": {
+        "midi": "os_burleigh_harry_thacker_lc6471199/os_burleigh_harry_thacker_lc6471199.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-16"
+    },
+    {
+      "id": "os_butterworth_george_lc6469541",
+      "title": "Love blows as the wind blows",
+      "opus": "",
+      "composer": "Butterworth, George",
+      "composer_death_year": 1916,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Butterworth%2C_George/_/Love_blows_as_the_wind_blows/lc6469541.mscx",
+        "sha256": "ca9fe75b8401466137f2a874fd470fa185f0dfc8b159d2e33d5e9b559e8e5c6b",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Butterworth,_George",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
+        ]
+      },
+      "output": {
+        "midi": "os_butterworth_george_lc6469541/os_butterworth_george_lc6469541.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-16"
+    },
+    {
+      "id": "os_butterworth_george_lc6214840",
+      "title": "1 Loveliest of trees, the Cherry now",
+      "opus": "",
+      "composer": "Butterworth, George",
+      "composer_death_year": 1916,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Butterworth%2C_George/6_Songs_from_A_Shropshire_Lad/1_Loveliest_of_trees%2C_the_Cherry_now/lc6214840.mscx",
+        "sha256": "33565fed52d76fb66478ae3a1ca24e148f1bba0c53f3ec58a7d851d9ccd9704d",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Butterworth,_George",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
+        ]
+      },
+      "output": {
+        "midi": "os_butterworth_george_lc6214840/os_butterworth_george_lc6214840.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-16"
+    },
+    {
+      "id": "os_butterworth_george_lc6214844",
+      "title": "2 When I was one and twenty",
+      "opus": "",
+      "composer": "Butterworth, George",
+      "composer_death_year": 1916,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Butterworth%2C_George/6_Songs_from_A_Shropshire_Lad/2_When_I_was_one_and_twenty/lc6214844.mscx",
+        "sha256": "199a62008b6f59c7c01869d376de54b66d8a7304801c620b811d507111b5a09c",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Butterworth,_George",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
+        ]
+      },
+      "output": {
+        "midi": "os_butterworth_george_lc6214844/os_butterworth_george_lc6214844.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-16"
+    },
+    {
+      "id": "os_butterworth_george_lc6214845",
+      "title": "3 Look not in my eyes",
+      "opus": "",
+      "composer": "Butterworth, George",
+      "composer_death_year": 1916,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Butterworth%2C_George/6_Songs_from_A_Shropshire_Lad/3_Look_not_in_my_eyes/lc6214845.mscx",
+        "sha256": "8fd52ff35476ecf30781eef1d4f5323d113580a41c58803a1b43cb2be3641d59",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Butterworth,_George",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
+        ]
+      },
+      "output": {
+        "midi": "os_butterworth_george_lc6214845/os_butterworth_george_lc6214845.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-16"
+    },
+    {
+      "id": "os_butterworth_george_lc6214846",
+      "title": "4 Think no more, lad",
+      "opus": "",
+      "composer": "Butterworth, George",
+      "composer_death_year": 1916,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Butterworth%2C_George/6_Songs_from_A_Shropshire_Lad/4_Think_no_more%2C_lad/lc6214846.mscx",
+        "sha256": "fc22ca047c4c0433740519b42cd9d501ef122f0937ffe1accd848c50f4ca77de",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Butterworth,_George",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
+        ]
+      },
+      "output": {
+        "midi": "os_butterworth_george_lc6214846/os_butterworth_george_lc6214846.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-16"
+    },
+    {
+      "id": "os_butterworth_george_lc6214847",
+      "title": "5 The lads in their hundreds",
+      "opus": "",
+      "composer": "Butterworth, George",
+      "composer_death_year": 1916,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Butterworth%2C_George/6_Songs_from_A_Shropshire_Lad/5_The_lads_in_their_hundreds/lc6214847.mscx",
+        "sha256": "7c97e8b6b9e8b8895bf47ee88bae791149e2326f40375b4d0b8183733fcd4c71",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Butterworth,_George",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
+        ]
+      },
+      "output": {
+        "midi": "os_butterworth_george_lc6214847/os_butterworth_george_lc6214847.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-16"
+    },
+    {
+      "id": "os_butterworth_george_lc6214848",
+      "title": "6 Is my team ploughing",
+      "opus": "",
+      "composer": "Butterworth, George",
+      "composer_death_year": 1916,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Butterworth%2C_George/6_Songs_from_A_Shropshire_Lad/6_Is_my_team_ploughing/lc6214848.mscx",
+        "sha256": "506f1d03d789b2e4ad172b06d6e05bea3719640371d5d4154843abc1163991a9",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Butterworth,_George",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
+        ]
+      },
+      "output": {
+        "midi": "os_butterworth_george_lc6214848/os_butterworth_george_lc6214848.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-16"
+    },
+    {
+      "id": "os_butterworth_george_lc6377942",
+      "title": "1 Bredon Hill",
+      "opus": "",
+      "composer": "Butterworth, George",
+      "composer_death_year": 1916,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Butterworth%2C_George/Bredon_Hill_and_Other_Songs/1_Bredon_Hill/lc6377942.mscx",
+        "sha256": "d5427aee8d1ede828ecb39f62bfb8cc5c5527309e48223b7a6ac8c5f3d5c54c2",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Butterworth,_George",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
+        ]
+      },
+      "output": {
+        "midi": "os_butterworth_george_lc6377942/os_butterworth_george_lc6377942.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-16"
+    },
+    {
+      "id": "os_butterworth_george_lc6378337",
+      "title": "2 Oh Fair Enough are Sky and Plain",
+      "opus": "",
+      "composer": "Butterworth, George",
+      "composer_death_year": 1916,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Butterworth%2C_George/Bredon_Hill_and_Other_Songs/2_Oh_Fair_Enough_are_Sky_and_Plain/lc6378337.mscx",
+        "sha256": "b5b13ff5eda38f3ba1f3cf1824aa345122226be869f024a677ae4e2743d5c9a6",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Butterworth,_George",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
+        ]
+      },
+      "output": {
+        "midi": "os_butterworth_george_lc6378337/os_butterworth_george_lc6378337.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-16"
+    },
+    {
+      "id": "os_butterworth_george_lc6378373",
+      "title": "3 When the Lad for Longing Sighs",
+      "opus": "",
+      "composer": "Butterworth, George",
+      "composer_death_year": 1916,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Butterworth%2C_George/Bredon_Hill_and_Other_Songs/3_When_the_Lad_for_Longing_Sighs/lc6378373.mscx",
+        "sha256": "fd5f6befa36188e046bac9b1b0d83b27f82064729b8f7ad872f82e753838c6de",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Butterworth,_George",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
+        ]
+      },
+      "output": {
+        "midi": "os_butterworth_george_lc6378373/os_butterworth_george_lc6378373.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-16"
+    },
+    {
+      "id": "os_butterworth_george_lc6379527",
+      "title": "4 On the Idle Hill of Summer",
+      "opus": "",
+      "composer": "Butterworth, George",
+      "composer_death_year": 1916,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Butterworth%2C_George/Bredon_Hill_and_Other_Songs/4_On_the_Idle_Hill_of_Summer/lc6379527.mscx",
+        "sha256": "ffadeaea9dfd2f984e257c1a52c0aea7b2294c54b5c73080574563875910b3bd",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Butterworth,_George",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
+        ]
+      },
+      "output": {
+        "midi": "os_butterworth_george_lc6379527/os_butterworth_george_lc6379527.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-16"
+    },
+    {
+      "id": "os_butterworth_george_lc6379750",
+      "title": "5 With Rue my Heart is Laden",
+      "opus": "",
+      "composer": "Butterworth, George",
+      "composer_death_year": 1916,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Butterworth%2C_George/Bredon_Hill_and_Other_Songs/5_With_Rue_my_Heart_is_Laden/lc6379750.mscx",
+        "sha256": "749dc8c3528dee92d916375d5d4dfdd5192bd01dd7e8f251ea939c33e5802fc3",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Butterworth,_George",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
+        ]
+      },
+      "output": {
+        "midi": "os_butterworth_george_lc6379750/os_butterworth_george_lc6379750.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-16"
+    },
+    {
+      "id": "os_cellier_alfred_lc6480111",
+      "title": "Oh! Woman, Sweet Woman",
+      "opus": "",
+      "composer": "Cellier, Alfred",
+      "composer_death_year": 1891,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Cellier%2C_Alfred/_/Oh%21_Woman%2C_Sweet_Woman/lc6480111.mscx",
+        "sha256": "91fdc6e7d482a5b3f3c475cbc334954c9491cc87f5271dadc7b20ee55d9b0eb3",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Cellier,_Alfred",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
+        ]
+      },
+      "output": {
+        "midi": "os_cellier_alfred_lc6480111/os_cellier_alfred_lc6480111.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-16"
+    },
+    {
+      "id": "os_chabrier_emmanuel_lc6587611",
+      "title": "Ballade des gros dindons",
+      "opus": "",
+      "composer": "Chabrier, Emmanuel",
+      "composer_death_year": 1894,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Chabrier%2C_Emmanuel/_/Ballade_des_gros_dindons/lc6587611.mscx",
+        "sha256": "2bd65805b35ed5b23332eb7a29b5cfa976cc33f81c876d706ed24ff41aa61a9d",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Chabrier,_Emmanuel",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
+        ]
+      },
+      "output": {
+        "midi": "os_chabrier_emmanuel_lc6587611/os_chabrier_emmanuel_lc6587611.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-16"
+    },
+    {
+      "id": "os_chabrier_emmanuel_lc6497657",
+      "title": "Chanson pour Jeanne",
+      "opus": "",
+      "composer": "Chabrier, Emmanuel",
+      "composer_death_year": 1894,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Chabrier%2C_Emmanuel/_/Chanson_pour_Jeanne/lc6497657.mscx",
+        "sha256": "9550c49931370ae02722ae6ec2319e16dff40c569e99e1c3904ee012ce842f88",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Chabrier,_Emmanuel",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
+        ]
+      },
+      "output": {
+        "midi": "os_chabrier_emmanuel_lc6497657/os_chabrier_emmanuel_lc6497657.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-16"
+    },
+    {
+      "id": "os_chabrier_emmanuel_lc5077917",
+      "title": "Villanelle des petits canards",
+      "opus": "",
+      "composer": "Chabrier, Emmanuel",
+      "composer_death_year": 1894,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Chabrier%2C_Emmanuel/_/Villanelle_des_petits_canards/lc5077917.mscx",
+        "sha256": "3275829a7f2194f142facccb4c960e76ef1495f9fada143b9955014f9594c96f",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Chabrier,_Emmanuel",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
+        ]
+      },
+      "output": {
+        "midi": "os_chabrier_emmanuel_lc5077917/os_chabrier_emmanuel_lc5077917.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-16"
+    },
+    {
+      "id": "os_chaminade_c_cile_lc6260992",
+      "title": "Alleluia",
+      "opus": "",
+      "composer": "Chaminade, Cécile",
+      "composer_death_year": 1944,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Chaminade%2C_C%C3%A9cile/_/Alleluia/lc6260992.mscx",
+        "sha256": "3e7dccd0f7eea8f5cfff87b43b0a078b97997205cc89b7fa29160efdeb5980cb",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Chaminade,_Cécile",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
+        ]
+      },
+      "output": {
+        "midi": "os_chaminade_c_cile_lc6260992/os_chaminade_c_cile_lc6260992.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-16"
+    },
+    {
+      "id": "os_chaminade_c_cile_lc6261036",
+      "title": "Amertume",
+      "opus": "",
+      "composer": "Chaminade, Cécile",
+      "composer_death_year": 1944,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Chaminade%2C_C%C3%A9cile/_/Amertume/lc6261036.mscx",
+        "sha256": "ed922b8c9a8a05f790c3d631ddd01eac6d98ee02c3ba06488b4d66820ca767dd",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Chaminade,_Cécile",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
+        ]
+      },
+      "output": {
+        "midi": "os_chaminade_c_cile_lc6261036/os_chaminade_c_cile_lc6261036.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-16"
+    },
+    {
+      "id": "os_chaminade_c_cile_lc4999292",
+      "title": "Amoroso",
+      "opus": "",
+      "composer": "Chaminade, Cécile",
+      "composer_death_year": 1944,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Chaminade%2C_C%C3%A9cile/_/Amoroso/lc4999292.mscx",
+        "sha256": "bc02e38c82bf33fb2dfacaf975bcb6f0b97da1c9c1a48e23faa5ddb4ba83920f",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Chaminade,_Cécile",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
+        ]
+      },
+      "output": {
+        "midi": "os_chaminade_c_cile_lc4999292/os_chaminade_c_cile_lc4999292.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-16"
+    },
+    {
+      "id": "os_chaminade_c_cile_lc4999304",
+      "title": "Amour d’automne",
+      "opus": "",
+      "composer": "Chaminade, Cécile",
+      "composer_death_year": 1944,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Chaminade%2C_C%C3%A9cile/_/Amour_d%E2%80%99automne/lc4999304.mscx",
+        "sha256": "bc2cd7dda88fd23a7cfcb29616670abbff7637f6448c6ce419f98e168ee22d92",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Chaminade,_Cécile",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
+        ]
+      },
+      "output": {
+        "midi": "os_chaminade_c_cile_lc4999304/os_chaminade_c_cile_lc4999304.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-16"
+    },
+    {
+      "id": "os_chaminade_c_cile_lc6261607",
+      "title": "Au pays bleu",
+      "opus": "",
+      "composer": "Chaminade, Cécile",
+      "composer_death_year": 1944,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Chaminade%2C_C%C3%A9cile/_/Au_pays_bleu/lc6261607.mscx",
+        "sha256": "65919be2f8317c3e5505562d32f33f93ab96a6057a9c7d21e32053c09f72942f",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Chaminade,_Cécile",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
+        ]
+      },
+      "output": {
+        "midi": "os_chaminade_c_cile_lc6261607/os_chaminade_c_cile_lc6261607.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-16"
+    },
+    {
+      "id": "os_chaminade_c_cile_lc6262515",
+      "title": "Aubade",
+      "opus": "",
+      "composer": "Chaminade, Cécile",
+      "composer_death_year": 1944,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Chaminade%2C_C%C3%A9cile/_/Aubade/lc6262515.mscx",
+        "sha256": "2b4fa39bc3a50b09be1d8a0edf3df8116dc6b976356c73c9a0fe4d042aab340c",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Chaminade,_Cécile",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
+        ]
+      },
+      "output": {
+        "midi": "os_chaminade_c_cile_lc6262515/os_chaminade_c_cile_lc6262515.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-16"
+    },
+    {
+      "id": "os_chaminade_c_cile_lc4999309",
+      "title": "Auprès de ma mie",
+      "opus": "",
+      "composer": "Chaminade, Cécile",
+      "composer_death_year": 1944,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Chaminade%2C_C%C3%A9cile/_/Aupr%C3%A8s_de_ma_mie/lc4999309.mscx",
+        "sha256": "f067bae37fba245de84db6f9d65a697bb9e5b464bbe12d0bf662d12e916ea03d",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Chaminade,_Cécile",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
+        ]
+      },
+      "output": {
+        "midi": "os_chaminade_c_cile_lc4999309/os_chaminade_c_cile_lc4999309.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-16"
+    },
+    {
+      "id": "os_chaminade_c_cile_lc6262544",
+      "title": "Avril s’éveille",
+      "opus": "",
+      "composer": "Chaminade, Cécile",
+      "composer_death_year": 1944,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Chaminade%2C_C%C3%A9cile/_/Avril_s%E2%80%99%C3%A9veille/lc6262544.mscx",
+        "sha256": "302de49eef0ec79077fd069347a3718312eec194258f521a331123149fc883ad",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Chaminade,_Cécile",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
+        ]
+      },
+      "output": {
+        "midi": "os_chaminade_c_cile_lc6262544/os_chaminade_c_cile_lc6262544.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-16"
+    },
+    {
+      "id": "os_chaminade_c_cile_lc6264558",
+      "title": "Ballade à la lune",
+      "opus": "",
+      "composer": "Chaminade, Cécile",
+      "composer_death_year": 1944,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Chaminade%2C_C%C3%A9cile/_/Ballade_%C3%A0_la_lune/lc6264558.mscx",
+        "sha256": "b3e70444b1f72ff19b569b2db8157a6f8db31e83bbe89faa51b60d428c15c88b",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Chaminade,_Cécile",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
+        ]
+      },
+      "output": {
+        "midi": "os_chaminade_c_cile_lc6264558/os_chaminade_c_cile_lc6264558.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-16"
+    },
+    {
+      "id": "os_chaminade_c_cile_lc6264559",
+      "title": "Berceuse",
+      "opus": "",
+      "composer": "Chaminade, Cécile",
+      "composer_death_year": 1944,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Chaminade%2C_C%C3%A9cile/_/Berceuse/lc6264559.mscx",
+        "sha256": "cc4db066d1c0c137ebcafdd4950e57d1f188d4f286821d897f6f39d428be47ad",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Chaminade,_Cécile",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
+        ]
+      },
+      "output": {
+        "midi": "os_chaminade_c_cile_lc6264559/os_chaminade_c_cile_lc6264559.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-16"
+    },
+    {
+      "id": "os_chaminade_c_cile_lc6264560",
+      "title": "Bleus",
+      "opus": "",
+      "composer": "Chaminade, Cécile",
+      "composer_death_year": 1944,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Chaminade%2C_C%C3%A9cile/_/Bleus/lc6264560.mscx",
+        "sha256": "38de41382b2daff47874b5d6f13bacee73b909e4eece5822407e82a4fca38018",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Chaminade,_Cécile",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
+        ]
+      },
+      "output": {
+        "midi": "os_chaminade_c_cile_lc6264560/os_chaminade_c_cile_lc6264560.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-16"
+    },
+    {
+      "id": "os_chaminade_c_cile_lc6264562",
+      "title": "Bonne humeur",
+      "opus": "",
+      "composer": "Chaminade, Cécile",
+      "composer_death_year": 1944,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Chaminade%2C_C%C3%A9cile/_/Bonne_humeur/lc6264562.mscx",
+        "sha256": "caf81832cb58c63989ddd02ab659be23aa23c2b7cc41c320602046ebb8c42db8",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Chaminade,_Cécile",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
+        ]
+      },
+      "output": {
+        "midi": "os_chaminade_c_cile_lc6264562/os_chaminade_c_cile_lc6264562.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-16"
+    },
+    {
+      "id": "os_chaminade_c_cile_lc6415075",
+      "title": "Chanson de neige",
+      "opus": "",
+      "composer": "Chaminade, Cécile",
+      "composer_death_year": 1944,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Chaminade%2C_C%C3%A9cile/_/Chanson_de_neige/lc6415075.mscx",
+        "sha256": "c522817b54ccb3886004fab87bd88224b4957fe16f8c560823317fe2e6807e11",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Chaminade,_Cécile",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
+        ]
+      },
+      "output": {
+        "midi": "os_chaminade_c_cile_lc6415075/os_chaminade_c_cile_lc6415075.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-16"
+    },
+    {
+      "id": "os_chaminade_c_cile_lc6312216",
+      "title": "Chanson espagnole",
+      "opus": "",
+      "composer": "Chaminade, Cécile",
+      "composer_death_year": 1944,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Chaminade%2C_C%C3%A9cile/_/Chanson_espagnole/lc6312216.mscx",
+        "sha256": "1433a7d20758fa0fff260aafbee9f8fc435471c43b246696511fb4eb3cfe4469",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Chaminade,_Cécile",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
+        ]
+      },
+      "output": {
+        "midi": "os_chaminade_c_cile_lc6312216/os_chaminade_c_cile_lc6312216.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-16"
+    },
+    {
+      "id": "os_chaminade_c_cile_lc6293357",
+      "title": "Chanson groënlandaise",
+      "opus": "",
+      "composer": "Chaminade, Cécile",
+      "composer_death_year": 1944,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Chaminade%2C_C%C3%A9cile/_/Chanson_gro%C3%ABnlandaise/lc6293357.mscx",
+        "sha256": "793159de9f3bcbac4e343d3b46cea231d4df925e759a8dd0712783efe8166351",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Chaminade,_Cécile",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
+        ]
+      },
+      "output": {
+        "midi": "os_chaminade_c_cile_lc6293357/os_chaminade_c_cile_lc6293357.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-16"
+    },
+    {
+      "id": "os_chaminade_c_cile_lc4999324",
+      "title": "Colette",
+      "opus": "",
+      "composer": "Chaminade, Cécile",
+      "composer_death_year": 1944,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Chaminade%2C_C%C3%A9cile/_/Colette/lc4999324.mscx",
+        "sha256": "da7b962b632b51716b9e839b187d30ecb6d700a41b1e31d0abfe352f0f7d2161",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Chaminade,_Cécile",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
+        ]
+      },
+      "output": {
+        "midi": "os_chaminade_c_cile_lc4999324/os_chaminade_c_cile_lc4999324.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-16"
+    },
+    {
+      "id": "os_chaminade_c_cile_lc5001810",
+      "title": "Fleur jetée",
+      "opus": "",
+      "composer": "Chaminade, Cécile",
+      "composer_death_year": 1944,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Chaminade%2C_C%C3%A9cile/_/Fleur_jet%C3%A9e/lc5001810.mscx",
+        "sha256": "ac8dd12516a80cc9b5422a9b289eedaf11d55f847795c4bba6715d9d0310f595",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Chaminade,_Cécile",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
+        ]
+      },
+      "output": {
+        "midi": "os_chaminade_c_cile_lc5001810/os_chaminade_c_cile_lc5001810.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-16"
+    },
+    {
+      "id": "os_chaminade_c_cile_lc4999590",
+      "title": "L’absente",
+      "opus": "",
+      "composer": "Chaminade, Cécile",
+      "composer_death_year": 1944,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Chaminade%2C_C%C3%A9cile/_/L%E2%80%99absente/lc4999590.mscx",
+        "sha256": "031c67c72fc58b052c8c67fc9502ad4cf57a1c301dd780bb54d143ff5cea721b",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Chaminade,_Cécile",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
+        ]
+      },
+      "output": {
+        "midi": "os_chaminade_c_cile_lc4999590/os_chaminade_c_cile_lc4999590.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-16"
+    },
+    {
+      "id": "os_chaminade_c_cile_lc6260946",
+      "title": "L’allée d’émeraude et d’or",
+      "opus": "",
+      "composer": "Chaminade, Cécile",
+      "composer_death_year": 1944,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Chaminade%2C_C%C3%A9cile/_/L%E2%80%99all%C3%A9e_d%E2%80%99%C3%A9meraude_et_d%E2%80%99or/lc6260946.mscx",
+        "sha256": "737526d7e13893c8e31b4f495bb1c4a3a07662393c3f0bc8c584237851e769f8",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Chaminade,_Cécile",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
+        ]
+      },
+      "output": {
+        "midi": "os_chaminade_c_cile_lc6260946/os_chaminade_c_cile_lc6260946.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-16"
+    },
+    {
+      "id": "os_chaminade_c_cile_lc6263726",
+      "title": "L’amour captif",
+      "opus": "",
+      "composer": "Chaminade, Cécile",
+      "composer_death_year": 1944,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Chaminade%2C_C%C3%A9cile/_/L%E2%80%99amour_captif/lc6263726.mscx",
+        "sha256": "3f681052704deecfd9e5caec5631f59ce9c2c837f92fe93ab07ffdc02d6c3b59",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Chaminade,_Cécile",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
+        ]
+      },
+      "output": {
+        "midi": "os_chaminade_c_cile_lc6263726/os_chaminade_c_cile_lc6263726.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-16"
+    },
+    {
+      "id": "os_chaminade_c_cile_lc5987667",
+      "title": "L’été",
+      "opus": "",
+      "composer": "Chaminade, Cécile",
+      "composer_death_year": 1944,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Chaminade%2C_C%C3%A9cile/_/L%E2%80%99%C3%A9t%C3%A9/lc5987667.mscx",
+        "sha256": "2e5371e7a0dae0b134e38aafc70021c1f983492f36c60570da967dbae19471c1",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Chaminade,_Cécile",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
+        ]
+      },
+      "output": {
+        "midi": "os_chaminade_c_cile_lc5987667/os_chaminade_c_cile_lc5987667.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-16"
+    },
+    {
+      "id": "os_chaminade_c_cile_lc4999332",
+      "title": "L’Idéal",
+      "opus": "",
+      "composer": "Chaminade, Cécile",
+      "composer_death_year": 1944,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Chaminade%2C_C%C3%A9cile/_/L%E2%80%99Id%C3%A9al/lc4999332.mscx",
+        "sha256": "f8ac7a665b31445b2a567751b970dfabb24ac57d9157627bf08f886c462c576b",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Chaminade,_Cécile",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
+        ]
+      },
+      "output": {
+        "midi": "os_chaminade_c_cile_lc4999332/os_chaminade_c_cile_lc4999332.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-16"
+    },
+    {
+      "id": "os_chaminade_c_cile_lc4999581",
+      "title": "La fiancée du soldat",
+      "opus": "",
+      "composer": "Chaminade, Cécile",
+      "composer_death_year": 1944,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Chaminade%2C_C%C3%A9cile/_/La_fianc%C3%A9e_du_soldat/lc4999581.mscx",
+        "sha256": "dfee0587b0f746c7cfd0f783b5db772f648b5ea390d6730b416f114eec0c0349",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Chaminade,_Cécile",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
+        ]
+      },
+      "output": {
+        "midi": "os_chaminade_c_cile_lc4999581/os_chaminade_c_cile_lc4999581.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-16"
+    },
+    {
+      "id": "os_chaminade_c_cile_lc4999602",
+      "title": "Les rêves",
+      "opus": "",
+      "composer": "Chaminade, Cécile",
+      "composer_death_year": 1944,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Chaminade%2C_C%C3%A9cile/_/Les_r%C3%AAves/lc4999602.mscx",
+        "sha256": "d970f3eba3270f1840ad830da9ce9d75cba994891c8ce05a1eb7ebd61330d2ce",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Chaminade,_Cécile",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
+        ]
+      },
+      "output": {
+        "midi": "os_chaminade_c_cile_lc4999602/os_chaminade_c_cile_lc4999602.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-16"
+    },
+    {
+      "id": "os_chaminade_c_cile_lc5001820",
+      "title": "Madrigal",
+      "opus": "",
+      "composer": "Chaminade, Cécile",
+      "composer_death_year": 1944,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Chaminade%2C_C%C3%A9cile/_/Madrigal/lc5001820.mscx",
+        "sha256": "256efcc6ce3eb79ca142d3e28ba1ad32bd2250e849170073c84cca8d91f0e2ec",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Chaminade,_Cécile",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
+        ]
+      },
+      "output": {
+        "midi": "os_chaminade_c_cile_lc5001820/os_chaminade_c_cile_lc5001820.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-16"
+    },
+    {
+      "id": "os_chaminade_c_cile_lc4999607",
+      "title": "Plaintes d’amour",
+      "opus": "",
+      "composer": "Chaminade, Cécile",
+      "composer_death_year": 1944,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Chaminade%2C_C%C3%A9cile/_/Plaintes_d%E2%80%99amour/lc4999607.mscx",
+        "sha256": "f0745d502427ce487eb513dd2c4b98cb65ee1bb2cf77540919fe69ed221a2a8b",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Chaminade,_Cécile",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
+        ]
+      },
+      "output": {
+        "midi": "os_chaminade_c_cile_lc4999607/os_chaminade_c_cile_lc4999607.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-16"
+    },
+    {
+      "id": "os_chaminade_c_cile_lc5000336",
+      "title": "Rêve d’un soir",
+      "opus": "",
+      "composer": "Chaminade, Cécile",
+      "composer_death_year": 1944,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Chaminade%2C_C%C3%A9cile/_/R%C3%AAve_d%E2%80%99un_soir/lc5000336.mscx",
+        "sha256": "5e7a79b5d802575b3424b7c8eee76e37039c6ddc0d1030080fd0bea15e883b07",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Chaminade,_Cécile",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
+        ]
+      },
+      "output": {
+        "midi": "os_chaminade_c_cile_lc5000336/os_chaminade_c_cile_lc5000336.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-16"
+    },
+    {
+      "id": "os_chaminade_c_cile_lc5000341",
+      "title": "Ritournelle",
+      "opus": "",
+      "composer": "Chaminade, Cécile",
+      "composer_death_year": 1944,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Chaminade%2C_C%C3%A9cile/_/Ritournelle/lc5000341.mscx",
+        "sha256": "ab833cdf84b6a7afa8498e0608b88e3a0e28861af7bc68575f88dbe98e5130d4",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Chaminade,_Cécile",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
+        ]
+      },
+      "output": {
+        "midi": "os_chaminade_c_cile_lc5000341/os_chaminade_c_cile_lc5000341.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-16"
+    },
+    {
+      "id": "os_chaminade_c_cile_lc5000347",
+      "title": "Rosemonde",
+      "opus": "",
+      "composer": "Chaminade, Cécile",
+      "composer_death_year": 1944,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Chaminade%2C_C%C3%A9cile/_/Rosemonde/lc5000347.mscx",
+        "sha256": "831c1c642a6bfb38d19d2adfb229db0f30d0d1a7628f9fe8a60b8e41dd15e092",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Chaminade,_Cécile",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
+        ]
+      },
+      "output": {
+        "midi": "os_chaminade_c_cile_lc5000347/os_chaminade_c_cile_lc5000347.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-16"
+    },
+    {
+      "id": "os_chaminade_c_cile_lc5004771",
+      "title": "Souhait",
+      "opus": "",
+      "composer": "Chaminade, Cécile",
+      "composer_death_year": 1944,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Chaminade%2C_C%C3%A9cile/_/Souhait/lc5004771.mscx",
+        "sha256": "f14015e979d78f7600e0439ed0d13eb8826cdcc2805257c8dadca2d99551bd7a",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Chaminade,_Cécile",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
+        ]
+      },
+      "output": {
+        "midi": "os_chaminade_c_cile_lc5004771/os_chaminade_c_cile_lc5004771.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-16"
+    },
+    {
+      "id": "os_chaminade_c_cile_lc5000363",
+      "title": "Sur la plage",
+      "opus": "",
+      "composer": "Chaminade, Cécile",
+      "composer_death_year": 1944,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Chaminade%2C_C%C3%A9cile/_/Sur_la_plage/lc5000363.mscx",
+        "sha256": "2aa70789030b28f92d1fcae1ae884f848f1823f0942a4ce259321e9e85c64fe3",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Chaminade,_Cécile",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
+        ]
+      },
+      "output": {
+        "midi": "os_chaminade_c_cile_lc5000363/os_chaminade_c_cile_lc5000363.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-16"
+    },
+    {
+      "id": "os_chausson_ernest_lc5077645",
+      "title": "1 Nanny",
+      "opus": "",
+      "composer": "Chausson, Ernest",
+      "composer_death_year": 1899,
+      "source": {
+        "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Chausson%2C_Ernest/7_M%C3%A9lodies%2C_Op.2/1_Nanny/lc5077645.mscx",
+        "sha256": "d84f6856cebe50cf36db7ebe2d729d4333e47653bf0ba0c4a24a66223145eb9e",
+        "format": "mscx",
+        "license": "OpenScore Lieder の表示では CC0（権利を放棄。表示は必須ではない）",
+        "license_code": "CC0",
+        "site": "OpenScore Lieder（MuseScore 形式の楽譜。CC0）",
+        "composer_dir": "Chausson,_Ernest",
+        "normalized": [
+          "MuseScore の XML を直接読んで MIDI に変換（くり返し・かっこを展開し、入れ子を含む）"
+        ]
+      },
+      "output": {
+        "midi": "os_chausson_ernest_lc5077645/os_chausson_ernest_lc5077645.mid",
+        "tool": "MuseScore 形式を直接変換（tools/mscx_to_midi.py）"
+      },
+      "generated_on": "2026-12-16"
     }
   ],
   "failed": {
