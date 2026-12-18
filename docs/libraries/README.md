@@ -40,3 +40,14 @@
 | `char_class` | C++ | 文字（コードポイント）の種類の判定 | [char-class.md](char-class.md) |
 
 2回目の4件は実装済みです（ブランチ `library-batch-2`）。Issue は #59〜#62 に紐づけています。
+
+## 次の4件（並行開発の3回目）
+
+| ライブラリ | 言語 | 何をするか | 設計書 |
+| --- | --- | --- | --- |
+| `jp_holiday` | Python | 国民の祝日の判定（振替・国民の休日を含む） | [jp-holiday.md](jp-holiday.md) |
+| `corp_number` | Python | 法人番号（13桁）の検査数字の検証 | [corp-number.md](corp-number.md) |
+| `yen_format` | Python | 金額の円表記（3桁区切り）と解析 | [yen-format.md](yen-format.md) |
+| `width_convert` | C++ | 全角・半角の英数字・記号・空白の変換 | [width-convert.md](width-convert.md) |
+
+3回目の4件は設計書の段階です（実装は未着手）。Issue を起票してから実装します。
