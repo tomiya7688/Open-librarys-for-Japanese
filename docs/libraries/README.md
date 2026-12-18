@@ -51,3 +51,14 @@
 | `width_convert` | C++ | 全角・半角の英数字・記号・空白の変換 | [width-convert.md](width-convert.md) |
 
 3回目の4件は設計書の段階です（実装は未着手）。Issue を起票してから実装します。
+
+## 次の4件（並行開発の4回目）
+
+| ライブラリ | 言語 | 何をするか | 設計書 |
+| --- | --- | --- | --- |
+| `kanji_eto` | Python | 西暦から干支（十干・十二支）を求める | [kanji-eto.md](kanji-eto.md) |
+| `jp_age` | Python | 満年齢・数え年・年齢区分の計算 | [jp-age.md](jp-age.md) |
+| `jp_business_day` | Python | 営業日の判定と加算・計数（`jp_holiday` を使う） | [jp-business-day.md](jp-business-day.md) |
+| `kana_width` | C++ | 半角カタカナと全角カタカナの相互変換 | [kana-width.md](kana-width.md) |
+
+4回目の4件は設計書の段階です（実装は未着手）。Issue を起票してから実装します。
