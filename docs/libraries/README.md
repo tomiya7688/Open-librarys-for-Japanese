@@ -29,3 +29,14 @@
 
 - 文書の状態: 実装済み（4件すべて main に反映）
 - 最終確認日: 2026-12-18
+
+## 次の4件（並行開発の2回目）
+
+| ライブラリ | 言語 | 何をするか | 設計書 |
+| --- | --- | --- | --- |
+| `jp_phone` | Python | 日本の電話番号の検査と整形 | [jp-phone.md](jp-phone.md) |
+| `jp_postal` | Python | 郵便番号（7桁）の検査と表記の統一 | [jp-postal.md](jp-postal.md) |
+| `kana_romaji` | Python | ひらがな・カタカナのヘボン式ローマ字変換 | [kana-romaji.md](kana-romaji.md) |
+| `char_class` | C++ | 文字（コードポイント）の種類の判定 | [char-class.md](char-class.md) |
+
+2回目の4件は実装済みです（ブランチ `library-batch-2`）。Issue は #59〜#62 に紐づけています。
