@@ -39,4 +39,4 @@
 | `kana_romaji` | Python | ひらがな・カタカナのヘボン式ローマ字変換 | [kana-romaji.md](kana-romaji.md) |
 | `char_class` | C++ | 文字（コードポイント）の種類の判定 | [char-class.md](char-class.md) |
 
-2回目の4件は設計書の段階です（実装は未着手）。Issue を起票してから実装します。
+2回目の4件は実装済みです（ブランチ `library-batch-2`）。Issue は #59〜#62 に紐づけています。
