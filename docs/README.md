@@ -30,6 +30,7 @@
 | --- | --- | --- | --- | --- |
 | クラシック音楽の演奏データ | 保護期間満了の作品から、原典を使って演奏データ（MIDI）を作る流れ | [classical-music/README.md](./classical-music/README.md) | 作成中 | 2026-11-29 |
 | 楽譜と音源の相互変換 | 楽譜から音源を作る道具と、音源・MIDI から楽譜を作る計画 | [score-audio/README.md](./score-audio/README.md) | 作成中 | 2026-12-09 |
+| 日本語ライブラリ（並行開発の4件） | 4件の概要と、各ライブラリの設計 | [libraries/README.md](libraries/README.md) | 作成中 | 2026-12-18 |
 
 ## 判断記録
 
