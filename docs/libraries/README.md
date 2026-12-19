@@ -73,3 +73,15 @@
 | `jp_line_break` | C++ | 日本語の禁則処理（行頭・行末禁止の文字）の判定 | [jp-line-break.md](jp-line-break.md) |
 
 5回目の4件は実装済みです（それぞれの設計書の状態を参照）。PR で Issue #74〜#77 に紐づけ、マージ後に閉じます。
+
+## 6回目の4件（並行開発）
+
+| ライブラリ | 言語 | 何をするか | 設計書 |
+| --- | --- | --- | --- |
+| `jp_prefecture` | Python | 都道府県のコード・名称・地方区分 | [jp-prefecture.md](jp-prefecture.md) |
+| `jp_fiscal_year` | Python | 会計年度（4月始まり）と四半期 | [jp-fiscal-year.md](jp-fiscal-year.md) |
+| `jp_mora` | Python | 仮名の拍（モーラ）への分割と拍数 | [jp-mora.md](jp-mora.md) |
+| `jp_text_wrap` | C++ | 表示幅による折り返し位置の計算 | [jp-text-wrap.md](jp-text-wrap.md) |
+
+6回目の4件は実装済みです（それぞれの設計書の状態を参照）。PR で Issue #79〜#82 に紐づけ、マージ後に閉じます。`jp_text_wrap` は行頭禁止の規則に既知の制約があります（設計書を参照）。
+
