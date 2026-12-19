@@ -353,30 +353,72 @@ public:
     /*
     {
       "責務": { "BinarySearchTree": "他の木の内容を移動して構築する" },
-      "処理": ["既定のムーブ構築により root_、size_、compare_ を移す"],
-      "引数": {},
+      "処理": [
+        "other の root_ を unique_ptr のムーブで受け取る",
+        "size_ と compare_ を移す",
+        "other の size_ を 0 にする"
+      ],
+      "引数": { "other": "移動元の木（移動後は空の木になる）" },
       "戻り値": [],
+      "副作用": { "other": "根を失い、size_ が 0 になる" },
       "補足": [
-        "移動元の root_ は空になるが、size_ は既定のムーブでは 0 に戻らない",
-        "移動後の移動元は再利用しない"
+        "移動元は空の木になり、size_ も 0 になる",
+        "移動元は空の木として再利用できる"
       ]
     }
     */
-    BinarySearchTree(BinarySearchTree&&) noexcept = default;
+    BinarySearchTree(BinarySearchTree&& other) noexcept
+        : root_(std::move(other.root_)),
+          size_(other.size_),
+          compare_(std::move(other.compare_)) {
+        // 移動元は空の木として扱えるよう size_ を 0 にする
+        other.size_ = 0;
+    }
 
     /*
     {
       "責務": { "operator=": "他の木の内容を移動して代入する" },
-      "処理": ["既定のムーブ代入により root_、size_、compare_ を移す"],
-      "引数": {},
-      "戻り値": [],
+      "処理": [
+        "自己代入なら何もしない",
+        "other の root_ を unique_ptr のムーブで受け取る",
+        "size_ と compare_ を移す",
+        "other の size_ を 0 にする"
+      ],
+      "引数": { "other": "移動元の木（移動後は空の木になる）" },
+      "戻り値": { "*this": "代入後の自身への参照" },
+      "副作用": {
+        "this": "内容が other の内容に置き換わる",
+        "other": "根を失い、size_ が 0 になる"
+      },
       "補足": [
-        "移動元の root_ は空になるが、size_ は既定のムーブでは 0 に戻らない",
-        "移動後の移動元は再利用しない"
+        "移動元は空の木になり、size_ も 0 になる",
+        "移動元は空の木として再利用できる"
       ]
     }
     */
-    BinarySearchTree& operator=(BinarySearchTree&&) noexcept = default;
+    BinarySearchTree& operator=(BinarySearchTree&& other) noexcept {
+        // 自分自身への移動代入は何もしない
+        if (this == &other) {
+            return *this;
+        }
+
+        root_ = std::move(other.root_);
+        size_ = other.size_;
+        compare_ = std::move(other.compare_);
+        // 移動元は空の木として扱えるよう size_ を 0 にする
+        other.size_ = 0;
+        return *this;
+    }
+
+    /*
+    {
+      "責務": { "~BinarySearchTree": "木を破棄する（既定の破棄処理に任せる）" },
+      "処理": ["root_ の unique_ptr により全ノードを既定の破棄処理で解放する"],
+      "引数": {},
+      "戻り値": []
+    }
+    */
+    ~BinarySearchTree() = default;
 
     /*
     {

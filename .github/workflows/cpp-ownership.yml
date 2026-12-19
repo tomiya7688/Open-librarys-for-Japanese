@@ -1,0 +1,29 @@
+name: C++ ownership checks
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  sanitize:
+    name: sanitize (ASan / UBSan / LSan)
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Test all C++ libraries under sanitizers
+        run: tools/check_cpp_ownership.sh sanitize
+
+  tidy:
+    name: clang-tidy (ownership and move checks)
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install clang-tidy
+        run: sudo apt-get update && sudo apt-get install -y clang-tidy
+      - name: Analyze all C++ libraries
+        run: tools/check_cpp_ownership.sh tidy

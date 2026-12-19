@@ -1,3 +1,6 @@
 
 # Python の実行時キャッシュ
 __pycache__/
+
+# C++ の所有権検査の作業フォルダ（tools/check_cpp_ownership.sh）
+build/
