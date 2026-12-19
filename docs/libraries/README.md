@@ -62,3 +62,14 @@
 | `kana_width` | C++ | 半角カタカナと全角カタカナの相互変換 | [kana-width.md](kana-width.md) |
 
 4回目の4件は設計書の段階です（実装は未着手）。Issue を起票してから実装します。
+
+## 5回目の4件（並行開発）
+
+| ライブラリ | 言語 | 何をするか | 設計書 |
+| --- | --- | --- | --- |
+| `yomi_sort_key` | Python | 読みの順で並べるためのキーを作る | [yomi-sort-key.md](yomi-sort-key.md) |
+| `jp_tax` | Python | 消費税の税込・税抜の計算と端数処理 | [jp-tax.md](jp-tax.md) |
+| `jp_csv_encoding` | Python | 日本語 CSV の文字コード（UTF-8・BOM・CP932）の判定と読み込み | [jp-csv-encoding.md](jp-csv-encoding.md) |
+| `jp_line_break` | C++ | 日本語の禁則処理（行頭・行末禁止の文字）の判定 | [jp-line-break.md](jp-line-break.md) |
+
+5回目の4件は実装済みです（それぞれの設計書の状態を参照）。PR で Issue #74〜#77 に紐づけ、マージ後に閉じます。
