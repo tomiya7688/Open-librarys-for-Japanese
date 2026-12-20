@@ -95,3 +95,14 @@
 | `jp_manuscript` | C++ | 字数から原稿用紙の枚数・行数を求める | [jp-manuscript.md](jp-manuscript.md) |
 
 7回目の4件は実装済みです（テストは各ライブラリで通過）。
+
+## 8回目の4件（並行開発）
+
+| ライブラリ | 言語 | 何をするか | 設計書 |
+| --- | --- | --- | --- |
+| `jp_bank_code` | Python | 金融機関コード（4 桁）と支店コード（3 桁）の形式検査と整形 | [jp-bank-code.md](jp-bank-code.md) |
+| `jp_isbn` | Python | ISBN の検査、ISBN-10 と ISBN-13 の相互変換、日本の ISBN の判定 | [jp-isbn.md](jp-isbn.md) |
+| `jp_numeral_reading` | Python | 整数を日本語の読み（ひらがな）に変える | [jp-numeral-reading.md](jp-numeral-reading.md) |
+| `kana_gojuon` | C++ | ひらがな・カタカナの五十音の行と段を判定する | [kana-gojuon.md](kana-gojuon.md) |
+
+8回目の4件は設計書の段階です（実装は未着手）。
