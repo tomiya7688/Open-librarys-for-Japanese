@@ -160,4 +160,4 @@
 | `jp_honorific` | Python | [jp-honorific.md](jp-honorific.md) |
 | `jp_json_escape` | C++17 | [jp-json-escape.md](jp-json-escape.md) |
 
-13回目の4件は設計書の段階です（実装は未着手）。
+13回目の4件は実装済みです（テスト通過）。
