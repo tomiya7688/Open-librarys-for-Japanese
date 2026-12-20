@@ -97,6 +97,9 @@ player.on_update = [](olj::game::GameObject& self, float dt) {
 };
 ```
 
+`on_update` の中で `create` しても安全です。その update の中で作られたオブジェクトは、その update では更新されず、次の update から更新されます。
+`on_update` が例外を投げても、シーンは更新中の状態に残りません。
+
 `rotation` は度数法として扱うデータです。
 
 このライブラリ自体は行列変換や描画をしないので、SDL / OpenGL / Vulkan / DirectX 等の描画側で必要な形式に変換してください。
@@ -137,7 +140,8 @@ player.remove_component<Health>();
 ```
 
 同じ型のcomponentは1オブジェクトにつき1つです。
-再度 `add_component<T>` すると置き換えます。
+再度 `add_component<T>` すると、代入可能な型では既存の値へ代入し、以前に取得した参照は同じ値を指したまま有効です。
+代入できない型は値を置き換えるため、以前の参照は無効になります。
 
 ## tag
 
