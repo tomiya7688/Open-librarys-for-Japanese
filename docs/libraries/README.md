@@ -127,4 +127,4 @@
 | `jp_sentence_split` | Python | 日本語の文章を、句点・感嘆符・疑問符で文に分ける（かぎ括弧の中は分けない） | [jp-sentence-split.md](jp-sentence-split.md) |
 | `utf8_validate` | C++ | バイト列が正しい UTF-8 かを検査し、不正な位置を返す | [utf8-validate.md](utf8-validate.md) |
 
-10回目の4件は設計書の段階です（実装は未着手）。
+10回目の4件は実装済みです（テスト通過）。
