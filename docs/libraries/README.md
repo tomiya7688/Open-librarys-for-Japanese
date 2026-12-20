@@ -106,3 +106,14 @@
 | `kana_gojuon` | C++ | ひらがな・カタカナの五十音の行と段を判定する | [kana-gojuon.md](kana-gojuon.md) |
 
 8回目の4件は実装済みです（テストは各ライブラリで通過）。
+
+## 9回目の4件（並行開発）
+
+| ライブラリ | 言語 | 何をするか | 設計書 |
+| --- | --- | --- | --- |
+| `jp_furigana` | Python | フリガナの検査、ひらがなとカタカナの相互変換 | [jp-furigana.md](jp-furigana.md) |
+| `jp_time_ja` | Python | 日本語の時刻表記（午前・午後）と 24 時間制の相互変換 | [jp-time-ja.md](jp-time-ja.md) |
+| `jp_weekday` | Python | 日付から日本語の曜日を求め、週末かどうかを判定する | [jp-weekday.md](jp-weekday.md) |
+| `char_ngram` | C++ | 文字単位の n-gram を取り出す | [char-ngram.md](char-ngram.md) |
+
+9回目の4件は実装済みです（テストは各ライブラリで通過）。
