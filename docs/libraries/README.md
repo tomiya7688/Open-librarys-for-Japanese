@@ -116,4 +116,4 @@
 | `jp_weekday` | Python | 日付から日本語の曜日を求め、週末かどうかを判定する | [jp-weekday.md](jp-weekday.md) |
 | `char_ngram` | C++ | 文字単位の n-gram を取り出す | [char-ngram.md](char-ngram.md) |
 
-9回目の4件は設計書の段階です（実装は未着手）。
+9回目の4件は実装済みです（テストは各ライブラリで通過）。
