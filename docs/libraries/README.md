@@ -139,3 +139,14 @@
 | `jp_truncate` | C++17 | [jp-truncate.md](jp-truncate.md) |
 
 11回目の4件は実装済みです（テスト通過）。
+
+## 12回目の4件（並行開発）
+
+| ライブラリ | 言語 | 設計書 |
+| --- | --- | --- |
+| `jp_slug` | Python | [jp-slug.md](jp-slug.md) |
+| `jp_char_count` | Python | [jp-char-count.md](jp-char-count.md) |
+| `jp_ruby_strip` | Python | [jp-ruby-strip.md](jp-ruby-strip.md) |
+| `jp_bracket_check` | C++17 | [jp-bracket-check.md](jp-bracket-check.md) |
+
+12回目の4件は実装済みです（テスト通過）。
