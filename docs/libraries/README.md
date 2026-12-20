@@ -85,3 +85,13 @@
 
 6回目の4件は実装済みです（それぞれの設計書の状態を参照）。PR で Issue #79〜#82 に紐づけ、マージ後に閉じます。`jp_text_wrap` は行頭禁止の規則に既知の制約があります（設計書を参照）。
 
+## 7回目の4件（並行開発）
+
+| ライブラリ | 言語 | 何をするか | 設計書 |
+| --- | --- | --- | --- |
+| `jp_school_year` | Python | 生年月日から学年（4月始まり）と学校区分 | [jp-school-year.md](jp-school-year.md) |
+| `jp_ruby` | Python | 振り仮名（ruby タグ）の HTML を作る（エスケープ付き） | [jp-ruby.md](jp-ruby.md) |
+| `jp_constellation` | Python | 誕生日から星座を求める | [jp-constellation.md](jp-constellation.md) |
+| `jp_manuscript` | C++ | 字数から原稿用紙の枚数・行数を求める | [jp-manuscript.md](jp-manuscript.md) |
+
+7回目の4件は設計書の段階です（実装は未着手）。Issue を起票してから実装します。
