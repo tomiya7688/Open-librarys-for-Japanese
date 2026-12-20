@@ -27,3 +27,14 @@ jobs:
         run: sudo apt-get update && sudo apt-get install -y clang-tidy
       - name: Analyze all C++ libraries
         run: tools/check_cpp_ownership.sh tidy
+
+  selftest:
+    name: selftest (checks detect the sample defects)
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install clang-tidy
+        run: sudo apt-get update && sudo apt-get install -y clang-tidy
+      - name: Confirm the checks detect the sample defects
+        run: tools/check_cpp_ownership.sh selftest

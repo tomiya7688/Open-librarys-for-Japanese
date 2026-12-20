@@ -40,7 +40,7 @@ tidy で有効にする検査（`TIDY_CHECKS`）は次のとおりです。
 ## テスト方針
 
 - 既存の各ライブラリのテストが、sanitize モードで通ることを確かめます。
-- 故意に解放漏れや move 後の使用を書いたサンプルで、検査が検出することを確かめます。これは未実施です（次の作業で追加します）。
+- 故意に解放漏れや move 後の使用を書いたサンプル（`tools/cpp_ownership_samples/` の `leak.cpp` と `use_after_move.cpp`）で、検査が検出することを確かめます。`tools/check_cpp_ownership.sh selftest` が、LSan の失敗と clang-tidy の指摘を自動で確かめ、CI の `selftest` ジョブで毎回実行します。
 
 ## 判断記録
 
