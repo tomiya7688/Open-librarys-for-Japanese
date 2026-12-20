@@ -138,4 +138,4 @@
 | `jp_address_normalize` | Python | [jp-address-normalize.md](jp-address-normalize.md) |
 | `jp_truncate` | C++17 | [jp-truncate.md](jp-truncate.md) |
 
-11回目の4件は設計書の段階です（実装は未着手）。
+11回目の4件は実装済みです（テスト通過）。
