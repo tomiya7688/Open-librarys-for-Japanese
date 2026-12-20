@@ -105,4 +105,4 @@
 | `jp_numeral_reading` | Python | 整数を日本語の読み（ひらがな）に変える | [jp-numeral-reading.md](jp-numeral-reading.md) |
 | `kana_gojuon` | C++ | ひらがな・カタカナの五十音の行と段を判定する | [kana-gojuon.md](kana-gojuon.md) |
 
-8回目の4件は設計書の段階です（実装は未着手）。
+8回目の4件は実装済みです（テストは各ライブラリで通過）。
