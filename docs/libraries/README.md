@@ -149,4 +149,4 @@
 | `jp_ruby_strip` | Python | [jp-ruby-strip.md](jp-ruby-strip.md) |
 | `jp_bracket_check` | C++17 | [jp-bracket-check.md](jp-bracket-check.md) |
 
-12回目の4件は設計書の段階です（実装は未着手）。
+12回目の4件は実装済みです（テスト通過）。
