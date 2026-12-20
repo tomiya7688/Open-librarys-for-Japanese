@@ -578,15 +578,20 @@ public:
     {
       "責務": { "add_component": "型 T のコンポーネントを構築して保持し、その参照を返す" },
       "処理": [
-        "T を args から構築して std::any に包む",
-        "同じ型のコンポーネントが既にあれば値を置き換え、無ければ新しく登録する",
+        "同じ型のコンポーネントが無ければ、T を args から構築して新しく登録する",
+        "同じ型が既にあり T が代入可能なら、構築した値を既存の値へ代入して同じ場所を保つ",
+        "同じ型が既にあり T が代入可能でなければ、構築した値で置き換える",
         "保持している値への T& を返す"
       ],
       "引数": { "args": "T のコンストラクタへ渡す引数（可変長）" },
       "戻り値": { "T&": "登録されたコンポーネントへの参照" },
-      "副作用": { "components_": "同じ型は上書き、無ければ追加する" },
+      "副作用": { "components_": "同じ型は値を更新（代入または置き換え）、無ければ追加する" },
       "エラー": { "static_assert": "T が参照型のとき" },
-      "補足": ["同じ型を再登録すると、以前に取得した参照は無効になる"]
+      "補足": [
+        "代入可能な型を再登録しても、以前に取得した参照は同じ値を指したまま有効になる",
+        "代入できない型は従来どおり置き換えるため、以前に取得した参照は無効になる",
+        "std::any は値を保持するため、T はコピー構築可能である必要がある"
+      ]
     }
     */
     template <typename T, typename... Args>
@@ -598,17 +603,27 @@ public:
 
         // 型情報をキーにして、コンポーネントを識別する
         const std::type_index key(typeid(T));
-        auto value = std::any(T(std::forward<Args>(args)...));
         auto it = components_.find(key);
 
-        // 未登録なら新しく追加し、登録済みなら値を置き換える
+        // 未登録なら新しく追加して、その値への参照を返す
         if (it == components_.end()) {
-            it = components_.emplace(key, std::move(value)).first;
-        } else {
-            it->second = std::move(value);
+            it = components_.emplace(
+                key,
+                std::any(T(std::forward<Args>(args)...))
+            ).first;
+            return std::any_cast<T&>(it->second);
         }
 
-        return std::any_cast<T&>(it->second);
+        // 代入可能な型は既存の値へ代入し、参照のアドレスを保つ
+        if constexpr (std::is_move_assignable_v<T>) {
+            T& existing = *std::any_cast<T>(&it->second);
+            existing = T(std::forward<Args>(args)...);
+            return existing;
+        } else {
+            // 代入できない型は値を置き換える
+            it->second = std::any(T(std::forward<Args>(args)...));
+            return std::any_cast<T&>(it->second);
+        }
     }
 
     /*
@@ -1027,21 +1042,26 @@ public:
       "責務": { "update": "全オブジェクトを dt 秒だけ更新し、予約された削除を反映する" },
       "処理": [
         "dt が負なら例外を投げる",
-        "updating_ を true にする",
+        "updating_ を true にするガードを作る",
+        "更新開始時点の件数を数え、添字で先頭から順に各オブジェクトを処理する",
         "有効で削除予約されていないオブジェクトについて on_update を呼ぶ",
         "速度に加速度 * dt を加え、位置に速度 * dt を加える",
-        "updating_ を false に戻し、flush_destroyed で予約された削除を反映する"
+        "正常終了時はガードが updating_ を false に戻した後、flush_destroyed で予約された削除を反映する"
       ],
       "引数": { "dt": "経過時間（秒）。0 以上" },
       "戻り値": [],
       "副作用": {
         "各オブジェクト": "速度・位置・on_update の処理で状態が変わる",
-        "objects_": "予約された削除が反映される"
+        "objects_": "正常終了時に予約された削除が反映される"
       },
-      "エラー": { "std::invalid_argument": "dt が負のとき" },
+      "エラー": {
+        "std::invalid_argument": "dt が負のとき",
+        "on_update からの例外": "ガードが updating_ を false に戻したうえで再送出する。flush_destroyed は呼ばれず、予約された削除は次の update の後に反映される"
+      },
       "補足": [
-        "on_update の中で例外が起きると updating_ が true のまま残る",
-        "update 中に create を呼ぶと objects_ が再配置され、反復中の参照が無効になる恐れがある"
+        "update 中に create されたオブジェクトは、その更新では処理せず次の update から処理する",
+        "オブジェクトは unique_ptr の先の GameObject を添字ごとに参照し、ベクタの要素の参照は保持しない",
+        "update 中の create で objects_ が再配置されても、反復は添字で行うため安全である"
       ]
     }
     */
@@ -1050,26 +1070,34 @@ public:
             throw std::invalid_argument("Scene::update dt must be >= 0");
         }
 
-        updating_ = true;
+        {
+            // 例外が出ても updating_ を false に戻すガード
+            UpdateGuard guard(updating_);
 
-        for (auto& object : objects_) {
-            // 無効または削除予約済みのオブジェクトは更新しない
-            if (!object->active ||
-                pending_destroy_.count(object->id()) != 0) {
-                continue;
+            // update 開始時点の件数だけを処理し、途中で作られたものは次の update に回す
+            const std::size_t count = objects_.size();
+            for (std::size_t index = 0; index < count; ++index) {
+                // ベクタの要素ではなく unique_ptr の先の GameObject を参照する
+                GameObject& object = *objects_[index];
+
+                // 無効または削除予約済みのオブジェクトは更新しない
+                if (!object.active ||
+                    pending_destroy_.count(object.id()) != 0) {
+                    continue;
+                }
+
+                // ユーザー定義の更新処理を先に呼ぶ
+                if (object.on_update) {
+                    object.on_update(object, dt);
+                }
+
+                // 速度と位置を積分する（簡易的な前進オイラー法）
+                object.velocity += object.acceleration * dt;
+                object.transform.position += object.velocity * dt;
             }
-
-            // ユーザー定義の更新処理を先に呼ぶ
-            if (object->on_update) {
-                object->on_update(*object, dt);
-            }
-
-            // 速度と位置を積分する（簡易的な前進オイラー法）
-            object->velocity += object->acceleration * dt;
-            object->transform.position += object->velocity * dt;
         }
 
-        updating_ = false;
+        // 正常終了時のみ、ガードの解除後に予約された削除を反映する
         flush_destroyed();
     }
 
@@ -1115,6 +1143,56 @@ public:
     }
 
 private:
+    /*
+    {
+      "責務": { "UpdateGuard": "update 実行中を示すフラグを RAII で管理し、正常終了でも例外でも解除する" },
+      "フィールド": { "flag_": "管理対象の updating_ への参照" },
+      "処理": [
+        "生成時に flag_ を true にする",
+        "破棄時に flag_ を false に戻す"
+      ],
+      "引数": { "flag": "管理する bool への参照" },
+      "戻り値": [],
+      "副作用": { "flag": "生成時に true、破棄時に false になる" },
+      "補足": ["コピーと代入は禁止する。スタック上の寿命で使う"]
+    }
+    */
+    class UpdateGuard {
+    public:
+        /*
+        {
+          "責務": { "UpdateGuard": "flag を true にして更新中の状態を始める" },
+          "処理": ["flag を参照で保持し、true を設定する"],
+          "引数": { "flag": "管理する bool への参照" },
+          "戻り値": [],
+          "副作用": { "flag": "true になる" }
+        }
+        */
+        explicit UpdateGuard(bool& flag) noexcept : flag_(flag) {
+            flag_ = true;
+        }
+
+        /*
+        {
+          "責務": { "~UpdateGuard": "更新中の状態を終わらせる" },
+          "処理": ["flag を false に戻す"],
+          "引数": {},
+          "戻り値": [],
+          "副作用": { "flag": "false になる" },
+          "補足": ["例外による巻き戻しの途中でも呼ばれるため、noexcept で値だけを変える"]
+        }
+        */
+        ~UpdateGuard() { flag_ = false; }
+
+        UpdateGuard(const UpdateGuard&) = delete;
+        UpdateGuard& operator=(const UpdateGuard&) = delete;
+        UpdateGuard(UpdateGuard&&) = delete;
+        UpdateGuard& operator=(UpdateGuard&&) = delete;
+
+    private:
+        bool& flag_;
+    };
+
     /*
     {
       "責務": { "erase_now": "ID のオブジェクトを即時に削除する" },
