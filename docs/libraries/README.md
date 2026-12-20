@@ -128,3 +128,14 @@
 | `utf8_validate` | C++ | バイト列が正しい UTF-8 かを検査し、不正な位置を返す | [utf8-validate.md](utf8-validate.md) |
 
 10回目の4件は実装済みです（テスト通過）。
+
+## 11回目の4件（並行開発）
+
+| ライブラリ | 言語 | 設計書 |
+| --- | --- | --- |
+| `jp_email` | Python | [jp-email.md](jp-email.md) |
+| `jp_moon_phase` | Python | [jp-moon-phase.md](jp-moon-phase.md) |
+| `jp_address_normalize` | Python | [jp-address-normalize.md](jp-address-normalize.md) |
+| `jp_truncate` | C++17 | [jp-truncate.md](jp-truncate.md) |
+
+11回目の4件は実装済みです（テスト通過）。
