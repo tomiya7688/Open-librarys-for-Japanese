@@ -150,3 +150,14 @@
 | `jp_bracket_check` | C++17 | [jp-bracket-check.md](jp-bracket-check.md) |
 
 12回目の4件は実装済みです（テスト通過）。
+
+## 13回目の4件（並行開発）
+
+| ライブラリ | 言語 | 設計書 |
+| --- | --- | --- |
+| `jp_seasonal_greeting` | Python | [jp-seasonal-greeting.md](jp-seasonal-greeting.md) |
+| `jp_counter` | Python | [jp-counter.md](jp-counter.md) |
+| `jp_honorific` | Python | [jp-honorific.md](jp-honorific.md) |
+| `jp_json_escape` | C++17 | [jp-json-escape.md](jp-json-escape.md) |
+
+13回目の4件は設計書の段階です（実装は未着手）。
