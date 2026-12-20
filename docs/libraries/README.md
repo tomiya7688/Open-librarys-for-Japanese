@@ -94,4 +94,4 @@
 | `jp_constellation` | Python | 誕生日から星座を求める | [jp-constellation.md](jp-constellation.md) |
 | `jp_manuscript` | C++ | 字数から原稿用紙の枚数・行数を求める | [jp-manuscript.md](jp-manuscript.md) |
 
-7回目の4件は設計書の段階です（実装は未着手）。Issue を起票してから実装します。
+7回目の4件は実装済みです（テストは各ライブラリで通過）。
