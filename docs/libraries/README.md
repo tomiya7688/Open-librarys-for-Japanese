@@ -117,3 +117,14 @@
 | `char_ngram` | C++ | 文字単位の n-gram を取り出す | [char-ngram.md](char-ngram.md) |
 
 9回目の4件は実装済みです（テストは各ライブラリで通過）。
+
+## 10回目の4件（並行開発）
+
+| ライブラリ | 言語 | 何をするか | 設計書 |
+| --- | --- | --- | --- |
+| `jp_daiji` | Python | 金額を大字（壱・弐・参）の漢数字にする | [jp-daiji.md](jp-daiji.md) |
+| `jp_month_name` | Python | 和風の月名（睦月〜師走）と季節を求める | [jp-month-name.md](jp-month-name.md) |
+| `jp_sentence_split` | Python | 日本語の文章を、句点・感嘆符・疑問符で文に分ける（かぎ括弧の中は分けない） | [jp-sentence-split.md](jp-sentence-split.md) |
+| `utf8_validate` | C++ | バイト列が正しい UTF-8 かを検査し、不正な位置を返す | [utf8-validate.md](utf8-validate.md) |
+
+10回目の4件は実装済みです（テスト通過）。
