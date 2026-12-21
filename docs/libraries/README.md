@@ -161,3 +161,14 @@
 | `jp_json_escape` | C++17 | [jp-json-escape.md](jp-json-escape.md) |
 
 13回目の4件は実装済みです（テスト通過）。
+
+## 14回目の4件（研究手法寄り・並行開発）
+
+| ライブラリ | 言語 | 設計書 |
+| --- | --- | --- |
+| `jp_solar_terms` | Python | [jp-solar-terms.md](jp-solar-terms.md) |
+| `jp_readability` | Python | [jp-readability.md](jp-readability.md) |
+| `jp_mojibake` | Python | [jp-mojibake.md](jp-mojibake.md) |
+| `jp_eaw_width` | C++17 | [jp-eaw-width.md](jp-eaw-width.md) |
+
+14回目の4件は実装済みです（テスト通過）。
