@@ -171,4 +171,4 @@
 | `jp_mojibake` | Python | [jp-mojibake.md](jp-mojibake.md) |
 | `jp_eaw_width` | C++17 | [jp-eaw-width.md](jp-eaw-width.md) |
 
-14回目の4件は設計書の段階です（実装は未着手）。
+14回目の4件は実装済みです（テスト通過）。
