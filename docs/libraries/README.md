@@ -182,4 +182,4 @@
 | `jp_char_similarity` | Python | [jp-char-similarity.md](jp-char-similarity.md) |
 | `jp_edit_distance` | C++17 | [jp-edit-distance.md](jp-edit-distance.md) |
 
-15回目の4件は設計書の段階です（実装は未着手）。
+15回目の4件は実装済みです（テスト通過）。
