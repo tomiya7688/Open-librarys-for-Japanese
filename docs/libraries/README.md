@@ -208,4 +208,4 @@
 | `jp_cuckoo_filter` | C++17 | [jp-cuckoo-filter.md](jp-cuckoo-filter.md) |
 | `jp_skip_list` | C++17 | [jp-skip-list.md](jp-skip-list.md) |
 
-20回目の8件は設計書の段階です（実装は未着手）。
+20回目の8件は実装済みです（テスト通過）。
