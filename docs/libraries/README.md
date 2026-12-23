@@ -195,6 +195,20 @@
 
 16回目の4件は実装済みです（テスト通過）。
 
+## 18回目の8件（研究手法寄り・並行開発の目安8件）
+
+| ライブラリ | 言語 | 設計書 |
+| --- | --- | --- |
+| `jp_entropy_rate` | Python | [jp-entropy-rate.md](jp-entropy-rate.md) |
+| `jp_naive_bayes` | Python | [jp-naive-bayes.md](jp-naive-bayes.md) |
+| `jp_kmeans` | Python | [jp-kmeans.md](jp-kmeans.md) |
+| `jp_heaps_fit` | Python | [jp-heaps-fit.md](jp-heaps-fit.md) |
+| `jp_count_min_sketch` | C++17 | [jp-count-min-sketch.md](jp-count-min-sketch.md) |
+| `jp_suffix_array` | C++17 | [jp-suffix-array.md](jp-suffix-array.md) |
+| `jp_reservoir_sample` | C++17 | [jp-reservoir-sample.md](jp-reservoir-sample.md) |
+| `jp_rabin_karp` | C++17 | [jp-rabin-karp.md](jp-rabin-karp.md) |
+
+18回目の8件は実装済みです（テスト通過）。
 ## 17回目の8件（研究手法寄り・並行開発の目安8件）
 
 | ライブラリ | 言語 | 設計書 |
