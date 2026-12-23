@@ -193,4 +193,4 @@
 | `jp_zipf_fit` | Python | [jp-zipf-fit.md](jp-zipf-fit.md) |
 | `jp_grapheme_count` | C++17 | [jp-grapheme-count.md](jp-grapheme-count.md) |
 
-16回目の4件は設計書の段階です（実装は未着手）。
+16回目の4件は実装済みです（テスト通過）。
