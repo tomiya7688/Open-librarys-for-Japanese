@@ -208,4 +208,4 @@
 | `jp_bloom_filter` | C++17 | [jp-bloom-filter.md](jp-bloom-filter.md) |
 | `jp_hyperloglog` | C++17 | [jp-hyperloglog.md](jp-hyperloglog.md) |
 
-17回目の8件は設計書の段階です（実装は未着手）。
+17回目の8件は実装済みです（テスト通過）。
