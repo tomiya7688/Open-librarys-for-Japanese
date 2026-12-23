@@ -209,3 +209,17 @@
 | `jp_rabin_karp` | C++17 | [jp-rabin-karp.md](jp-rabin-karp.md) |
 
 18回目の8件は実装済みです（テスト通過）。
+## 17回目の8件（研究手法寄り・並行開発の目安8件）
+
+| ライブラリ | 言語 | 設計書 |
+| --- | --- | --- |
+| `jp_simhash` | Python | [jp-simhash.md](jp-simhash.md) |
+| `jp_minhash` | Python | [jp-minhash.md](jp-minhash.md) |
+| `jp_textrank` | Python | [jp-textrank.md](jp-textrank.md) |
+| `jp_tfidf` | Python | [jp-tfidf.md](jp-tfidf.md) |
+| `jp_char_lm` | Python | [jp-char-lm.md](jp-char-lm.md) |
+| `jp_space_saving` | C++17 | [jp-space-saving.md](jp-space-saving.md) |
+| `jp_bloom_filter` | C++17 | [jp-bloom-filter.md](jp-bloom-filter.md) |
+| `jp_hyperloglog` | C++17 | [jp-hyperloglog.md](jp-hyperloglog.md) |
+
+17回目の8件は実装済みです（テスト通過）。
