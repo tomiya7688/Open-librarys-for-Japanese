@@ -6,7 +6,7 @@
 
 ## 状態
 
-- 文書の状態: 作成中（設計の段階。実装は未着手）
+- 文書の状態: 実装済み（テスト通過: 1659件）
 - 最終確認日: 2026-12-23
 
 ## 目的
@@ -40,4 +40,8 @@
 
 ## 実装での判断
 
-- （実装後に記入します）
+- 同じ長さの LCS が複数ある場合は、a 側で先頭に近い一致を優先します（例: lcs("ab", "ba") は "a"）。設計書に規則が無いための判断です。
+- 引数は std::string_view で、const char* と std::string をそのまま渡せます。
+- 不正な UTF-8（途中終了・単独の継続バイト・過長形式・サロゲート・U+10FFFF 超え）は std::invalid_argument です。BOM と NUL は通常の文字として扱います。
+- 全表のサイズが size_t を超える場合は std::length_error を投げます（設計書に無い例外）。lcs_length は短い方を列側にして、表の 2 行だけを使います。
+- clang-tidy の bugprone-easily-swappable-parameters が 2 件出ます（lcs_length と lcs の (a, b) が string_view で並ぶため）。公開シグネチャは設計書で固定されているので、そのままにしています。

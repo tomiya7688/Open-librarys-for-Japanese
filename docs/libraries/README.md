@@ -208,4 +208,4 @@
 | `jp_lcs` | C++17 | [jp-lcs.md](jp-lcs.md) |
 | `jp_shift_and` | C++17 | [jp-shift-and.md](jp-shift-and.md) |
 
-19回目の8件は設計書の段階です（実装は未着手）。
+19回目の8件は実装済みです（テスト通過）。
