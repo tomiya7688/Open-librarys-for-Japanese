@@ -6,7 +6,7 @@ Burrows-Wheeler 変換（BWT）と逆変換を行う C++17 のヘッダライブ
 
 ## 状態
 
-- 文書の状態: 作成中（設計の段階。実装は未着手）
+- 文書の状態: 実装済み（テスト通過: 1220件）
 - 最終確認日: 2026-12-23
 
 ## 目的
@@ -39,4 +39,8 @@ Burrows-Wheeler 変換（BWT）と逆変換を行う C++17 のヘッダライブ
 
 ## 実装での判断
 
-- （実装後に記入します）
+- 公開 API は bwt_forward(std::string_view) -> bwt_result { std::string last; std::size_t primary; }、bwt_inverse(std::string_view last, std::size_t primary) -> std::string。
+- 前向き変換は巡回シフトの倍加法（順位の組で std::sort、len が n 以上で打ち切り）で O(n log^2 n)。同じ巡回シフトが並ぶ場合は開始位置の昇順。
+- 空文字列は前向き変換で last が空・primary が 0。逆変換は primary が 0 のときだけ有効で、それ以外は std::out_of_range。
+- 逆変換は LF 対応をたどる。last が正しい BWT 出力でなくても例外にせず、何らかの文字列を返す。
+- primary は元の文字列（開始位置 0）の行番号。日本語の別名は同名の inline 関数として提供する。
