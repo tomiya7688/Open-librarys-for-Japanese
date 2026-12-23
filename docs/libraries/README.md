@@ -194,3 +194,18 @@
 | `jp_grapheme_count` | C++17 | [jp-grapheme-count.md](jp-grapheme-count.md) |
 
 16回目の4件は実装済みです（テスト通過）。
+
+## 19回目の8件（研究手法寄り・並行開発の目安8件）
+
+| ライブラリ | 言語 | 設計書 |
+| --- | --- | --- |
+| `jp_collocation` | Python | [jp-collocation.md](jp-collocation.md) |
+| `jp_compression_ratio` | Python | [jp-compression-ratio.md](jp-compression-ratio.md) |
+| `jp_markov_chain` | Python | [jp-markov-chain.md](jp-markov-chain.md) |
+| `jp_bpe` | Python | [jp-bpe.md](jp-bpe.md) |
+| `jp_huffman` | C++17 | [jp-huffman.md](jp-huffman.md) |
+| `jp_lz77` | C++17 | [jp-lz77.md](jp-lz77.md) |
+| `jp_lcs` | C++17 | [jp-lcs.md](jp-lcs.md) |
+| `jp_shift_and` | C++17 | [jp-shift-and.md](jp-shift-and.md) |
+
+19回目の8件は設計書の段階です（実装は未着手）。
