@@ -119,11 +119,11 @@ inline std::vector<std::size_t> scan(std::string_view text,
                                      bool first_only,
                                      std::string_view pattern) {
   const std::vector<std::uint32_t> p = decode_utf8(pattern);
-  if (p.empty() || p.size() > kMaxPatternLength) {
+  const std::size_t m = p.size();
+  if (m == 0 || m > kMaxPatternLength) {
     throw std::invalid_argument("shift_and: pattern must be 1 to 64 code points");
   }
   const std::vector<std::uint32_t> t = decode_utf8(text);
-  const std::size_t m = p.size();
 
   // 各文字が、パターンのどの位置（ビット）に現れるかを表すマスク
   std::unordered_map<std::uint32_t, std::uint64_t> masks;
