@@ -208,4 +208,4 @@
 | `jp_reservoir_sample` | C++17 | [jp-reservoir-sample.md](jp-reservoir-sample.md) |
 | `jp_rabin_karp` | C++17 | [jp-rabin-karp.md](jp-rabin-karp.md) |
 
-18回目の8件は設計書の段階です（実装は未着手）。
+18回目の8件は実装済みです（テスト通過）。
