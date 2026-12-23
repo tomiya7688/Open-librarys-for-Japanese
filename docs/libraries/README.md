@@ -172,3 +172,14 @@
 | `jp_eaw_width` | C++17 | [jp-eaw-width.md](jp-eaw-width.md) |
 
 14回目の4件は実装済みです（テスト通過）。
+
+## 15回目の4件（研究手法寄り・並行開発）
+
+| ライブラリ | 言語 | 設計書 |
+| --- | --- | --- |
+| `jp_kuten` | Python | [jp-kuten.md](jp-kuten.md) |
+| `jp_text_entropy` | Python | [jp-text-entropy.md](jp-text-entropy.md) |
+| `jp_char_similarity` | Python | [jp-char-similarity.md](jp-char-similarity.md) |
+| `jp_edit_distance` | C++17 | [jp-edit-distance.md](jp-edit-distance.md) |
+
+15回目の4件は実装済みです（テスト通過）。
