@@ -6,7 +6,7 @@ Fenwick 木（Binary Indexed Tree）で、点の加算と区間和を対数時�
 
 ## 状態
 
-- 文書の状態: 作成中（設計の段階。実装は未着手）
+- 文書の状態: 実装済み（テスト通過: 17742件）
 - 最終確認日: 2026-12-23
 
 ## 目的
@@ -40,4 +40,9 @@ Fenwick 木（Binary Indexed Tree）で、点の加算と区間和を対数時�
 
 ## 実装での判断
 
-- （実装後に記入します）
+- 日本語の別名は同名の inline 関数（UTF-8 の識別子）。加算・先頭の和・区間和は第 1 引数に fenwick_tree を取る。構築は fenwick_tree を返す。
+- コンストラクタは explicit。要素数が size_t の最大値なら std::length_error。要素数 0 の木は作れる。位置が範囲外なら std::out_of_range。
+- add は署名を変えないため、clang-tidy の bugprone-easily-swappable-parameters を NOLINT で抑制した（理由をヘッダに記載）。
+- add は書き込み前に担当する全添字の新しい値を検査し、オーバーフロー時は木が変わらない（強い例外保証）。
+- range_sum は prefix_sum(r) - prefix_sum(l-1) で求める。途中の先頭の和が範囲を超えると、結果が収まる場合も overflow_error になる（実装上の制限）。
+- 公開は設計書の 4 関数のみ。

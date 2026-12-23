@@ -6,7 +6,7 @@ Sparse table で、静的な数値列の区間最小値を定数時間で答え�
 
 ## 状態
 
-- 文書の状態: 作成中（設計の段階。実装は未着手）
+- 文書の状態: 実装済み（テスト通過: 66件）
 - 最終確認日: 2026-12-23
 
 ## 目的
@@ -38,4 +38,7 @@ Sparse table で、静的な数値列の区間最小値を定数時間で答え�
 
 ## 実装での判断
 
-- （実装後に記入します）
+- 公開形は template<typename T> class sparse_table。sparse_table(values) のコンストラクタは CTAD で型推論できる。
+- range_min(l, r) はメンバ関数で、戻り値は const T&（表が生きている間だけ有効）。日本語の別名 構築(values) は sparse_table<T> を返す inline 関数テンプレート。区間最小(l, r) はメンバ関数に転送する。
+- 長さから段を求めるため log 表（O(n) メモリ）を構築時に作り、問い合わせを O(1) にする。段の数は floor(log2 n)+1。
+- 範囲外・r >= size()・l > r は std::out_of_range。空の列は std::invalid_argument。同値のときの戻り値はどちらの位置の値でも同じ。
