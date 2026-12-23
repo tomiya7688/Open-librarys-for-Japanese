@@ -183,3 +183,14 @@
 | `jp_edit_distance` | C++17 | [jp-edit-distance.md](jp-edit-distance.md) |
 
 15回目の4件は実装済みです（テスト通過）。
+
+## 16回目の4件（研究手法寄り・並行開発）
+
+| ライブラリ | 言語 | 設計書 |
+| --- | --- | --- |
+| `jp_bm25` | Python | [jp-bm25.md](jp-bm25.md) |
+| `jp_lexical_diversity` | Python | [jp-lexical-diversity.md](jp-lexical-diversity.md) |
+| `jp_zipf_fit` | Python | [jp-zipf-fit.md](jp-zipf-fit.md) |
+| `jp_grapheme_count` | C++17 | [jp-grapheme-count.md](jp-grapheme-count.md) |
+
+16回目の4件は設計書の段階です（実装は未着手）。
