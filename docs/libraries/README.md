@@ -252,6 +252,20 @@
 
 17回目の8件は実装済みです（テスト通過）。
 
+## 21回目の8件（研究手法寄り・並行開発の目安8件）
+
+21回目の8件は実装済みです（テスト通過）。
+
+| ライブラリ | 言語 | 役割 | 設計書 |
+| --- | --- | --- | --- |
+| `jp_pagerank` | Python | PageRank による重要度の順位付け | [jp-pagerank.md](jp-pagerank.md) |
+| `jp_lof` | Python | 局所外れ値因子（LOF）による外れ値の検出 | [jp-lof.md](jp-lof.md) |
+| `jp_otsu` | Python | Otsu の方法による閾値と二群への分割 | [jp-otsu.md](jp-otsu.md) |
+| `jp_knn` | Python | k 近傍法による分類 | [jp-knn.md](jp-knn.md) |
+| `jp_bwt` | C++17 | Burrows-Wheeler 変換と逆変換 | [jp-bwt.md](jp-bwt.md) |
+| `jp_mtf` | C++17 | move-to-front 符号化と復号 | [jp-mtf.md](jp-mtf.md) |
+| `jp_kasai_lcp` | C++17 | 接尾辞配列からの LCP 配列の計算 | [jp-kasai-lcp.md](jp-kasai-lcp.md) |
+| `jp_union_find` | C++17 | Union-Find（素集合データ構造） | [jp-union-find.md](jp-union-find.md) |
 ## 22回目の8件（研究手法寄り・並行開発の目安8件）
 
 22回目の8件は実装済みです（テスト通過）。
