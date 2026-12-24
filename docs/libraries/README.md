@@ -280,3 +280,18 @@
 | `jp_sparse_table` | C++17 | Sparse table による区間最小値 | [jp-sparse-table.md](jp-sparse-table.md) |
 | `jp_bit_rank` | C++17 | ビット列の rank と select | [jp-bit-rank.md](jp-bit-rank.md) |
 | `jp_lz78` | C++17 | LZ78 の辞書符号化と復号 | [jp-lz78.md](jp-lz78.md) |
+
+## 23回目の8件（研究手法寄り・並行開発の目安8件）
+
+23回目の8件は設計書の段階です（実装は未着手）。
+
+| ライブラリ | 言語 | 役割 | 設計書 |
+| --- | --- | --- | --- |
+| `jp_rank_correlation` | Python | スピアマンの順位相関・ケンドールの τ-b | [jp-rank-correlation.md](jp-rank-correlation.md) |
+| `jp_mann_whitney` | Python | マン・ホイットニーの U 検定（正規近似） | [jp-mann-whitney.md](jp-mann-whitney.md) |
+| `jp_bootstrap_ci` | Python | ブートストラップ法の信頼区間 | [jp-bootstrap-ci.md](jp-bootstrap-ci.md) |
+| `jp_ppmi` | Python | 正の相互情報量（PPMI） | [jp-ppmi.md](jp-ppmi.md) |
+| `jp_crc32` | C++17 | CRC-32 の検査値 | [jp-crc32.md](jp-crc32.md) |
+| `jp_vbyte` | C++17 | 可変長バイト（VByte）の符号化 | [jp-vbyte.md](jp-vbyte.md) |
+| `jp_pcg32` | C++17 | PCG-XSH-RR の乱数生成器 | [jp-pcg32.md](jp-pcg32.md) |
+| `jp_interval_tree` | C++17 | 静的な区間木（点・重なりの問い合わせ） | [jp-interval-tree.md](jp-interval-tree.md) |
