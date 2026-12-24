@@ -195,6 +195,20 @@
 
 16回目の4件は実装済みです（テスト通過）。
 
+## 20回目の8件（研究手法寄り・並行開発の目安8件）
+
+| ライブラリ | 言語 | 設計書 |
+| --- | --- | --- |
+| `jp_jaro_winkler` | Python | [jp-jaro-winkler.md](jp-jaro-winkler.md) |
+| `jp_rake` | Python | [jp-rake.md](jp-rake.md) |
+| `jp_dbscan` | Python | [jp-dbscan.md](jp-dbscan.md) |
+| `jp_perplexity` | Python | [jp-perplexity.md](jp-perplexity.md) |
+| `jp_aho_corasick` | C++17 | [jp-aho-corasick.md](jp-aho-corasick.md) |
+| `jp_tdigest` | C++17 | [jp-tdigest.md](jp-tdigest.md) |
+| `jp_cuckoo_filter` | C++17 | [jp-cuckoo-filter.md](jp-cuckoo-filter.md) |
+| `jp_skip_list` | C++17 | [jp-skip-list.md](jp-skip-list.md) |
+
+20回目の8件は実装済みです（テスト通過）。
 ## 19回目の8件（研究手法寄り・並行開発の目安8件）
 
 | ライブラリ | 言語 | 設計書 |
