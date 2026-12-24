@@ -295,3 +295,18 @@
 | `jp_vbyte` | C++17 | 可変長バイト（VByte）の符号化 | [jp-vbyte.md](jp-vbyte.md) |
 | `jp_pcg32` | C++17 | PCG-XSH-RR の乱数生成器 | [jp-pcg32.md](jp-pcg32.md) |
 | `jp_interval_tree` | C++17 | 静的な区間木（点・重なりの問い合わせ） | [jp-interval-tree.md](jp-interval-tree.md) |
+
+## 27回目の8件（研究手法寄り・並行開発の目安8件）
+
+27回目の8件は実装済みです（テスト通過）。
+
+| ライブラリ | 言語 | 役割 | 設計書 |
+| --- | --- | --- | --- |
+| `jp_wilcoxon_signed` | Python | ウィルコクソン符号順位検定 | [jp-wilcoxon-signed.md](jp-wilcoxon-signed.md) |
+| `jp_ks_test` | Python | コルモゴロフ・スミルノフ検定 | [jp-ks-test.md](jp-ks-test.md) |
+| `jp_fisher_exact` | Python | フィッシャーの正確検定 | [jp-fisher-exact.md](jp-fisher-exact.md) |
+| `jp_bayes_ab` | Python | ベイズA_B比較 | [jp-bayes-ab.md](jp-bayes-ab.md) |
+| `jp_xxhash32` | C++17 | xxHash32 | [jp-xxhash32.md](jp-xxhash32.md) |
+| `jp_zigzag_varint` | C++17 | ZigZag と LEB128 の可変長整数 | [jp-zigzag-varint.md](jp-zigzag-varint.md) |
+| `jp_ring_buffer` | C++17 | 固定容量の循環バッファ | [jp-ring-buffer.md](jp-ring-buffer.md) |
+| `jp_lzw` | C++17 | LZW 可逆圧縮 | [jp-lzw.md](jp-lzw.md) |
