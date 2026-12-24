@@ -280,3 +280,18 @@
 | `jp_sparse_table` | C++17 | Sparse table による区間最小値 | [jp-sparse-table.md](jp-sparse-table.md) |
 | `jp_bit_rank` | C++17 | ビット列の rank と select | [jp-bit-rank.md](jp-bit-rank.md) |
 | `jp_lz78` | C++17 | LZ78 の辞書符号化と復号 | [jp-lz78.md](jp-lz78.md) |
+
+## 25回目の8件（研究手法寄り・並行開発の目安8件）
+
+25回目の8件は設計書の段階です（実装は未着手）。
+
+| ライブラリ | 言語 | 役割 | 設計書 |
+| --- | --- | --- | --- |
+| `jp_ndcg` | Python | nDCG（検索結果の評価） | [jp-ndcg.md](jp-ndcg.md) |
+| `jp_mrr` | Python | 平均逆順位（MRR） | [jp-mrr.md](jp-mrr.md) |
+| `jp_mcnemar` | Python | マクネマー検定（二つの分類器の比較） | [jp-mcnemar.md](jp-mcnemar.md) |
+| `jp_cliffs_delta` | Python | クリフのデルタ（効果量） | [jp-cliffs-delta.md](jp-cliffs-delta.md) |
+| `jp_murmur3` | C++17 | MurmurHash3（32 ビット） | [jp-murmur3.md](jp-murmur3.md) |
+| `jp_morton` | C++17 | モートン符号（Z 順） | [jp-morton.md](jp-morton.md) |
+| `jp_gray_code` | C++17 | グレイ符号（反射二進符号） | [jp-gray-code.md](jp-gray-code.md) |
+| `jp_xorshift64` | C++17 | xorshift64 擬似乱数 | [jp-xorshift64.md](jp-xorshift64.md) |
