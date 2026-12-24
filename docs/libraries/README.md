@@ -237,3 +237,18 @@
 | `jp_hyperloglog` | C++17 | [jp-hyperloglog.md](jp-hyperloglog.md) |
 
 17回目の8件は実装済みです（テスト通過）。
+
+## 22回目の8件（研究手法寄り・並行開発の目安8件）
+
+22回目の8件は実装済みです（テスト通過）。
+
+| ライブラリ | 言語 | 役割 | 設計書 |
+| --- | --- | --- | --- |
+| `jp_viterbi` | Python | Viterbi による最尤状態系列 | [jp-viterbi.md](jp-viterbi.md) |
+| `jp_dtw` | Python | 動的時間伸縮（DTW）による距離 | [jp-dtw.md](jp-dtw.md) |
+| `jp_kneser_ney` | Python | Kneser-Ney 平滑化の n-gram モデル | [jp-kneser-ney.md](jp-kneser-ney.md) |
+| `jp_isolation_forest` | Python | 孤立化森による外れ値スコア | [jp-isolation-forest.md](jp-isolation-forest.md) |
+| `jp_fenwick` | C++17 | Fenwick 木による加算と区間和 | [jp-fenwick.md](jp-fenwick.md) |
+| `jp_sparse_table` | C++17 | Sparse table による区間最小値 | [jp-sparse-table.md](jp-sparse-table.md) |
+| `jp_bit_rank` | C++17 | ビット列の rank と select | [jp-bit-rank.md](jp-bit-rank.md) |
+| `jp_lz78` | C++17 | LZ78 の辞書符号化と復号 | [jp-lz78.md](jp-lz78.md) |
