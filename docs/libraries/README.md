@@ -195,6 +195,20 @@
 
 16回目の4件は実装済みです（テスト通過）。
 
+## 19回目の8件（研究手法寄り・並行開発の目安8件）
+
+| ライブラリ | 言語 | 設計書 |
+| --- | --- | --- |
+| `jp_collocation` | Python | [jp-collocation.md](jp-collocation.md) |
+| `jp_compression_ratio` | Python | [jp-compression-ratio.md](jp-compression-ratio.md) |
+| `jp_markov_chain` | Python | [jp-markov-chain.md](jp-markov-chain.md) |
+| `jp_bpe` | Python | [jp-bpe.md](jp-bpe.md) |
+| `jp_huffman` | C++17 | [jp-huffman.md](jp-huffman.md) |
+| `jp_lz77` | C++17 | [jp-lz77.md](jp-lz77.md) |
+| `jp_lcs` | C++17 | [jp-lcs.md](jp-lcs.md) |
+| `jp_shift_and` | C++17 | [jp-shift-and.md](jp-shift-and.md) |
+
+19回目の8件は実装済みです（テスト通過）。
 ## 18回目の8件（研究手法寄り・並行開発の目安8件）
 
 | ライブラリ | 言語 | 設計書 |
@@ -238,3 +252,17 @@
 | `jp_mtf` | C++17 | move-to-front 符号化と復号 | [jp-mtf.md](jp-mtf.md) |
 | `jp_kasai_lcp` | C++17 | 接尾辞配列からの LCP 配列の計算 | [jp-kasai-lcp.md](jp-kasai-lcp.md) |
 | `jp_union_find` | C++17 | Union-Find（素集合データ構造） | [jp-union-find.md](jp-union-find.md) |
+## 22回目の8件（研究手法寄り・並行開発の目安8件）
+
+22回目の8件は実装済みです（テスト通過）。
+
+| ライブラリ | 言語 | 役割 | 設計書 |
+| --- | --- | --- | --- |
+| `jp_viterbi` | Python | Viterbi による最尤状態系列 | [jp-viterbi.md](jp-viterbi.md) |
+| `jp_dtw` | Python | 動的時間伸縮（DTW）による距離 | [jp-dtw.md](jp-dtw.md) |
+| `jp_kneser_ney` | Python | Kneser-Ney 平滑化の n-gram モデル | [jp-kneser-ney.md](jp-kneser-ney.md) |
+| `jp_isolation_forest` | Python | 孤立化森による外れ値スコア | [jp-isolation-forest.md](jp-isolation-forest.md) |
+| `jp_fenwick` | C++17 | Fenwick 木による加算と区間和 | [jp-fenwick.md](jp-fenwick.md) |
+| `jp_sparse_table` | C++17 | Sparse table による区間最小値 | [jp-sparse-table.md](jp-sparse-table.md) |
+| `jp_bit_rank` | C++17 | ビット列の rank と select | [jp-bit-rank.md](jp-bit-rank.md) |
+| `jp_lz78` | C++17 | LZ78 の辞書符号化と復号 | [jp-lz78.md](jp-lz78.md) |
