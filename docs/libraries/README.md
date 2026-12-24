@@ -281,6 +281,20 @@
 | `jp_bit_rank` | C++17 | ビット列の rank と select | [jp-bit-rank.md](jp-bit-rank.md) |
 | `jp_lz78` | C++17 | LZ78 の辞書符号化と復号 | [jp-lz78.md](jp-lz78.md) |
 
+## 26回目の8件（研究手法寄り・並行開発の目安8件）
+
+26回目の8件は実装済みです（テスト通過）。
+
+| ライブラリ | 言語 | 役割 | 設計書 |
+| --- | --- | --- | --- |
+| `jp_average_precision` | Python | 平均適合率（AP） | [jp-average-precision.md](jp-average-precision.md) |
+| `jp_hits` | Python | HITS（Hub と Authority） | [jp-hits.md](jp-hits.md) |
+| `jp_kendall_w` | Python | ケンドールの W（順位の一致度） | [jp-kendall-w.md](jp-kendall-w.md) |
+| `jp_pearson_chi2` | Python | カイ二乗独立性検定 | [jp-pearson-chi2.md](jp-pearson-chi2.md) |
+| `jp_sanitize_text` | Python | HTML の危険要素の除去 | [jp-sanitize-text.md](jp-sanitize-text.md) |
+| `jp_crc8` | C++17 | CRC-8（ATM 方式） | [jp-crc8.md](jp-crc8.md) |
+| `jp_adler32` | C++17 | Adler-32 チェックサム | [jp-adler32.md](jp-adler32.md) |
+| `jp_elias_gamma` | C++17 | Elias γ 符号 | [jp-elias-gamma.md](jp-elias-gamma.md) |
 ## 23回目の8件（研究手法寄り・並行開発の目安8件）
 
 23回目の8件は実装済みです（テスト通過）。
