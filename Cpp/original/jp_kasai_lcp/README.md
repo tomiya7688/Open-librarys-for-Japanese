@@ -10,7 +10,7 @@
 #include <vector>
 
 std::string text = "banana";
-std::vector<std::size_t> sa = {5, 3, 1, 0, 4, 2};  // jp_suffix_array などで作った接尾辞配列
+std::vector<std::size_t> sa = {5, 3, 1, 0, 4, 2};  // 接尾辞配列（例: 文字列比較で並べ替えた結果）
 std::vector<std::size_t> lcp = jp_kasai_lcp::kasai_lcp(text, sa);
 // lcp[0] = 0、lcp[i] は sa[i] と sa[i-1] の接尾辞の一致長
 ```
@@ -27,7 +27,7 @@ std::vector<std::size_t> lcp = jp_kasai_lcp::kasai_lcp(text, sa);
 ## 検査
 
 ```sh
-g++ -std=c++17 -Wall -Wextra -Werror -Iinclude -I../jp_suffix_array/include tests/test_jp_kasai_lcp.cpp -o test && ./test
+g++ -std=c++17 -Wall -Wextra -Werror -Iinclude tests/test_jp_kasai_lcp.cpp -o test && ./test
 ```
 
 テストは種を固定した乱数で 300 件を、総当たりの一致長と比べます。NUL と 0xFF を含むバイト列も検査します。

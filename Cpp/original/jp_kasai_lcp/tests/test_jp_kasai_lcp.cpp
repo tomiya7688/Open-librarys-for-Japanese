@@ -1,3 +1,4 @@
+#include <algorithm>
 #include <cstddef>
 #include <cstdio>
 #include <random>
@@ -7,7 +8,6 @@
 #include <vector>
 
 #include "jp_kasai_lcp.hpp"
-#include "jp_suffix_array.hpp"
 
 namespace {
 
@@ -89,6 +89,38 @@ void check_throws(bool thrown, const char* expr, int line) {
 
 /*
 {
+  "責務": { "naive_suffix_array": "接尾辞を文字列比較で並べ替え、テスト用の接尾辞配列を作る" },
+  "処理": [
+    "0 から text の大きさ - 1 までの開始位置の配列を作る",
+    "各開始位置の接尾辞を std::string_view で比べ、辞書順に並べ替える"
+  ],
+  "引数": {
+    "text": "対象の文字列"
+  },
+  "戻り値": { "suffix_array": "辞書順に並べた接尾辞の開始位置の配列" },
+  "副作用": {},
+  "エラー": {},
+  "補足": [
+    "計算量は O(n^2 log n) 程度なので、小さな入力の基準にだけ使う",
+    "std::char_traits<char> の比較は符号なしとして行われるため、0xFF を含む入力でも順序が正しい"
+  ]
+}
+*/
+std::vector<std::size_t> naive_suffix_array(std::string_view text) {
+    // 開始位置 0 から text の大きさ - 1 までを並べた配列
+    std::vector<std::size_t> suffix_array(text.size());
+    for (std::size_t i = 0; i < suffix_array.size(); ++i) {
+        suffix_array[i] = i;
+    }
+    // 接尾辞の内容で辞書順に並べ替える
+    std::sort(suffix_array.begin(), suffix_array.end(), [text](std::size_t a, std::size_t b) {
+        return text.substr(a) < text.substr(b);
+    });
+    return suffix_array;
+}
+
+/*
+{
   "責務": { "brute_lcp": "隣り合う接尾辞を 1 文字ずつ直接比べ、LCP の正解を作る" },
   "処理": [
     "lcp[0] は 0 とする",
@@ -122,7 +154,7 @@ std::vector<std::size_t> brute_lcp(std::string_view text, const std::vector<std:
 {
   "責務": { "test_known_examples": "既知の文字列で、接尾辞配列から LCP を求めた結果を正解と比べる" },
   "処理": [
-    "banana と東京都東京について、jp_suffix_array の接尾辞配列から kasai_lcp を求める",
+    "banana と東京都東京について、naive_suffix_array の接尾辞配列から kasai_lcp を求める",
     "得た LCP を、手で求めた正解と比べる"
   ],
   "引数": {},
@@ -134,12 +166,12 @@ std::vector<std::size_t> brute_lcp(std::string_view text, const std::vector<std:
 */
 void test_known_examples() {
     const std::string_view banana = "banana";
-    const std::vector<std::size_t> sa = jp_suffix_array::build_suffix_array(banana);
+    const std::vector<std::size_t> sa = naive_suffix_array(banana);
     CHECK(sa == (std::vector<std::size_t>{5, 3, 1, 0, 4, 2}));
     CHECK(jp_kasai_lcp::kasai_lcp(banana, sa) == (std::vector<std::size_t>{0, 1, 3, 0, 0, 2}));
 
     const std::string_view japanese = "東京都東京";
-    const std::vector<std::size_t> sa_jp = jp_suffix_array::build_suffix_array(japanese);
+    const std::vector<std::size_t> sa_jp = naive_suffix_array(japanese);
     CHECK(jp_kasai_lcp::kasai_lcp(japanese, sa_jp) == brute_lcp(japanese, sa_jp));
 }
 
@@ -160,7 +192,7 @@ void test_known_examples() {
 void test_empty_and_single() {
     const std::vector<std::size_t> empty_sa;
     CHECK(jp_kasai_lcp::kasai_lcp("", empty_sa).empty());
-    const std::vector<std::size_t> one_sa = jp_suffix_array::build_suffix_array("x");
+    const std::vector<std::size_t> one_sa = naive_suffix_array("x");
     CHECK(jp_kasai_lcp::kasai_lcp("x", one_sa) == (std::vector<std::size_t>{0}));
 }
 
@@ -169,7 +201,7 @@ void test_empty_and_single() {
   "責務": { "test_random_against_brute": "乱数で作った文字列について、Kasai 法の結果を総当たりの結果と比べる" },
   "処理": [
     "固定の乗数で乱数を作り、短い文字列を多数作る",
-    "各文字列の接尾辞配列を jp_suffix_array で求める",
+    "各文字列の接尾辞配列を naive_suffix_array で求める",
     "kasai_lcp の結果を brute_lcp の結果と比べる"
   ],
   "引数": {},
@@ -190,7 +222,7 @@ void test_random_against_brute() {
         for (std::size_t i = 0; i < length; ++i) {
             text.push_back(static_cast<char>('a' + rng() % alphabet));
         }
-        const std::vector<std::size_t> sa = jp_suffix_array::build_suffix_array(text);
+        const std::vector<std::size_t> sa = naive_suffix_array(text);
         CHECK(jp_kasai_lcp::kasai_lcp(text, sa) == brute_lcp(text, sa));
     }
 }
@@ -224,7 +256,7 @@ void test_errors() {
   "責務": { "test_nul_and_high_bytes": "NUL と 0xFF を含むバイト列で、LCP が総当たりと一致するかを検査する" },
   "処理": [
     "NUL と 0xFF を含む文字列を作る",
-    "接尾辞配列を jp_suffix_array で求め、kasai_lcp の結果を総当たりの結果と比べる"
+    "接尾辞配列を naive_suffix_array で求め、kasai_lcp の結果を総当たりの結果と比べる"
   ],
   "引数": {},
   "戻り値": [],
@@ -235,7 +267,7 @@ void test_errors() {
 */
 void test_nul_and_high_bytes() {
     const std::string s("a\0\xff" "b\0\xfe", 6);
-    const std::vector<std::size_t> sa = jp_suffix_array::build_suffix_array(s);
+    const std::vector<std::size_t> sa = naive_suffix_array(s);
     CHECK(jp_kasai_lcp::kasai_lcp(s, sa) == brute_lcp(s, sa));
 }
 
