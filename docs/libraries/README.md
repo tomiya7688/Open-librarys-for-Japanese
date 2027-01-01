@@ -324,3 +324,18 @@
 | `jp_zigzag_varint` | C++17 | ZigZag と LEB128 の可変長整数 | [jp-zigzag-varint.md](jp-zigzag-varint.md) |
 | `jp_ring_buffer` | C++17 | 固定容量の循環バッファ | [jp-ring-buffer.md](jp-ring-buffer.md) |
 | `jp_lzw` | C++17 | LZW 可逆圧縮 | [jp-lzw.md](jp-lzw.md) |
+
+## 28回目の8件（研究手法寄り・並行開発の目安8件）
+
+設計書の状態は「実装済み」です。テストはすべて通過しています。
+
+| ライブラリ | 言語 | 役割 | 設計書 |
+|---|---|---|---|
+| `jp_count_min` | C++17 | 頻度推定の Count-Min Sketch | [jp-count-min.md](jp-count-min.md) |
+| `jp_bktree` | C++17 | 編集距離による BK 木検索 | [jp-bktree.md](jp-bktree.md) |
+| `jp_fft` | C++17 | 基数2の高速フーリエ変換 | [jp-fft.md](jp-fft.md) |
+| `jp_geohash` | C++17 | ジオハッシュの符号化と復号 | [jp-geohash.md](jp-geohash.md) |
+| `jp_hmm` | Python | 隠れマルコフモデルの前向き・後ろ向き | [jp-hmm.md](jp-hmm.md) |
+| `jp_nmf` | Python | 非負値行列因子分解 | [jp-nmf.md](jp-nmf.md) |
+| `jp_kalman` | Python | 1次元カルマンフィルタ | [jp-kalman.md](jp-kalman.md) |
+| `jp_sax` | Python | SAX による時系列の記号化 | [jp-sax.md](jp-sax.md) |
