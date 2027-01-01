@@ -281,6 +281,20 @@
 | `jp_bit_rank` | C++17 | ビット列の rank と select | [jp-bit-rank.md](jp-bit-rank.md) |
 | `jp_lz78` | C++17 | LZ78 の辞書符号化と復号 | [jp-lz78.md](jp-lz78.md) |
 
+## 24回目の8件（研究手法寄り・並行開発の目安8件）
+
+24回目の8件は実装済みです（テスト通過）。
+
+| ライブラリ | 言語 | 役割 | 設計書 |
+| --- | --- | --- | --- |
+| `jp_cohen_kappa` | Python | コーエンのカッパ（一致度） | [jp-cohen-kappa.md](jp-cohen-kappa.md) |
+| `jp_bleu` | Python | BLEU（機械翻訳の評価） | [jp-bleu.md](jp-bleu.md) |
+| `jp_roc_auc` | Python | ROC 曲線下面積（AUC） | [jp-roc-auc.md](jp-roc-auc.md) |
+| `jp_f_measure` | Python | 適合率・再現率・F 値 | [jp-f-measure.md](jp-f-measure.md) |
+| `jp_fnv1a` | C++17 | FNV-1a ハッシュ | [jp-fnv1a.md](jp-fnv1a.md) |
+| `jp_rle` | C++17 | ランレングス符号化 | [jp-rle.md](jp-rle.md) |
+| `jp_radix_sort` | C++17 | 基数ソート（uint32_t） | [jp-radix-sort.md](jp-radix-sort.md) |
+| `jp_bitpack` | C++17 | 固定幅ビットパッキング | [jp-bitpack.md](jp-bitpack.md) |
 ## 23回目の8件（研究手法寄り・並行開発の目安8件）
 
 23回目の8件は実装済みです（テスト通過）。
