@@ -295,6 +295,20 @@
 | `jp_crc8` | C++17 | CRC-8（ATM 方式） | [jp-crc8.md](jp-crc8.md) |
 | `jp_adler32` | C++17 | Adler-32 チェックサム | [jp-adler32.md](jp-adler32.md) |
 | `jp_elias_gamma` | C++17 | Elias γ 符号 | [jp-elias-gamma.md](jp-elias-gamma.md) |
+## 24回目の8件（研究手法寄り・並行開発の目安8件）
+
+24回目の8件は実装済みです（テスト通過）。
+
+| ライブラリ | 言語 | 役割 | 設計書 |
+| --- | --- | --- | --- |
+| `jp_cohen_kappa` | Python | コーエンのカッパ（一致度） | [jp-cohen-kappa.md](jp-cohen-kappa.md) |
+| `jp_bleu` | Python | BLEU（機械翻訳の評価） | [jp-bleu.md](jp-bleu.md) |
+| `jp_roc_auc` | Python | ROC 曲線下面積（AUC） | [jp-roc-auc.md](jp-roc-auc.md) |
+| `jp_f_measure` | Python | 適合率・再現率・F 値 | [jp-f-measure.md](jp-f-measure.md) |
+| `jp_fnv1a` | C++17 | FNV-1a ハッシュ | [jp-fnv1a.md](jp-fnv1a.md) |
+| `jp_rle` | C++17 | ランレングス符号化 | [jp-rle.md](jp-rle.md) |
+| `jp_radix_sort` | C++17 | 基数ソート（uint32_t） | [jp-radix-sort.md](jp-radix-sort.md) |
+| `jp_bitpack` | C++17 | 固定幅ビットパッキング | [jp-bitpack.md](jp-bitpack.md) |
 ## 23回目の8件（研究手法寄り・並行開発の目安8件）
 
 23回目の8件は実装済みです（テスト通過）。
@@ -309,3 +323,18 @@
 | `jp_vbyte` | C++17 | 可変長バイト（VByte）の符号化 | [jp-vbyte.md](jp-vbyte.md) |
 | `jp_pcg32` | C++17 | PCG-XSH-RR の乱数生成器 | [jp-pcg32.md](jp-pcg32.md) |
 | `jp_interval_tree` | C++17 | 静的な区間木（点・重なりの問い合わせ） | [jp-interval-tree.md](jp-interval-tree.md) |
+
+## 27回目の8件（研究手法寄り・並行開発の目安8件）
+
+27回目の8件は実装済みです（テスト通過）。
+
+| ライブラリ | 言語 | 役割 | 設計書 |
+| --- | --- | --- | --- |
+| `jp_wilcoxon_signed` | Python | ウィルコクソン符号順位検定 | [jp-wilcoxon-signed.md](jp-wilcoxon-signed.md) |
+| `jp_ks_test` | Python | コルモゴロフ・スミルノフ検定 | [jp-ks-test.md](jp-ks-test.md) |
+| `jp_fisher_exact` | Python | フィッシャーの正確検定 | [jp-fisher-exact.md](jp-fisher-exact.md) |
+| `jp_bayes_ab` | Python | ベイズA_B比較 | [jp-bayes-ab.md](jp-bayes-ab.md) |
+| `jp_xxhash32` | C++17 | xxHash32 | [jp-xxhash32.md](jp-xxhash32.md) |
+| `jp_zigzag_varint` | C++17 | ZigZag と LEB128 の可変長整数 | [jp-zigzag-varint.md](jp-zigzag-varint.md) |
+| `jp_ring_buffer` | C++17 | 固定容量の循環バッファ | [jp-ring-buffer.md](jp-ring-buffer.md) |
+| `jp_lzw` | C++17 | LZW 可逆圧縮 | [jp-lzw.md](jp-lzw.md) |
