@@ -6,7 +6,7 @@
 
 ## 状態
 
-- 文書の状態: 作成中（設計の段階。実装は未着手）
+- 文書の状態: 実装済み（テスト通過: 1517件）
 - 最終確認日: 2026-12-24
 
 ## 目的
@@ -39,4 +39,7 @@ Cormode と Muthukrishnan（2005）の Count-Min Sketch。ハッシュは 64 ビ
 
 ## 実装での判断
 
-- （実装後に記入します）
+- ハッシュは要素のバイト列を FNV-1a で 64 ビットにし、行ごとに SplitMix 由来の奇数乗数と加算値で列を決める。種は固定で、結果は再現できる。
+- 計数が uint64 の上限を超える加算は std::overflow_error とし、表は変更しない（先に全行を確かめてから加算する）。
+- 幅 × 深さが size_t を超える場合は std::invalid_argument。count は既定値 1、0 は何もしない。
+- CountMin は width・depth・counters を持つ公開構造体。計数表の大きさが合わないものは std::invalid_argument。

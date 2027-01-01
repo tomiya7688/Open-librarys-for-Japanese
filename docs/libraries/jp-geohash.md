@@ -6,7 +6,7 @@
 
 ## 状態
 
-- 文書の状態: 作成中（設計の段階。実装は未着手）
+- 文書の状態: 実装済み（テスト通過: 8035件）
 - 最終確認日: 2026-12-24
 
 ## 目的
@@ -38,4 +38,8 @@
 
 ## 実装での判断
 
-- （実装後に記入します）
+- 復号結果は GeohashPoint（latitude・longitude・latitude_error・longitude_error）。誤差は区間幅の半分。
+- 範囲判定は肯定形で書き、NaN を確実に弾く。
+- 復号は小文字の標準文字表だけを受け付け、大文字は std::invalid_argument。
+- 定数 kBase32・kMinLength（1）・kMaxLength（12）を inline constexpr で公開。
+- テストの既知値は公開例（ezs42、u4pruydqqvj、(0,0)→s00000）。

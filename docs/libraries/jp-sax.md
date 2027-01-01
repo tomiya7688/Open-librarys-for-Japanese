@@ -6,7 +6,7 @@
 
 ## 状態
 
-- 文書の状態: 作成中（設計の段階。実装は未着手）
+- 文書の状態: 実装済み（テスト通過: 28件）
 - 最終確認日: 2026-12-24
 
 ## 目的
@@ -38,4 +38,8 @@ Lin・Keogh・Lonardi・Chiu（2003）の SAX。正規化・PAA・等確率分�
 
 ## 実装での判断
 
-- （実装後に記入します）
+- sax_transform(series, segments, alphabet_size)。設計書の分割数 2〜10 は記号の数（alphabet_size）として扱い、PAA の区分数は segments とした。
+- 区分は floor(i·n/segments) の境界で切る。各区分の長さは最大 1 しか違わない。
+- 標準偏差 0 の判定は全要素が同じかの比較で行う（平均の浮動小数点誤差で誤判定しないため）。その場合は中央の記号を区分数だけ並べる。
+- 記号化は bisect_right（境界と等しい値は大きい側の記号）。境界は statistics.NormalDist().inv_cdf で求める。
+- sax_mindist(word_a, word_b, alphabet_size, series_length)。距離は sqrt(n/w)·sqrt(Σcell²)、隣接記号の項は 0。
